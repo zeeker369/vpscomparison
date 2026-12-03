@@ -2638,5 +2638,35 @@
     "retrieved_at": "2026-09-28",
     "status": "active",
     "notes": "Official /plans configurator rechecked with wpe_currency=USD. Annual base_price still $420 Startup and $780 Professional (monthly-equivalent list $35/$65). First-year coupon display $336/$624 ($28/$52 per month) is not stored as list."
+  },
+  {
+    "id": "hostinger-vps-public-2026-12-03",
+    "provider_id": "hostinger",
+    "source_type": "official-pricing",
+    "url": "https://www.hostinger.com/vps-hosting",
+    "title": "Hostinger public US VPS pricing",
+    "retrieved_at": "2026-12-03",
+    "status": "active",
+    "notes": "Public US dollar VPS rates checked on official sources. Hostinger promotions may vary by cart; Vultr hourly amounts are API base rates, with location overrides possible."
+  },
+  {
+    "id": "digitalocean-vps-public-2026-12-03",
+    "provider_id": "digitalocean",
+    "source_type": "official-pricing",
+    "url": "https://www.digitalocean.com/pricing/droplets",
+    "title": "DigitalOcean Basic Regular Droplet pricing",
+    "retrieved_at": "2026-12-03",
+    "status": "active",
+    "notes": "Public US dollar VPS rates checked on official sources. Hostinger promotions may vary by cart; Vultr hourly amounts are API base rates, with location overrides possible."
+  },
+  {
+    "id": "vultr-vps-public-2026-12-03",
+    "provider_id": "vultr",
+    "source_type": "official-pricing",
+    "url": "https://api.vultr.com/v2/plans?type=vhp",
+    "title": "Vultr High Performance AMD public plan API",
+    "retrieved_at": "2026-12-03",
+    "status": "active",
+    "notes": "Public US dollar VPS rates checked on official sources. Hostinger promotions may vary by cart; Vultr hourly amounts are API base rates, with location overrides possible."
   }
 ]

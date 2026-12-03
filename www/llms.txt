@@ -25,5 +25,5 @@
 ## Methodology
 - Match the RAM class first. CPU, storage, and included services can still differ.
 - Compare the amount due today, the renewal terms, and how long the instance will exist.
-- The current VPS pricing snapshot is dated 28 Sep 2026. Check the provider for current rates and the exact plan region.
+- Public VPS prices were checked on 3 Dec 2026. Check the provider for current rates and the exact plan region.
 - Some provider links are affiliate links. The site displays those separately from product facts and ranking.

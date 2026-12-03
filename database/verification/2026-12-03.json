@@ -1,0 +1,9 @@
+{
+  "id": "verification-2026-12-03-v1",
+  "run_at": "2026-12-03T09:14:18.909Z",
+  "providers_checked": 3,
+  "products_checked": 15,
+  "price_records_checked": 30,
+  "price_changes": 5,
+  "notes": "Public US dollar VPS rates checked on official sources. Hostinger promotions may vary by cart; Vultr hourly amounts are API base rates, with location overrides possible."
+}
