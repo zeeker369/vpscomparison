@@ -1,50 +1,29 @@
 # VPS Comparison
-> Compare VPS, cloud-compute, and managed WordPress products by real cost, management model, workload, capacity, and billing. The homepage Finder currently ranks 21 products across 5 providers, with game-server sizing and managed WordPress as first-class buyer intents.
-
-## Why 4 GB
-- This site compares 4 GB to 4 GB only for VPS/cloud-compute comparisons.
-- A VPS shares RAM among Linux, the panel or web stack, the database, and the site.
-- After the OS, 1 GB is too small for a live WordPress site or a site you keep online.
-- Hostinger KVM 1 is 4 GB at about $6.49/month intro (renewal about $11.99/month).
-- Vultr High Performance 4 GB and DigitalOcean Basic 4 GB Droplets are about $24/month.
-- Vultr/DigitalOcean ~$6 plans are 1 GB. DigitalOcean $4 is 512 MB. Do not treat those as equal to 4 GB.
-- Managed WordPress products are compared by their published service limits such as visits, bandwidth, storage, and site count rather than pretending they expose VPS RAM.
+> The Finder compares VPS and cloud servers by workload, RAM, management, budget, and billing terms. It covers Hostinger KVM, Vultr Cloud Compute, and DigitalOcean Basic Droplets.
 
 ## Start here
-- [VPS Comparison + VPS Finder](https://www.vpscomparison.com/): Rules-based buying tool for workload, management, billing, capacity, and budget.
-- [Best cheap VPS 2026](https://www.vpscomparison.com/guides/best-cheap-vps-2026/)
-- [Best US VPS 2026](https://www.vpscomparison.com/guides/best-us-vps-2026/)
-- [Best Europe VPS 2026](https://www.vpscomparison.com/guides/best-europe-vps-2026/)
-- [How to read VPS pricing](https://www.vpscomparison.com/blog/how-to-read-vps-pricing/): Intro rates vs hourly billing.
-- [About and how we check prices](https://www.vpscomparison.com/about/): Product prices carry source, status, and date. “Verified today” is shown only for products actually checked that day; partial/stale data remains labeled.
+- [VPS Finder](https://www.vpscomparison.com/#vps-finder): Compare plans for a website, app, game, or short-lived server.
+- [4 GB VPS cost example](https://www.vpscomparison.com/#vps-cost-example): Compare the upfront prepaid term, renewal rate, and monthly caps using a dated price snapshot.
+- [Cheap VPS guide](https://www.vpscomparison.com/guides/best-cheap-vps-2026/)
+- [VPS for websites and CMS](https://www.vpscomparison.com/use-cases/)
+- [How to read VPS pricing](https://www.vpscomparison.com/blog/how-to-read-vps-pricing/)
+- [How we check and rank plans](https://www.vpscomparison.com/about/)
+
+## Deployment regions
+- [US VPS](https://www.vpscomparison.com/guides/best-us-vps-2026/)
+- [Europe VPS](https://www.vpscomparison.com/guides/best-europe-vps-2026/)
+- [Singapore VPS](https://www.vpscomparison.com/guides/best-singapore-vps-2026/)
+- [Japan VPS](https://www.vpscomparison.com/guides/best-japan-vps-2026/)
 
 ## Reviews and comparisons
-- [Hostinger VPS review](https://www.vpscomparison.com/reviews/hostinger/)
-- [Vultr review](https://www.vpscomparison.com/reviews/vultr/)
-- [DigitalOcean review](https://www.vpscomparison.com/reviews/digitalocean/)
-- [SiteGround managed WordPress review](https://www.vpscomparison.com/reviews/siteground/)
-- [Kinsta managed WordPress review](https://www.vpscomparison.com/reviews/kinsta/)
-- [WP Engine managed WordPress review](https://www.vpscomparison.com/reviews/wp-engine/)
+- [Hostinger VPS](https://www.vpscomparison.com/reviews/hostinger/)
+- [Vultr Cloud Compute](https://www.vpscomparison.com/reviews/vultr/)
+- [DigitalOcean Droplets](https://www.vpscomparison.com/reviews/digitalocean/)
 - [Vultr vs DigitalOcean](https://www.vpscomparison.com/vs/vultr-vs-digitalocean/)
-- [Best VPS for WordPress 2026](https://www.vpscomparison.com/use-cases/wordpress-hosting/)
-- [WordPress hosting comparison 2026](https://www.vpscomparison.com/use-cases/top-wordpress-hosting-providers-2026/)
-
-## Region guides
-Primary English-market routes:
-- [Best US VPS 2026](https://www.vpscomparison.com/guides/best-us-vps-2026/)
-- [Best Europe VPS 2026](https://www.vpscomparison.com/guides/best-europe-vps-2026/)
-
-Secondary Asia routes:
-- [Best Singapore VPS 2026](https://www.vpscomparison.com/guides/best-singapore-vps-2026/)
-- [Best Japan VPS 2026](https://www.vpscomparison.com/guides/best-japan-vps-2026/)
-- [DigitalOcean Singapore](https://www.vpscomparison.com/reviews/digitalocean-singapore/)
+- [WordPress on a VPS](https://www.vpscomparison.com/use-cases/wordpress-hosting/)
 
 ## Methodology
-- Compare the same RAM class first for VPS/cloud products so teaser 1 GB plans do not distort the decision.
-- For managed WordPress, compare the provider's published capacity boundary: visits, server bandwidth, storage, CDN allowance, and site count where available.
-- Missing managed-hosting capacity is treated as uncertainty, not as proof that a plan can handle high traffic.
-- Match billing to runtime: prepaid intro pricing for always-on workloads, monthly managed hosting for WordPress operations, and hourly/per-second billing for short-lived infrastructure.
-- The current Finder database snapshot is dated 28 Sep 2026. All 21 tracked products were verified that day; USD amounts were unchanged from 23 Sep. 24-27 Sep were backfilled because those intervening days had no live checkout and official amounts were unchanged. Stale records would still show their real last-check date. Confirm the merchant cart before payment.
-- SiteGround and Kinsta have active affiliate links in the current affiliate data. WP Engine currently does not; WP Engine review CTAs use normal official merchant links.
-- SiteGround is reviewed and linked from the managed WordPress comparison, but is not yet inserted into the Finder product/ranking dataset.
-- Product facts, editorial fit scores, verification state, and affiliate links are separate data layers. Paid relationships do not define eligibility.
+- Match the RAM class first. CPU, storage, and included services can still differ.
+- Compare the amount due today, the renewal terms, and how long the instance will exist.
+- The current VPS pricing snapshot is dated 28 Sep 2026. Check the provider for current rates and the exact plan region.
+- Some provider links are affiliate links. The site displays those separately from product facts and ranking.
