@@ -42,3 +42,4 @@ https://www.vpscomparison.com/guides/best-hong-kong-vps-2026/
 https://www.vpscomparison.com/openclaw/
 https://www.vpscomparison.com/benchmarks/vultr/high-performance-4gb/
 https://www.vpscomparison.com/benchmarks/digitalocean/basic-4gb/
+https://www.vpscomparison.com/catalogue/
