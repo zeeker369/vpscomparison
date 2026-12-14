@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "observed_at": "2026-12-13",
+  "observed_at": "2026-12-14",
   "providers": [
     {
       "id": "racknerd",
@@ -41,10 +41,10 @@
       "term": 12,
       "renewal": null,
       "kind": "annual_special",
-      "observed_at": "2026-12-13",
-      "source_url": "https://my.racknerd.com/index.php?rp=/store/special-promos",
+      "observed_at": "2026-12-14",
+      "source_url": "https://www.racknerd.com/specials/index.php",
       "official_url": "https://racknerd.com/specials/",
-      "scope": "Locations and availability at checkout; renewal unverified.",
+      "scope": "Annual public special; availability and renewal unverified; checkout may differ.",
       "tax": "Checkout taxes not included"
     },
     {
@@ -60,10 +60,10 @@
       "term": 12,
       "renewal": null,
       "kind": "annual_special",
-      "observed_at": "2026-12-13",
-      "source_url": "https://my.racknerd.com/index.php?rp=/store/special-promos",
+      "observed_at": "2026-12-14",
+      "source_url": "https://www.racknerd.com/specials/index.php",
       "official_url": "https://racknerd.com/specials/",
-      "scope": "Locations and availability at checkout; renewal unverified.",
+      "scope": "Annual public special; availability and renewal unverified; checkout may differ.",
       "tax": "Checkout taxes not included"
     },
     {
@@ -79,10 +79,10 @@
       "term": 12,
       "renewal": null,
       "kind": "annual_special",
-      "observed_at": "2026-12-13",
-      "source_url": "https://my.racknerd.com/index.php?rp=/store/special-promos",
+      "observed_at": "2026-12-14",
+      "source_url": "https://www.racknerd.com/specials/index.php",
       "official_url": "https://racknerd.com/specials/",
-      "scope": "Locations and availability at checkout; renewal unverified.",
+      "scope": "Annual public special; availability and renewal unverified; checkout may differ.",
       "tax": "Checkout taxes not included"
     },
     {
@@ -98,10 +98,10 @@
       "term": 12,
       "renewal": null,
       "kind": "annual_special",
-      "observed_at": "2026-12-13",
-      "source_url": "https://my.racknerd.com/index.php?rp=/store/special-promos",
+      "observed_at": "2026-12-14",
+      "source_url": "https://www.racknerd.com/specials/index.php",
       "official_url": "https://racknerd.com/specials/",
-      "scope": "Locations and availability at checkout; renewal unverified.",
+      "scope": "Annual public special; availability and renewal unverified; checkout may differ.",
       "tax": "Checkout taxes not included"
     },
     {
@@ -117,10 +117,10 @@
       "term": 12,
       "renewal": null,
       "kind": "annual_special",
-      "observed_at": "2026-12-13",
-      "source_url": "https://my.racknerd.com/index.php?rp=/store/special-promos",
+      "observed_at": "2026-12-14",
+      "source_url": "https://www.racknerd.com/specials/index.php",
       "official_url": "https://racknerd.com/specials/",
-      "scope": "Locations and availability at checkout; renewal unverified.",
+      "scope": "Annual public special; availability and renewal unverified; checkout may differ.",
       "tax": "Checkout taxes not included"
     },
     {
@@ -135,11 +135,11 @@
       "renewal": 7.7,
       "currency": "USD",
       "kind": "regular",
-      "observed_at": "2026-12-13",
+      "observed_at": "2026-12-14",
       "source_url": "https://help.contabo.com/en/support/solutions/articles/103000428079-contabo-cloud-server-pricing-overview",
       "spec_source": "https://contabo.com/en-us/vps/",
       "official_url": "https://contabo.com/en-us/vps/",
-      "scope": "Monthly contract; region, setup fee and checkout price may vary.",
+      "scope": "Monthly contract reference; future rates not guaranteed; region, setup fee and checkout may vary.",
       "tax": "Excludes VAT",
       "contract_12": 7.32,
       "contract_24": 6.93
@@ -156,11 +156,11 @@
       "renewal": 9.95,
       "currency": "USD",
       "kind": "regular",
-      "observed_at": "2026-12-13",
+      "observed_at": "2026-12-14",
       "source_url": "https://help.contabo.com/en/support/solutions/articles/103000428079-contabo-cloud-server-pricing-overview",
       "spec_source": "https://contabo.com/en-us/vps/",
       "official_url": "https://contabo.com/en-us/vps/",
-      "scope": "Monthly contract; region, setup fee and checkout price may vary.",
+      "scope": "Monthly contract reference; future rates not guaranteed; region, setup fee and checkout may vary.",
       "tax": "Excludes VAT",
       "contract_12": 8.96,
       "contract_24": 8.46
@@ -177,12 +177,11 @@
       "renewal": 22.99,
       "currency": "USD",
       "kind": "regular",
-      "observed_at": "2026-12-13",
-      "source_url": "https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
+      "observed_at": "2026-12-14",
+      "source_url": "https://api.hetzner.cloud/v1/server_types",
       "spec_source": "https://www.hetzner.com/cloud/regular-performance/",
-      "corroboration": "https://stackrates.ai/hosting/hetzner/",
       "official_url": "https://www.hetzner.com/cloud/regular-performance/",
-      "scope": "Germany published server-only monthly cap; IPv4 and VAT extra. June 15 rate, corroborated by Dec 12 third-party price record; checkout not verified.",
+      "scope": "Falkenstein (fsn1), Germany; server-only net USD API cap, excludes IPv4 and VAT; future rates not guaranteed.",
       "tax": "Excludes VAT and IPv4"
     }
   ],
