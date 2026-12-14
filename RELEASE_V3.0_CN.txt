@@ -1,0 +1,13 @@
+VPSComparison V3.0 — SEO 资产保护版（2026-12-14）
+基于 V2.9 的英文 www 静态部署，不使用旧中文 Hugo 源码重新构建。
+保留39个原有正式页面，恢复 /datacenters/、/guides/best-hong-kong-vps-2026/、/openclaw/ 三个历史URL，合计42个正式页面。
+恢复内容为英文采购/部署指南，明确区分官方资料、编辑指南和已实测证据；没有虚构香港性能或 OpenClaw 应用跑分。
+首页原有实测模块前移至 Finder 所在区块之后，以现有 CSS 展示4项真实指标；数据来自两份原始 JSON 及付款记录。没有改价格、Finder、全站 CSS、JS、数据库、联盟链接、原始测试文件或脱敏付款凭证。
+完善 Guides、Use Cases 及七个相关测评/指南页面的实测内链和限制说明，更新 sitemap.xml / sitemap.txt / llms.txt。原有报告 URL 不变，Session JSON 链接更名为 Download raw data (JSON)。
+统一 static/_redirects 与 www/_redirects（34条精确路径301）。香港旧入口跳转至香港指南；三个旧OpenClaw部署入口跳转至恢复专题中对应服务商小节。删除泛化的机房→品牌测评、标签→测评等缺乏对应内容的规则；未恢复且无真正替代内容的旧URL暂时返回404。其他历史内容留待实测和选题，不强行跳首页。
+注意：Cloudflare Pages _redirects 不支持主机名作为来源。旧 https://vpscomparison.com/* 规则已移除；根域→www 的301应通过 Cloudflare Redirect Rules 或现有域名转发完成。若线上已经正常跳转，不要重复配置。
+测试：42个正式页面 Canonical/H1/sitemap 对应；1724条站内资源/页面引用均能定位本地文件；34条301目标存在，无链或自环；原有联盟链接不变；161个数据库、公开数据、CSS和JS文件逐字节一致；9个代表页面在390/1440px下内联本地渲染，无页面级横向溢出或JS异常，Finder可返回结果。受浏览器网络策略限制，未验证实际Cloudflare HTTP状态、DNS/重定向、真实网络请求或收录效果。
+覆盖：保留V2.9备份。完整包 vpscomparison-main 内的内容覆盖仓库根目录，不删除.git；Cloudflare Pages输出www，Framework None，构建命令留空。www专用包解压后仅替换仓库的www目录，不要嵌套www/www。若要同步两份重定向及生成器，优先完整包。
+本地预览：python -m http.server 8004 --directory www
+V3.0历史快照可用 python tools/seo_asset_protection.py 重建（不是每日性能更新工具）；未来性能历史更新需要专门的采集汇总脚本。仍未接入V1.2自动上传、Uptime或专项应用测试。
+GSC原始文件及本地URL审计另存于PRIVATE-GSC-Baseline.zip，不要提交到公开网站或公开仓库。该CSV未包含搜索效果日期范围，不能单独确定报告统计周期。完整源码仍保留历史原始测试日志，公开仓库前请自行确认敏感字段。

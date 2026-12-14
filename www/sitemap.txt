@@ -37,3 +37,6 @@ https://www.vpscomparison.com/promotions/
 https://www.vpscomparison.com/benchmarks/
 https://www.vpscomparison.com/benchmarks/hostinger/kvm-1/
 https://www.vpscomparison.com/benchmarks/methodology/
+https://www.vpscomparison.com/datacenters/
+https://www.vpscomparison.com/guides/best-hong-kong-vps-2026/
+https://www.vpscomparison.com/openclaw/

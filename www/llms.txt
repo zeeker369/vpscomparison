@@ -40,3 +40,8 @@
 - [Benchmark center](https://www.vpscomparison.com/benchmarks/)
 - [Hostinger KVM 1 benchmark](https://www.vpscomparison.com/benchmarks/hostinger/kvm-1/)
 - [Test methodology](https://www.vpscomparison.com/benchmarks/methodology/)
+
+## Regional and application research
+- [Global VPS data center guide](https://www.vpscomparison.com/datacenters/): measured coverage and regional selection.
+- [Hong Kong VPS checklist](https://www.vpscomparison.com/guides/best-hong-kong-vps-2026/): editorial, no local performance test yet.
+- [OpenClaw deployment checklist](https://www.vpscomparison.com/openclaw/): editorial, no application test yet.

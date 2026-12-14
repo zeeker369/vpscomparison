@@ -1,6 +1,5 @@
-https://vpscomparison.com/* https://www.vpscomparison.com/:splat 301
-
-# Keep money-page short slugs
+# V3.0 English static site: relevant, exact-path redirects only.
+# Apex to www: use Cloudflare domain redirect rules; no host-based source rules here.
 /guides/best-japan-vps /guides/best-japan-vps-2026/ 301
 /guides/best-japan-vps/ /guides/best-japan-vps-2026/ 301
 /guides/best-singapore-vps /guides/best-singapore-vps-2026/ 301
@@ -9,29 +8,18 @@ https://vpscomparison.com/* https://www.vpscomparison.com/:splat 301
 /vs/vultr-vs-digitalocean_-best-for-apac-developers-in-2026/ /vs/vultr-vs-digitalocean/ 301
 /guides/wordpress-for-china-2026 /use-cases/wordpress-hosting/ 301
 /guides/wordpress-for-china-2026/ /use-cases/wordpress-hosting/ 301
-
 /provider /reviews/ 301
 /provider/ /reviews/ 301
-
-# Retired encyclopedia → money path (no chains)
-
 /guides/best-cloud-server-for-website /guides/best-cheap-vps-2026/ 301
 /guides/best-cloud-server-for-website/ /guides/best-cheap-vps-2026/ 301
-
-
-
-
-/openclaw/hostinger-vps-for-openclaw-deployment /reviews/hostinger/ 301
-/openclaw/hostinger-vps-for-openclaw-deployment/ /reviews/hostinger/ 301
-/openclaw/vultr-openclaw-2026-deployment-guide /reviews/vultr/ 301
-/openclaw/vultr-openclaw-2026-deployment-guide/ /reviews/vultr/ 301
-/openclaw/deploy-openclaw-on-digitalocean-performance-guide /reviews/digitalocean/ 301
-/openclaw/deploy-openclaw-on-digitalocean-performance-guide/ /reviews/digitalocean/ 301
-
 /datacenters/singapore /guides/best-singapore-vps-2026/ 301
 /datacenters/singapore/ /guides/best-singapore-vps-2026/ 301
 /datacenters/tokyo /guides/best-japan-vps-2026/ 301
 /datacenters/tokyo/ /guides/best-japan-vps-2026/ 301
+/datacenters/hong-kong /guides/best-hong-kong-vps-2026/ 301
+/datacenters/hong-kong/ /guides/best-hong-kong-vps-2026/ 301
+/guides/best-hong-kong-vps /guides/best-hong-kong-vps-2026/ 301
+/guides/best-hong-kong-vps/ /guides/best-hong-kong-vps-2026/ 301
 /datacenter/hetzner-singapore-sin-data-center /guides/best-singapore-vps-2026/ 301
 /datacenter/hetzner-singapore-sin-data-center/ /guides/best-singapore-vps-2026/ 301
 /datacenter/linode-singapore /guides/best-singapore-vps-2026/ 301
@@ -40,22 +28,9 @@ https://vpscomparison.com/* https://www.vpscomparison.com/:splat 301
 /datacenter/alibaba-cloud-singapore-data-center/ /guides/best-singapore-vps-2026/ 301
 /datacenter/google-cloud-tokyo-datacenter /guides/best-japan-vps-2026/ 301
 /datacenter/google-cloud-tokyo-datacenter/ /guides/best-japan-vps-2026/ 301
-/datacenter/vultr-stockholm /reviews/vultr/ 301
-/datacenter/vultr-stockholm/ /reviews/vultr/ 301
-/datacenter/vultr-miami /reviews/vultr/ 301
-/datacenter/vultr-miami/ /reviews/vultr/ 301
-/datacenter/vultr-dubai /reviews/vultr/ 301
-/datacenter/vultr-dubai/ /reviews/vultr/ 301
-/datacenter/vultr-warsaw /reviews/vultr/ 301
-/datacenter/vultr-warsaw/ /reviews/vultr/ 301
-/datacenter/vultr-london /reviews/vultr/ 301
-/datacenter/vultr-london/ /reviews/vultr/ 301
-/datacenter/vultr-new-york /reviews/vultr/ 301
-/datacenter/vultr-new-york/ /reviews/vultr/ 301
-/datacenter/digitalocean-london /reviews/digitalocean/ 301
-/datacenter/digitalocean-london/ /reviews/digitalocean/ 301
-/datacenter/digitalocean-amsterdam /reviews/digitalocean/ 301
-/datacenter/digitalocean-amsterdam/ /reviews/digitalocean/ 301
-
-/tags/aws /reviews/ 301
-/tags/aws/ /reviews/ 301
+/openclaw/hostinger-vps-for-openclaw-deployment /openclaw/#hostinger 301
+/openclaw/hostinger-vps-for-openclaw-deployment/ /openclaw/#hostinger 301
+/openclaw/vultr-openclaw-2026-deployment-guide /openclaw/#vultr 301
+/openclaw/vultr-openclaw-2026-deployment-guide/ /openclaw/#vultr 301
+/openclaw/deploy-openclaw-on-digitalocean-performance-guide /openclaw/#digitalocean 301
+/openclaw/deploy-openclaw-on-digitalocean-performance-guide/ /openclaw/#digitalocean 301
