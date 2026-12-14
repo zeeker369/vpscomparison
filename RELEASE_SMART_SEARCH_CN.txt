@@ -1,0 +1,14 @@
+VPSComparison V3.1 Smart VPS Search — 2026-12-14
+
+以 V3.0 为基线，仅更新 www/index.html、www/css/home-finder.css、www/js/vps-finder.js，新增 www/data/search-catalog.js。全部42个正式URL、Sitemap、Canonical、原始数据库、购买凭证、测试报告及既有联盟链接保持不变。搜索组件移到促销横幅之前；首页默认不显示结果或高级筛选。
+
+普通搜索：支持英语常用表达、品牌、套餐、RAM、vCPU、磁盘、美元月均价格、计费方式、有限地区记录和用途。RAM默认按最低值，exactly 可以指定精确RAM。严格筛选识别出的规格及预算，不显示不满足的候选项。无法解析的词会提示；未知地区无已记录候选时不做推断。价格是历史记录不是实时结算，长期预付显示总额。原评分集15个VPS/Cloud计划；RackNerd、Contabo、Hetzner 8个产品单独按价格及配置展示，不参与评分。KVM 1显示真实测试摘要及报告链接。应用场景为编辑判断，非应用实测。
+
+高级筛选：保留原评分权重和原参数链接（workload/management/ram/game/gameSize/billing/budget）；点击 Apply filters 才展示结果。搜索与高级筛选是两种独立入口。普通搜索支持 ?q=... 参数。
+
+新增工具：python tools/build_search_catalog.py 从现有 catalog-extension/catalog.json 生成额外服务商的搜索索引。它不更新价格或其他历史数据，更新记录时请先验证字段与计费口径。区域证据目前仅波士顿实测样本和德国公开价格记录，不表示实时机房库存。
+
+预览：在 vpscomparison-main 目录执行 python -m http.server 8004 --directory www；访问 http://localhost:8004/。
+部署：Cloudflare Pages，Framework None，Build command 留空，Output directory www。旧 Hugo 中文源码不属于当前英文部署构建，不要重新用 Hugo 生成 www。
+
+验证：Chromium 内联载入实际 HTML/CSS/JS，测试常见查询、无结果、特殊字符、旧参数预设、高级筛选、320/390/768/1024/1440px 布局；直接浏览器网络访问在当前环境受限，未验证线上部署或真实HTTP请求。数据库记录保持原样，没有新增实测。
