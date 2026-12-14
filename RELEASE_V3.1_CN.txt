@@ -1,0 +1,9 @@
+VPSComparison V3.1 — 双品牌真实性能对比版（2026-12-14）
+基于已上线的 V3.0 英文静态 www 目录做增量升级。保留原有42个正式URL，新增 /benchmarks/vultr/high-performance-4gb/，共43个正式页面。
+首页独立测试模块增加 Vultr，4GB对比栏目增加实测HTML表格和各套餐报告入口；DigitalOcean 未实测，明确标注 Not tested。Hostinger vs Vultr 原URL增加对比图及性能表，修复旧页面误引用 DigitalOcean 价格行和联盟链接的问题，使用现有 Vultr 正确联盟链接（其他联盟链接未改）。
+Vultr v1.2 完整测试：三轮、18项指标、54个测量值、0个报告失败；公开原始 JSON（与上传文件完全一致）、逐轮 CSV 和创建实例报价记录。实际结算账单未提供，$24/月、$0.033/小时为纽约配置页面报价，不作为实际支付金额，不做跨币种性价比排名。完整 raw.txt 单独私有备份，不放入部署包。
+Hostinger CPU/内存/steal 取 v1.0，磁盘/网络取 v1.1；Vultr 取 v1.2。不同 vCPU、机房和时段；这些是初始样本，不是同期7天研究，也不是全球网络、在线率或品牌总体排名。顺序磁盘成绩可能受到宿主机缓存影响；内存结果不是纯DRAM带宽。
+更新实验室、方法论、测评、机房和相关指南内链；更新 Sitemap 和 llms.txt。仅增加/修改 benchmarks.css 专用样式，不改全站主 CSS、JS、原有价格数据库、历史重定向、Hostinger 原始报告及脱敏凭证。
+本地核验：43个 Canonical 与 sitemap.xml / sitemap.txt 一致；1790条站内页面/资源引用未发现缺失，检查到的非首页锚点均存在；Vultr JSON和54条逐轮CSV核验通过；公开文本未发现两个已知服务器IP。390/1440px 下首页、实验室、Vultr报告和对比页内联渲染无页面级横向溢出或JS异常；手机表格可横向滚动。实际浏览器网络请求因环境限制未测试，未验证生产部署、DNS、HTTP状态及搜索收录。截图仅为本地内联预览，模块截图移除固定页头遮挡（网站未修改页头）。
+部署：使用 V3.1 www-only 包替换仓库 www（避免 www/www 嵌套），或使用完整包覆盖仓库根目录并保留 .git。Cloudflare Pages Framework None、构建命令留空、输出目录 www。当前英文静态 www 是部署来源；不要直接运行历史 Hugo 或旧版生成器覆盖本次增量。私有原始测试备份不要上传至公开网站或仓库。未直接部署。
+本地预览：python -m http.server 8004 --directory www

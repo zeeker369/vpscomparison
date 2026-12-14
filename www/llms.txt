@@ -39,6 +39,8 @@
 ## Independent benchmarks
 - [Benchmark center](https://www.vpscomparison.com/benchmarks/)
 - [Hostinger KVM 1 benchmark](https://www.vpscomparison.com/benchmarks/hostinger/kvm-1/)
+- [Vultr High Performance 4GB benchmark](https://www.vpscomparison.com/benchmarks/vultr/high-performance-4gb/): three complete rounds; JSON and CSV.
+- [Hostinger vs Vultr measured comparison](https://www.vpscomparison.com/vs/hostinger-vs-vultr/#measured-performance): initial same-RAM samples, not a provider-wide ranking.
 - [Test methodology](https://www.vpscomparison.com/benchmarks/methodology/)
 
 ## Regional and application research

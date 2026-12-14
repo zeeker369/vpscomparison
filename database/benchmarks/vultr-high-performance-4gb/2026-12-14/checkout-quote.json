@@ -1,0 +1,15 @@
+{
+  "provider": "Vultr",
+  "plan_code": "vhp-2c-4gb",
+  "region_selected": "New York, US",
+  "observed_date": "2026-12-14",
+  "currency": "USD",
+  "displayed_monthly_cap": 24.0,
+  "displayed_hourly_plan_rate": 0.033,
+  "displayed_summary_hourly_rounded": 0.04,
+  "automatic_backups": false,
+  "quantity": 1,
+  "source": "User-provided creation/checkout screen before deployment, 2026-12-14",
+  "actual_billed_amount": null,
+  "notes": "Quote only; final billed amount not supplied. The plan-selection screen earlier displayed $0.036/hr; this New York configuration shows $0.033/hr and a rounded $0.04/hr total. Do not infer a rate change or actual invoice."
+}

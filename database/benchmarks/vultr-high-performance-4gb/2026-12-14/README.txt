@@ -1,0 +1,1 @@
+Vultr initial benchmark, 14 Dec 2026 UTC. Original JSON unchanged; summary from uploaded report. Checkout quote transcribed from supplied screenshot; actual bill unknown. Full raw terminal log retained separately in private evidence ZIP, not deployed. Do not rerun older site-build scripts over this static release without merging V3.1 updates.

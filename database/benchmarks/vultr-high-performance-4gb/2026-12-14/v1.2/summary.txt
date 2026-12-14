@@ -1,0 +1,27 @@
+VPSComparison Benchmark Engine 1.2
+Vultr | High Performance 4GB (vhp-2c-4gb) | New York, US
+Status: complete | 2026-12-14T07:22:31+00:00 | rounds requested: 3 | scope: full
+
+Metric                                   Median          Min          Max    N  Unit
+cpu_single_eps                         1577.160     1576.170     1596.400    3  events/s
+cpu_all_eps                            1930.730     1883.190     3114.730    3  events/s
+memory_write_mib_s                    23353.730    21138.450    25163.200    3  MiB/s
+memory_read_mib_s                     49379.280    46974.080    49992.690    3  MiB/s
+disk_4k_read_iops                     54147.095    51955.168    57267.058    3  IOPS
+disk_4k_write_iops                    23227.559    22285.957    24551.948    3  IOPS
+disk_4k_read_mib_s                      211.512      202.950      223.699    3  MiB/s
+disk_4k_write_mib_s                      90.733       87.055       95.906    3  MiB/s
+disk_1m_write_mib_s                    3591.407     2782.609     4220.505    3  MiB/s
+disk_1m_read_mib_s                     1679.033     1451.196     2185.699    3  MiB/s
+disk_1m_write_wall_mib_s               3237.142     2550.250     3737.930    3  MiB/s
+ping_cloudflare_ms                        1.901        1.778        2.116    3  ms
+ping_google_ms                            0.796        0.784        0.832    3  ms
+ping_cloudflare_loss_pct                  0.000        0.000        0.000    3  %
+ping_google_loss_pct                      0.000        0.000        0.000    3  %
+download_mbps                          1259.525     1088.305     1618.254    3  Mbps
+upload_mbps                             281.467       31.832     1031.114    3  Mbps
+cpu_steal_pct                             1.975        1.728        2.315    3  %
+
+Failures: 0
+
+Raw details: raw.txt | Structured data: benchmark.json
