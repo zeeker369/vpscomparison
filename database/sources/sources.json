@@ -2668,5 +2668,35 @@
     "retrieved_at": "2026-12-03",
     "status": "active",
     "notes": "Public US dollar VPS rates checked on official sources. Hostinger promotions may vary by cart; Vultr hourly amounts are API base rates, with location overrides possible."
+  },
+  {
+    "id": "auto-digitalocean-20261214T165541Z",
+    "provider_id": "digitalocean",
+    "source_type": "official-pricing",
+    "url": "https://api.digitalocean.com/v2/sizes",
+    "title": "digitalocean automated official catalogue observation",
+    "retrieved_at": "2026-12-14",
+    "status": "active",
+    "notes": "Official catalogue observation at 2026-12-14T16:55:41Z; USD base rate, not a checkout quotation."
+  },
+  {
+    "id": "auto-hostinger-20261214T165541Z",
+    "provider_id": "hostinger",
+    "source_type": "official-pricing",
+    "url": "https://www.hostinger.com/vps-hosting",
+    "title": "hostinger automated official catalogue observation",
+    "retrieved_at": "2026-12-14",
+    "status": "active",
+    "notes": "Official catalogue observation at 2026-12-14T16:55:41Z; USD base rate, not a checkout quotation."
+  },
+  {
+    "id": "auto-vultr-20261214T165541Z",
+    "provider_id": "vultr",
+    "source_type": "official-pricing",
+    "url": "https://api.vultr.com/v2/plans",
+    "title": "vultr automated official catalogue observation",
+    "retrieved_at": "2026-12-14",
+    "status": "active",
+    "notes": "Official catalogue observation at 2026-12-14T16:55:41Z; USD base rate, not a checkout quotation."
   }
 ]
