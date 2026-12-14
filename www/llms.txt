@@ -41,6 +41,10 @@
 - [Hostinger KVM 1 benchmark](https://www.vpscomparison.com/benchmarks/hostinger/kvm-1/)
 - [Vultr High Performance 4GB benchmark](https://www.vpscomparison.com/benchmarks/vultr/high-performance-4gb/): three complete rounds; JSON and CSV.
 - [Hostinger vs Vultr measured comparison](https://www.vpscomparison.com/vs/hostinger-vs-vultr/#measured-performance): initial same-RAM samples, not a provider-wide ranking.
+- [DigitalOcean Basic Regular 4GB benchmark](https://www.vpscomparison.com/benchmarks/digitalocean/basic-4gb/): three complete rounds; JSON and CSV.
+- [Three-provider 4 GB measured comparison](https://www.vpscomparison.com/#vps-4gb-comparison)
+- [Hostinger vs DigitalOcean measured comparison](https://www.vpscomparison.com/vs/hostinger-vs-digitalocean/#measured-performance)
+- [Vultr vs DigitalOcean measured comparison](https://www.vpscomparison.com/vs/vultr-vs-digitalocean/#measured-performance)
 - [Test methodology](https://www.vpscomparison.com/benchmarks/methodology/)
 
 ## Regional and application research

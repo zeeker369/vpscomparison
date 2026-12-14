@@ -1,0 +1,12 @@
+{
+  "provider": "DigitalOcean",
+  "plan_code": "s-2vcpu-4gb",
+  "region_selected": "New York NYC3, US",
+  "observed_date": "2026-12-14",
+  "currency": "USD",
+  "displayed_monthly_cap": 24,
+  "displayed_hourly_rounded": 0.036,
+  "actual_billed_amount": null,
+  "source": "User-provided creation screen before deployment, 2026-12-14",
+  "notes": "Quote only; actual settled invoice not supplied. Hourly figure is rounded."
+}

@@ -1,0 +1,27 @@
+VPSComparison Benchmark Engine 1.2
+DigitalOcean | Basic Regular 4GB (s-2vcpu-4gb) | New York NYC3, US
+Status: complete | 2026-12-14T08:30:50+00:00 | rounds requested: 3 | scope: full
+
+Metric                                   Median          Min          Max    N  Unit
+cpu_single_eps                          343.140      339.100      347.930    3  events/s
+cpu_all_eps                             667.620      656.810      677.420    3  events/s
+memory_write_mib_s                    13585.380    11480.330    13750.410    3  MiB/s
+memory_read_mib_s                     18998.880    17325.730    19044.770    3  MiB/s
+disk_4k_read_iops                     32793.621    29783.655    34491.518    3  IOPS
+disk_4k_write_iops                    14059.327    12774.123    14783.822    3  IOPS
+disk_4k_read_mib_s                      128.100      116.342      134.732    3  MiB/s
+disk_4k_write_mib_s                      54.919       49.899       57.749    3  MiB/s
+disk_1m_write_mib_s                    1332.466     1203.467     1350.478    3  MiB/s
+disk_1m_read_mib_s                     2773.189     2717.081     2819.966    3  MiB/s
+disk_1m_write_wall_mib_s               1277.656     1157.276     1293.165    3  MiB/s
+ping_cloudflare_ms                        1.107        1.093        1.108    3  ms
+ping_google_ms                            1.152        0.960        1.373    3  ms
+ping_cloudflare_loss_pct                  0.000        0.000        0.000    3  %
+ping_google_loss_pct                      0.000        0.000        0.000    3  %
+download_mbps                          1235.048      565.323     1344.619    3  Mbps
+upload_mbps                             270.592      207.600      638.973    3  Mbps
+cpu_steal_pct                             0.684        0.398        0.720    3  %
+
+Failures: 0
+
+Raw details: raw.txt | Structured data: benchmark.json

@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://www.vpscomparison.com/pricing/digitalocean/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.vpscomparison.com/pricing/hostinger/</loc>
@@ -162,11 +162,11 @@
   </url>
   <url>
     <loc>https://www.vpscomparison.com/vs/hostinger-vs-digitalocean/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.vpscomparison.com/vs/hostinger-vs-vultr/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://www.vpscomparison.com/black-friday/</loc>
@@ -214,6 +214,10 @@
   </url>
   <url>
     <loc>https://www.vpscomparison.com/benchmarks/vultr/high-performance-4gb/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.vpscomparison.com/benchmarks/digitalocean/basic-4gb/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>

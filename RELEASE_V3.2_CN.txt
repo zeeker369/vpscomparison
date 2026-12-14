@@ -1,0 +1,8 @@
+VPSComparison V3.2 — Triple-Provider Benchmark 三品牌实测版（2026-12-14）
+基于 V3.1 英文静态 www 增量升级。保留43个正式页面，新增 /benchmarks/digitalocean/basic-4gb/，合计44个。
+首页三个4GB产品卡片直接显示单线程、全线程、4KiB混合随机读和Cloudflare下载成绩。完整18项三品牌对比、6组指标图表、三组跨品牌对比页，以及明确条件的报价口径CPU每美元示例。保留原有联盟链接、JS、主CSS、历史重定向和历史测试数据，独立 benchmark CSS 扩展。
+DigitalOcean Basic Regular（s-2vcpu-4gb），NYC3，V1.2完整3轮、18指标、54测量值、0报告失败。原始JSON逐字节保留、CSV逐轮54条、结账报价JSON。$24/月、$0.036/小时为页面显示报价（小时数字取整），未取得实际结算账单。Hostinger实际首月€8.35不能与长期优惠或两家报价直接等同。CPU每美元仅为按记录报价计算的示例，非实际成本、通用性价比评分或排名。
+CPU/内存/steal 使用 Hostinger v1.0，磁盘/网络使用 v1.1；Vultr、DigitalOcean 使用 v1.2。测试时间、地区、vCPU数量不同；每个套餐仅一个实例，内存为缓存敏感测试，短时磁盘结果无法排除宿主缓存，网络为短HTTP和anycast ping，非全球网络、在线率或品牌综合排名。三家7天数据未完成。
+本地核验：44个Canonical与两个Sitemap一致；1853条本地页面/资源引用及其锚点未发现缺失。原有联盟链接和历史测试数据保持不变。公开文本未发现已知三个实例IP、DigitalOcean内网IP和主机名。DigitalOcean原始raw.txt单独私有归档，不放入部署包。390、768、1440px下首页、实验室、DigitalOcean报告和两组新增横评页面的本地内联渲染未发现页面级横向溢出或JS错误。浏览器直接导航受环境限制未验证实际HTTP、线上网络请求、DNS和Cloudflare部署。截图为内联预览，隐藏固定页头避免遮挡。
+部署：推荐将www-only包解压后用其中www目录内容替换现有www（不要嵌套www/www）；完整包可覆盖项目根目录，保留.git。Cloudflare Pages Framework None、构建命令留空、输出目录www。当前www是部署来源，不要运行历史Hugo或旧版生成器覆盖增量更新。私有证据包不上传公开仓库或网站。未直接线上部署。
+本地预览：python -m http.server 8004 --directory www
