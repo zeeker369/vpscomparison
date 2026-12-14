@@ -1,0 +1,23 @@
+VPSComparison V2.1 - SEO & Pricing test edition
+
+本地测试（Windows，安装 Python 3）：
+1. 解压整个 ZIP，进入 vpscomparison-main。
+2. 双击 PREVIEW_WINDOWS.bat，或在 PowerShell 输入：
+   python -m http.server 8000 --bind 127.0.0.1 --directory www
+3. 浏览器打开 http://localhost:8000/ （不要双击 HTML 文件）。
+4. 打开 /pricing/，检查移动端、价格表、选择套餐及 12/24/36/48 个月成本。
+5. Ctrl+C 停止服务器。端口占用时改用 8001。
+
+本版新增 8 个页面：/pricing/、/pricing/hostinger/、/pricing/digitalocean/、/pricing/vultr/、/pricing/kinsta/、/pricing/wp-engine/、/vs/hostinger-vs-vultr/、/vs/hostinger-vs-digitalocean/。
+保留 23 个原页面及原始数据库、历史快照、Finder、联盟链接、原有 CSS/JS。
+五个品牌测评页价格表由数据库生成；独立 pricing.css 和 pricing-calculator.js 不改原全站样式。
+价格中心以包内 2026-12-03 VPS 价格和 2026-09-28 托管 WordPress 价格为依据，未抓取实时报价。
+图中历史点来自带日期快照，不插值。历史回填数据仍保留在原库中。
+
+后续价格表再生成：在项目根目录运行 python tools/build_pricing.py（仅 Python 3 标准库；读取本地 JSON，不联网）。该脚本更新新增页及原测评页标记区块、Sitemap；尚未自动重建 Finder、全部正文、站点全局状态或抓取新报价。同步后仍需人工复查这些内容。
+
+重定向：移除了 105 条指向首页、无关品牌或无关对比的规则（含尾斜杠和通配符等变体，不代表 105 个独立 URL）。原始规则备份 tools/redirects-original.txt，移除明细 tools/redirects-removed.txt。Cloudflare 线上行为和旧 URL 流量尚未核实；发布前应对照 GSC 网页报表，恢复有搜索流量的相关内容或确认合适的301。普通 Python 本地服务器不会执行 Cloudflare _redirects/_headers。
+
+验证：31 个 index.html；HTML 内部绝对路径资源及锚点检查通过（957 个引用，含重复）；每页单一 H1、Title、Canonical、JSON 数据解析通过。Chromium 内联本地 CSS/JS 渲染测试：390px 下首页、8个新增页、2个原测评页无整页横向溢出；Finder 初始结果、手机菜单、成本计算器通过，未发现 JS 异常。桌面 1440px 价格中心截图已检查。容器网络策略阻止实际 HTTP 页面导航，未做真实本地服务器端到端导航及 Cloudflare 线上验证。
+
+仅为本地测试版，不要直接覆盖线上。确认页面表现和 GSC URL 映射之后再部署；Cloudflare 发布目录仍为 www/，框架 None，不需 Hugo。套餐详情、原创性能测试、完整数据流水线后续再做。

@@ -1,0 +1,1 @@
+V2.7: provider pricing CTA refinement only. RackNerd, Contabo and Hetzner: compact blue single-line View plans buttons, scoped last-column centering, 44px touch target on mobile. Existing URLs, rel attributes, price data and main.css unchanged. Source generator tools/extend_catalog.py also updated. Preview: python -m http.server 8003 --directory www

@@ -1,24 +1,25 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
 <title>Vultr Review 2026: Pricing, Billing, Regions, and Trade-offs | VPS Comparison</title>
-<meta name="description" content="Vultr review 2026: tracked High Performance pricing, hourly billing, 672-hour monthly cap, regions, workload fit, price history, limitations, and alternatives.">
-<link rel="canonical" href="https://www.vpscomparison.com/reviews/vultr/">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Vultr Review 2026: Pricing, Billing, Regions, and Trade-offs | VPS Comparison">
-<meta property="og:description" content="A data-driven Vultr review covering tracked Cloud Compute pricing, hourly billing, regions, workload fit, limitations, and historical pricing milestones.">
-<meta property="og:url" content="https://www.vpscomparison.com/reviews/vultr/">
-<meta property="og:site_name" content="VPS Comparison">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/css/main.css?v=20260824f">
-<link rel="stylesheet" href="/css/provider-review.css?v=20260825a">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Vultr Review 2026: Pricing, Billing, Regions, and Trade-offs","dateModified":"2026-09-28","mainEntityOfPage":"https://www.vpscomparison.com/reviews/vultr/","publisher":{"@type":"Organization","name":"VPS Comparison","url":"https://www.vpscomparison.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is Vultr billed?","acceptedAnswer":{"@type":"Answer","text":"Vultr bills server products hourly. For non-GPU server types the monthly cap is 672 hours, and a stopped server continues to incur charges until it is destroyed."}},{"@type":"Question","name":"How much is the tracked 4 GB Vultr plan?","acceptedAnswer":{"@type":"Answer","text":"VPSComparison currently tracks a Vultr High Performance 4 GB tier at about $24 per month or about $0.033 per hour. Vultr’s public plan API listed these base rates on 3 Dec 2026. Some locations cost more."}},{"@type":"Question","name":"Is Vultr good for short-lived servers?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hourly billing makes Vultr a strong fit for temporary development, testing, game servers, and workloads that may be destroyed after days or weeks."}},{"@type":"Question","name":"Does stopping a Vultr server stop billing?","acceptedAnswer":{"@type":"Answer","text":"No. Vultr states that stopped servers continue to incur hourly charges. Destroy the server to stop compute billing."}},{"@type":"Question","name":"Is Vultr fully managed?","acceptedAnswer":{"@type":"Answer","text":"No. Vultr Cloud Compute is primarily self-managed infrastructure. You choose an image and manage the operating system and application stack unless you add another management layer."}},{"@type":"Question","name":"Is Vultr better than DigitalOcean?","acceptedAnswer":{"@type":"Answer","text":"Both are developer-oriented clouds. Vultr is attractive for its broad location footprint and flexible compute choices; DigitalOcean is especially strong when you want Droplets plus a tightly integrated developer and managed-service ecosystem."}}]}]}</script>
-</head>
+<meta content="Vultr review 2026: tracked High Performance pricing, hourly billing, 672-hour monthly cap, regions, workload fit, price history, limitations, and alternatives." name="description"/>
+<link href="https://www.vpscomparison.com/reviews/vultr/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Vultr Review 2026: Pricing, Billing, Regions, and Trade-offs | VPS Comparison" property="og:title"/>
+<meta content="A data-driven Vultr review covering tracked Cloud Compute pricing, hourly billing, regions, workload fit, limitations, and historical pricing milestones." property="og:description"/>
+<meta content="https://www.vpscomparison.com/reviews/vultr/" property="og:url"/>
+<meta content="VPS Comparison" property="og:site_name"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="/css/main.css?v=20260824f" rel="stylesheet"/>
+<link href="/css/provider-review.css?v=20260825a" rel="stylesheet"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon.ico" rel="icon" sizes="32x32"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Vultr Review 2026: Pricing, Billing, Regions, and Trade-offs", "dateModified": "2026-12-13", "mainEntityOfPage": "https://www.vpscomparison.com/reviews/vultr/", "publisher": {"@type": "Organization", "name": "VPS Comparison", "url": "https://www.vpscomparison.com/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is Vultr billed?", "acceptedAnswer": {"@type": "Answer", "text": "Vultr bills server products hourly. For non-GPU server types the monthly cap is 672 hours, and a stopped server continues to incur charges until it is destroyed."}}, {"@type": "Question", "name": "How much is the tracked 4 GB Vultr plan?", "acceptedAnswer": {"@type": "Answer", "text": "VPSComparison currently tracks a Vultr High Performance 4 GB tier at about $24 per month or about $0.033 per hour. Vultr’s public plan API listed these base rates on 3 Dec 2026. Some locations cost more."}}, {"@type": "Question", "name": "Is Vultr good for short-lived servers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Hourly billing makes Vultr a strong fit for temporary development, testing, game servers, and workloads that may be destroyed after days or weeks."}}, {"@type": "Question", "name": "Does stopping a Vultr server stop billing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Vultr states that stopped servers continue to incur hourly charges. Destroy the server to stop compute billing."}}, {"@type": "Question", "name": "Is Vultr fully managed?", "acceptedAnswer": {"@type": "Answer", "text": "No. Vultr Cloud Compute is primarily self-managed infrastructure. You choose an image and manage the operating system and application stack unless you add another management layer."}}, {"@type": "Question", "name": "Is Vultr better than DigitalOcean?", "acceptedAnswer": {"@type": "Answer", "text": "Both are developer-oriented clouds. Vultr is attractive for its broad location footprint and flexible compute choices; DigitalOcean is especially strong when you want Droplets plus a tightly integrated developer and managed-service ecosystem."}}]}]}</script>
+<link href="/css/pricing.css?v=2" rel="stylesheet"/></head>
 <body>
 <header class="site-header" id="siteHeader">
 <div class="container header-row">
@@ -26,10 +27,10 @@
 <span><strong>VPS Comparison</strong>
 <small>VPS and cloud server comparisons by workload, billing, management, and region.</small>
 </span></a>
-<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+<button aria-controls="siteNav" aria-expanded="false" class="nav-toggle" type="button">Menu</button>
 <div class="nav-shell">
-<nav class="nav" id="siteNav" aria-label="Primary navigation">
-<a href="/#vps-finder">VPS Finder</a>
+<nav aria-label="Primary navigation" class="nav" id="siteNav">
+<a href="/#vps-finder">VPS Finder</a><a href="/pricing/">VPS Pricing</a><a href="/promotions/">Offers</a>
 <a href="/guides/best-cheap-vps-2026/">Cheap VPS</a>
 <a href="/use-cases/">Website VPS</a>
 <a href="/guides/">VPS Guides</a>
@@ -60,7 +61,7 @@
 <div class="provider-review-stat"><small>Weakest fit</small><strong>Panel-first or fully managed hosting</strong></div>
 </div>
 <p>Vultr is a good fit when infrastructure flexibility matters more than hand-holding. Cloud Compute is built for general-purpose virtual machines, and Vultr's current documentation positions shared-CPU Cloud Compute for bursty applications such as websites, blogs, CMS workloads, development/test environments, and small databases.</p>
-<div class="verdict-box"><strong>Bottom line:</strong><br>Choose Vultr when you want hourly cloud compute, frequent deploy/delete workflows, and location choice. Do not choose it because a low-end sticker price looks cheaper than a larger VPS elsewhere: compare the same RAM, the same compute family, the region, and the management burden.</div>
+<div class="verdict-box"><strong>Bottom line:</strong><br/>Choose Vultr when you want hourly cloud compute, frequent deploy/delete workflows, and location choice. Do not choose it because a low-end sticker price looks cheaper than a larger VPS elsewhere: compare the same RAM, the same compute family, the region, and the management burden.</div>
 <div class="affiliate-box affiliate-box--test affiliate-box--verified">
 <div class="affiliate-box__badge">Affiliate link</div>
 <div class="affiliate-box__main">
@@ -69,16 +70,16 @@
 <p>Confirm the exact compute family, region, hourly rate, monthly cap, and included transfer before deploying.</p>
 </div>
 <div class="affiliate-box__actions">
-<a class="btn btn-primary" href="https://www.vultr.com/products/cloud-compute/?ref=9896575" target="_blank" rel="nofollow sponsored noopener">Open Vultr</a>
+<a class="btn btn-primary" href="https://www.vultr.com/products/cloud-compute/?ref=9896575" rel="nofollow sponsored noopener" target="_blank">Open Vultr</a>
 <a class="btn btn-secondary" href="/#vps-finder">Use VPS Finder</a>
 </div>
 </div>
 <div class="affiliate-disclosure"><p>We may earn a commission if you sign up through this link, at no extra cost to you. Affiliate relationships do not affect our pricing data, provider inclusion, or ranking methodology.</p></div>
-<aside class="price-verified" aria-label="Price verification">
-<div class="price-verified__stamp">Verified</div>
+<aside aria-label="Price verification" class="price-verified">
+<div class="price-verified__stamp">Recorded</div>
 <div class="price-verified__body">
-<p class="price-verified__kicker">Daily verification status</p>
-<p class="price-verified__date" data-daily-price-status>15 VPS plans checked 3 Dec 2026</p>
+<p class="price-verified__kicker">Provider price record</p>
+<p class="price-verified__date">4 High Performance plans · price records dated 2026-12-03</p>
 <p class="price-verified__meta">High Performance AMD base prices were checked on 3 Dec 2026. Confirm the selected family and region in the console. <a href="/about/">How we check prices</a></p>
 </div>
 </aside>
@@ -99,12 +100,7 @@
 </ul></section>
 </div>
 <h2 id="current-plans">Current tracked Vultr plans</h2>
-<table><thead><tr><th>Tracked tier</th><th>RAM</th><th>Monthly cap</th><th>Hourly</th><th>Verification</th></tr></thead><tbody>
-<tr><td>High Performance</td><td>1 GB</td><td>$6</td><td>$0.008/hr</td><td>Verified</td></tr>
-<tr><td>High Performance</td><td>4 GB</td><td>$24</td><td>$0.033/hr</td><td>Verified</td></tr>
-<tr><td>High Performance</td><td>8 GB</td><td>$48</td><td>$0.066/hr</td><td>Verified</td></tr>
-<tr><td>High Performance</td><td>16 GB</td><td>$96</td><td>$0.132/hr</td><td>Verified</td></tr>
-</tbody></table>
+<!-- PRICING:START --><div class="pricing-scroll" tabindex="0" role="region" aria-label="Scrollable price table"><table><thead><tr><th scope="col">Plan</th><th scope="col">Recorded price</th><th scope="col">Billing details</th><th scope="col">RAM / CPU</th><th scope="col">Storage / capacity</th><th scope="col">Source date</th></tr></thead><tbody><tr><td>Vultr High Performance 1 GB</td><td><strong>$6.00</strong> monthly cap</td><td>$0.008 / hr base</td><td>1 GB / 1 vCPU</td><td>25 GB nvme<br>2,048 GB transfer</td><td><a href="https://api.vultr.com/v2/plans?type=vhp">2026-12-03</a><br>verified</td></tr><tr><td>Vultr High Performance 4 GB</td><td><strong>$24.00</strong> monthly cap</td><td>$0.033 / hr base</td><td>4 GB / 2 vCPU</td><td>100 GB nvme<br>5,120 GB transfer</td><td><a href="https://api.vultr.com/v2/plans?type=vhp">2026-12-03</a><br>verified</td></tr><tr><td>Vultr High Performance 8 GB</td><td><strong>$48.00</strong> monthly cap</td><td>$0.066 / hr base</td><td>8 GB / 4 vCPU</td><td>180 GB nvme<br>6,144 GB transfer</td><td><a href="https://api.vultr.com/v2/plans?type=vhp">2026-12-03</a><br>verified</td></tr><tr><td>Vultr High Performance 16 GB</td><td><strong>$96.00</strong> monthly cap</td><td>$0.132 / hr base</td><td>16 GB / 8 vCPU</td><td>350 GB nvme<br>8,192 GB transfer</td><td><a href="https://api.vultr.com/v2/plans?type=vhp">2026-12-03</a><br>verified</td></tr></tbody></table></div><p>Price records dated 2026-12-03. Recorded verification is not a live checkout check. <a href="/pricing/vultr/">Full Vultr pricing and long-term cost</a>.</p><!-- PRICING:END -->
 <p class="provider-review-table-note">USD base rates from the <a href="https://api.vultr.com/v2/plans?type=vhp">official Vultr plan API</a>, checked 3 Dec 2026. The table shows AMD plans. Some locations cost more, including São Paulo for the 4 GB plan.</p>
 <h2 id="real-cost">What Vultr actually costs</h2>
 <p>Vultr's official billing documentation is unusually clear on one point: server products are billed hourly. Non-GPU server types are capped at <strong>672 billable hours per month</strong>. The minimum billing unit is one hour.</p>
@@ -121,39 +117,6 @@
 <li>Snapshots, backups, Windows licensing, storage, and other add-ons can create separate charges.</li>
 <li>The cheapest compute family is not necessarily the family shown in this review.</li>
 </ul></section>
-</div>
-<h2 id="price-history">Price history</h2>
-<div class="provider-review-price-history">
-<div class="provider-review-price-history__head"><div><div class="provider-review-kicker">VPSComparison tracking + official historical milestones</div><h3>Vultr compute pricing record</h3></div><span class="provider-review-price-history__status">Daily tracking started 24 Aug 2026</span></div>
-<table><thead><tr><th>Date</th><th>Record</th><th>Evidence</th></tr></thead><tbody>
-<tr><td>11 Mar 2022</td><td>Refreshed shared-CPU Cloud Compute announced from $5/mo; Optimized Cloud Compute announced from $28/mo.</td><td>Official historical backfill</td></tr>
-<tr><td>30 Nov 2022</td><td>Vultr announced 2 TB free monthly outbound transfer, free ingress, global pooling, and $0.01/GB egress overage effective 1 Jan 2023.</td><td>Official historical backfill</td></tr>
-<tr><td>24 Aug 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96.</td><td>Direct VPSComparison snapshot · partial</td></tr>
-<tr><td>25 Aug 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · partial</td></tr>
-<tr><td>26 Aug 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change. Status upgraded to verified after public table + API capture.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>27 Aug 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>28 Aug 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>30 Aug 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>31 Aug 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>1 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>2 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Backfilled 3 Sep · unchanged vs 1 Sep and 3 Sep official catalogs</td></tr>
-<tr><td>3 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>4 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>5 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>6 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>7 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>8 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>9 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>10 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>13 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>14 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>15–22 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. Backfilled 23 Sep; no live check; no change.</td><td>Direct VPSComparison snapshot · backfilled</td></tr>
-<tr><td>23 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>24–27 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. Backfilled 28 Sep; no live check; no change.</td><td>Direct VPSComparison snapshot · backfilled</td></tr>
-<tr><td>28 Sep 2026</td><td>Tracked High Performance: 4 GB $24, 8 GB $48, 16 GB $96. No change.</td><td>Direct VPSComparison snapshot · verified</td></tr>
-<tr><td>3 Dec 2026</td><td>High Performance AMD 4 GB: $24 listed monthly, $0.033/hr base rate.</td><td>Official Vultr plan API</td></tr>
-</tbody></table>
-<p class="provider-review-muted">Historical backfill is kept separate from our own daily observations. We do not interpolate missing dates or pretend we tracked Vultr daily before 24 Aug 2026.</p>
 </div>
 <h2 id="regions">Regions and availability</h2>
 <p>Vultr operates a large global footprint, but product availability is plan- and location-specific. Current Vultr documentation describes 33 global locations across its platform, and the deployment workflow requires you to choose a location before the plan. For a serious latency-sensitive workload, verify the exact compute family in your intended region before paying.</p>
@@ -176,7 +139,7 @@
 <div class="provider-review-note provider-review-note--muted"><strong>No invented benchmark:</strong> VPSComparison does not yet have its own controlled Vultr benchmark series. Until we buy and repeatedly test specific plans in specific regions, we will not publish a proprietary CPU, disk, network, or uptime score.</div>
 <h2 id="limitations">What we do not like</h2>
 <ul>
-<li><strong>Current price capture is still partial.</strong> The billing rules are official and clear, but our tracked High Performance ladder is not yet backed by automated direct catalog/API capture.</li>
+<li>High Performance AMD base rates were recorded from the official plan API on 3 Dec 2026. Regional pricing can differ; checkout availability is not verified.</li>
 <li><strong>Stopped is not free.</strong> Powering off an instance does not stop billing; you must destroy it.</li>
 <li><strong>Product-family complexity.</strong> Regular/shared, High Performance, Optimized and newer dedicated lines are easy to confuse if you compare only RAM.</li>
 <li><strong>Regional differences matter.</strong> Exact plan availability and pricing can vary by location.</li>
@@ -184,7 +147,7 @@
 </ul>
 <h2 id="alternatives">Vultr vs alternatives</h2>
 <table><thead><tr><th>Choose</th><th>When it is the better fit</th><th>Main trade-off</th></tr></thead><tbody>
-<tr><td><strong>Vultr</strong></td><td>Hourly cloud VMs, wide location choice, APIs/automation, temporary infrastructure</td><td>Self-managed; tracked current HP prices are partial</td></tr>
+<tr><td><strong>Vultr</strong></td><td>Hourly cloud VMs, wide location choice, APIs/automation, temporary infrastructure</td><td>Self-managed; regional prices may vary</td></tr>
 <tr><td><a href="/reviews/digitalocean/"><strong>DigitalOcean</strong></a></td><td>Droplets plus a cohesive developer platform and managed services</td><td>Usually not the cheapest always-on RAM</td></tr>
 <tr><td><a href="/reviews/hostinger/"><strong>Hostinger</strong></a></td><td>Always-on VPS, low prepaid monthly-equivalent pricing, panel-assisted workflow</td><td>Prepaid rather than hourly; less cloud-native</td></tr>
 </tbody></table>
@@ -192,13 +155,14 @@
 <p>Vultr is an independent cloud infrastructure provider offering compute, storage, networking, Kubernetes, managed databases, GPUs, bare metal, and related services. For this review, company background is secondary: the buying decision is driven by the compute family, region, billing model, and your ability to manage the server.</p>
 <h2 id="methodology">Methodology and sources</h2>
 <ul class="provider-review-source-list">
-<li><a href="https://docs.vultr.com/support/platform/billing/how-am-i-billed-for-my-servers" target="_blank" rel="nofollow noopener">Vultr server billing documentation</a> — hourly billing, 672-hour cap, and stopped-server billing.</li>
-<li><a href="https://www.vultr.com/pricing/" target="_blank" rel="nofollow noopener">Vultr pricing</a> — current pricing destination; exact tracked High Performance values remain labeled partial.</li>
-<li><a href="https://docs.vultr.com/support/platform/billing/what-is-the-bandwidth-overage-rate" target="_blank" rel="nofollow noopener">Vultr bandwidth overage documentation</a>.</li>
-<li><a href="https://blogs.vultr.com/High-Performance-and-Truly-EPYC-Vultrs-New-VMs-Are-Ready-for-Anything" target="_blank" rel="nofollow noopener">Vultr 11 Mar 2022 compute launch</a> — historical backfill.</li>
-<li><a href="https://blogs.vultr.com/Vultr-Announces-Reduced-Bandwidth-Pricing-2-Tb-Of-Free-Monthly-Egress-Free-Ingress-And-Global-Pooling" target="_blank" rel="nofollow noopener">Vultr 30 Nov 2022 bandwidth announcement</a> — historical backfill.</li>
+<li><a href="https://docs.vultr.com/support/platform/billing/how-am-i-billed-for-my-servers" rel="nofollow noopener" target="_blank">Vultr server billing documentation</a> — hourly billing, 672-hour cap, and stopped-server billing.</li>
+<li><a href="https://www.vultr.com/pricing/">Vultr pricing</a> — confirm the family and location.</li>
+<li><a href="https://docs.vultr.com/support/platform/billing/what-is-the-bandwidth-overage-rate" rel="nofollow noopener" target="_blank">Vultr bandwidth overage documentation</a>.</li>
+<li><a href="https://blogs.vultr.com/High-Performance-and-Truly-EPYC-Vultrs-New-VMs-Are-Ready-for-Anything" rel="nofollow noopener" target="_blank">Vultr 11 Mar 2022 compute launch</a> — historical backfill.</li>
+<li><a href="https://blogs.vultr.com/Vultr-Announces-Reduced-Bandwidth-Pricing-2-Tb-Of-Free-Monthly-Egress-Free-Ingress-And-Global-Pooling" rel="nofollow noopener" target="_blank">Vultr 30 Nov 2022 bandwidth announcement</a> — historical backfill.</li>
 </ul>
 <p class="provider-review-muted">Direct VPSComparison daily price tracking started on 24 Aug 2026. Earlier records are reconstructed only from dated official sources and are labeled historical backfill.</p>
+<section id="price-history" class="history-archive"><h2>Price changes</h2><p>See recorded price changes, observed lows and the latest observation in our <a href="/pricing/vultr/">Vultr pricing guide</a>. Repeated daily prices are no longer displayed here.</p><p><a href="/black-friday/">Black Friday &amp; Cyber Monday tracker</a></p></section>
 <h2 id="faqs">FAQs</h2>
 <div class="faq-list">
 <div class="faq-item"><h3 class="faq-q">How is Vultr billed?</h3><p class="faq-a">Vultr bills server products hourly. Non-GPU server types are capped at 672 hours per month. Stopping a server does not stop billing.</p></div>
@@ -215,12 +179,13 @@
 <section class="decision-card decision-card--sidebar"><h3>Quick decision</h3><ul>
 <li><strong>Best for:</strong> hourly infrastructure, locations, APIs, temporary VMs</li>
 <li><strong>Less ideal for:</strong> fully managed or panel-first hosting</li>
-<li><strong>Price status:</strong> tracked High Performance ladder is partial</li>
+<li>Price status: High Performance AMD base rates recorded 3 Dec 2026</li>
 </ul></section>
 <section class="toc-card"><div class="sticky-box sticky-box--plain"><h3>Contents</h3><div class="toc"><nav id="TableOfContents"><ul>
-<li><a href="#verdict">Verdict</a></li><li><a href="#who-should-buy">Who should buy Vultr?</a></li><li><a href="#current-plans">Current tracked plans</a></li><li><a href="#real-cost">Real cost</a></li><li><a href="#price-history">Price history</a></li><li><a href="#regions">Regions</a></li><li><a href="#management">Management</a></li><li><a href="#workload-fit">Workload fit</a></li><li><a href="#performance">Performance</a></li><li><a href="#limitations">What we do not like</a></li><li><a href="#alternatives">Alternatives</a></li><li><a href="#methodology">Methodology</a></li><li><a href="#faqs">FAQs</a></li>
+<li><a href="#verdict">Verdict</a></li><li><a href="#who-should-buy">Who should buy Vultr?</a></li><li><a href="#current-plans">Current tracked plans</a></li><li><a href="#real-cost">Real cost</a></li><li><a href="#regions">Regions</a></li><li><a href="#management">Management</a></li><li><a href="#workload-fit">Workload fit</a></li><li><a href="#performance">Performance</a></li><li><a href="#limitations">What we do not like</a></li><li><a href="#alternatives">Alternatives</a></li><li><a href="#methodology">Methodology</a></li><li><a href="#price-history">Price changes</a></li>
+<li><a href="#faqs">FAQs</a></li>
 </ul></nav></div>
-<div class="side-links"><a class="btn btn-primary btn-block" href="https://www.vultr.com/products/cloud-compute/?ref=9896575" target="_blank" rel="nofollow sponsored noopener">Open Vultr</a></div>
+<div class="side-links"><a class="btn btn-primary btn-block" href="https://www.vultr.com/products/cloud-compute/?ref=9896575" rel="nofollow sponsored noopener" target="_blank">Open Vultr</a></div>
 </div></section>
 </div>
 </aside>
@@ -230,10 +195,10 @@
 <article class="card card--article"><h3><a href="/reviews/hostinger/">Hostinger VPS Review 2026</a></h3><p>Compare prepaid VPS pricing, renewals, workload fit, and price history.</p></article>
 <article class="card card--article"><h3><a href="/vs/vultr-vs-digitalocean/">Vultr vs DigitalOcean</a></h3><p>Compare the two developer clouds side by side.</p></article>
 </div></section>
-</main>
+<!-- V26:CREDIT:START --><section class="container section-block"><div class="section-head"><h2>New customer credit</h2></div><div class="card prose pricing-content"><p>$250.00 · Check offer terms. New eligible account; official documentation points to the trial. Landing-page eligibility and expiry not independently verified. Not a recurring discount. <a href="https://docs.vultr.com/product-overviews/cloud-compute?section=video">Official documentation</a> · <a href="/promotions/">Compare offers</a></p></div></section><!-- V26:CREDIT:END --></main>
 <footer class="site-footer"><div class="container footer-grid"><div><h3>VPS Comparison</h3><p>Compare VPS and cloud server pricing, billing, management, and regions before you buy.</p></div><div><h3>Sections</h3><ul>
-<li><a href="/#vps-finder">VPS Finder</a></li><li><a href="/guides/best-cheap-vps-2026/">Cheap VPS</a></li><li><a href="/reviews/hostinger/">Hostinger</a></li><li><a href="/reviews/vultr/">Vultr</a></li><li><a href="/reviews/digitalocean/">DigitalOcean</a></li><li><a href="/use-cases/">Website VPS</a></li><li><a href="/vs/vultr-vs-digitalocean/">Vultr vs DigitalOcean</a></li><li><a href="/about/">About and prices</a></li>
-</ul></div><div><h3>Notice</h3><p>This site publishes pricing comparisons, reviews, and buying tools. Some outbound links are affiliate links. We may earn a commission if you sign up through them, at no extra cost to you.</p></div></div></footer>
+<li><a href="/#vps-finder">VPS Finder</a></li><li><a href="/guides/best-cheap-vps-2026/">Cheap VPS</a></li><li><a href="/reviews/hostinger/">Hostinger</a></li><li><a href="/reviews/vultr/">Vultr</a></li><li><a href="/reviews/digitalocean/">DigitalOcean</a></li><li><a href="/use-cases/">Website VPS</a></li><li><a href="/vs/vultr-vs-digitalocean/">Vultr vs DigitalOcean</a></li><li><a href="/benchmarks/">Benchmarks</a></li><li><a href="/about/">About and prices</a></li>
+<li><a href="/pricing/">VPS Price Comparison</a></li><li><a href="/black-friday/">Black Friday Deals Tracker</a></li></ul></div><div><h3>Notice</h3><p>This site publishes pricing comparisons, reviews, and buying tools. Some outbound links are affiliate links. We may earn a commission if you sign up through them, at no extra cost to you.</p></div></div></footer>
 <script src="/js/mobile-nav.js?v=20260825c"></script>
 <script src="/js/price-status.js?v=20260824a"></script>
 </body>

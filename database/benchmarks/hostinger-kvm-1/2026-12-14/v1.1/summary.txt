@@ -1,0 +1,27 @@
+VPSComparison Benchmark Engine 1.1
+Hostinger | KVM 1 | Boston 2, US
+Status: complete | 2026-12-14T03:10:03+00:00 | rounds requested: 3 | scope: disk-network
+
+Metric                                   Median          Min          Max    N  Unit
+cpu_single_eps                              N/A          N/A          N/A    0  events/s
+cpu_all_eps                                 N/A          N/A          N/A    0  events/s
+memory_write_mib_s                          N/A          N/A          N/A    0  MiB/s
+memory_read_mib_s                           N/A          N/A          N/A    0  MiB/s
+disk_4k_read_iops                     60182.921    49724.452    60198.860    3  IOPS
+disk_4k_write_iops                    25803.813    21328.545    25810.273    3  IOPS
+disk_4k_read_mib_s                      235.090      194.236      235.152    3  MiB/s
+disk_4k_write_mib_s                     100.796       83.315      100.821    3  MiB/s
+disk_1m_write_mib_s                    6081.663     5988.304     6099.777    3  MiB/s
+disk_1m_read_mib_s                     8808.602     8808.602     8808.602    3  MiB/s
+disk_1m_write_wall_mib_s               5180.618     5130.764     5200.361    3  MiB/s
+ping_cloudflare_ms                        7.477        7.469        7.505    3  ms
+ping_google_ms                            5.894        5.886        5.906    3  ms
+ping_cloudflare_loss_pct                  0.000        0.000        0.000    3  %
+ping_google_loss_pct                      0.000        0.000        0.000    3  %
+download_mbps                           597.652      539.120      620.900    3  Mbps
+upload_mbps                             191.480      153.646      254.978    3  Mbps
+cpu_steal_pct                               N/A          N/A          N/A    0  %
+
+Failures: 0
+
+Raw details: raw.txt | Structured data: benchmark.json

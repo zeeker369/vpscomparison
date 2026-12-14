@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "engine_version": "1.0",
+  "provider": "Hostinger",
+  "plan": "KVM 1",
+  "region_user_supplied": "Boston 2, US",
+  "started_utc": "2026-12-14T02:54:38+00:00",
+  "rounds_requested": 3,
+  "actual_monthly_price_usd": null,
+  "network_enabled": true,
+  "system": {
+    "cpu_model": "AMD EPYC 9354P 32-Core Processor",
+    "available_vcpu": 1,
+    "reported_vcpu": "1",
+    "virtualization": "KVM",
+    "memory_total_kib": 4009172.0,
+    "kernel": "6.8.0-155-generic",
+    "architecture": "x86_64",
+    "os": "Ubuntu 24.04.5 LTS",
+    "filesystem_total_bytes": 50884108288,
+    "filesystem_free_bytes": 49627238400
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "started_utc": "2026-12-14T02:54:54+00:00",
+      "metrics": {
+        "cpu_single_eps": 1653.5,
+        "cpu_all_eps": 1661.08,
+        "memory_write_mib_s": 31118.99,
+        "memory_read_mib_s": 56443.6,
+        "disk_1m_write_mib_s": 8038.996099472046,
+        "disk_1m_read_mib_s": 8038.096189498901,
+        "disk_4k_read_mib_s": 235.1528377532959,
+        "disk_4k_read_iops": 60199.126696,
+        "disk_4k_write_mib_s": 100.8218994140625,
+        "disk_4k_write_iops": 25810.40632,
+        "ping_cloudflare_ms": 7.506,
+        "ping_cloudflare_loss_pct": 0.0,
+        "ping_google_ms": 5.925,
+        "ping_google_loss_pct": 0.0,
+        "upload_mbps": 602.602488,
+        "cpu_steal_pct": 0.01786511835640911
+      },
+      "finished_utc": "2026-12-14T02:56:54+00:00"
+    },
+    {
+      "round": 2,
+      "started_utc": "2026-12-14T02:57:04+00:00",
+      "metrics": {
+        "cpu_single_eps": 1664.45,
+        "cpu_all_eps": 1664.63,
+        "memory_write_mib_s": 31529.67,
+        "memory_read_mib_s": 53756.85,
+        "disk_1m_write_mib_s": 8039.544068336487,
+        "disk_1m_read_mib_s": 8037.896209716797,
+        "disk_4k_read_mib_s": 235.1521873474121,
+        "disk_4k_read_iops": 60198.960035,
+        "disk_4k_write_mib_s": 100.82163906097412,
+        "disk_4k_write_iops": 25810.339655,
+        "ping_cloudflare_ms": 7.473,
+        "ping_cloudflare_loss_pct": 0.0,
+        "ping_google_ms": 5.93,
+        "ping_google_loss_pct": 0.0,
+        "upload_mbps": 592.373192,
+        "cpu_steal_pct": 0.03487966515521451
+      },
+      "finished_utc": "2026-12-14T02:59:04+00:00"
+    },
+    {
+      "round": 3,
+      "started_utc": "2026-12-14T02:59:14+00:00",
+      "metrics": {
+        "cpu_single_eps": 1665.01,
+        "cpu_all_eps": 1663.71,
+        "memory_write_mib_s": 31433.43,
+        "memory_read_mib_s": 54936.0,
+        "disk_1m_write_mib_s": 8039.896010398865,
+        "disk_1m_read_mib_s": 8036.746324539185,
+        "disk_4k_read_mib_s": 235.1420316696167,
+        "disk_4k_read_iops": 60196.360121,
+        "disk_4k_write_mib_s": 100.81851387023926,
+        "disk_4k_write_iops": 25809.539682,
+        "ping_cloudflare_ms": 7.851,
+        "ping_cloudflare_loss_pct": 0.0,
+        "ping_google_ms": 5.936,
+        "ping_google_loss_pct": 0.0,
+        "upload_mbps": 477.016736,
+        "cpu_steal_pct": 0.04582111436950147
+      },
+      "finished_utc": "2026-12-14T03:01:15+00:00"
+    }
+  ],
+  "errors": [
+    {
+      "round": 1,
+      "test": "Download",
+      "error": "exit status 22"
+    },
+    {
+      "round": 2,
+      "test": "Download",
+      "error": "exit status 22"
+    },
+    {
+      "round": 3,
+      "test": "Download",
+      "error": "exit status 22"
+    }
+  ],
+  "methodology": {
+    "cpu": "sysbench prime 20000, 15s, 1 and all available threads",
+    "memory": "sysbench sequential read/write, 1MiB block, 20GiB transferred, one thread; not DRAM-only bandwidth",
+    "disk": "1GiB temporary file on output filesystem, direct I/O, 4KiB 70/30 random QD32 30s; 1MiB sequential QD16 20s each",
+    "network": "single HTTP transfer to Cloudflare edge: 100 MB download, 20 MB upload per round; ICMP 10 packets each to anycast 1.1.1.1 and 8.8.8.8",
+    "steal": "aggregate /proc/stat delta over round",
+    "summary": "median of successful samples; spread=(max-min)/median; not an uptime test or global network test"
+  },
+  "tools": {
+    "sysbench": "sysbench 1.0.20",
+    "fio": "fio-3.36",
+    "curl": "curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10"
+  },
+  "status": "partial",
+  "finished_utc": "2026-12-14T03:01:15+00:00",
+  "summary": {
+    "cpu_single_eps": {
+      "unit": "events/s",
+      "median": 1664.45,
+      "min": 1653.5,
+      "max": 1665.01,
+      "samples": 3,
+      "spread_pct": 0.69
+    },
+    "cpu_all_eps": {
+      "unit": "events/s",
+      "median": 1663.71,
+      "min": 1661.08,
+      "max": 1664.63,
+      "samples": 3,
+      "spread_pct": 0.21
+    },
+    "memory_write_mib_s": {
+      "unit": "MiB/s",
+      "median": 31433.43,
+      "min": 31118.99,
+      "max": 31529.67,
+      "samples": 3,
+      "spread_pct": 1.31
+    },
+    "memory_read_mib_s": {
+      "unit": "MiB/s",
+      "median": 54936.0,
+      "min": 53756.85,
+      "max": 56443.6,
+      "samples": 3,
+      "spread_pct": 4.89
+    },
+    "disk_4k_read_iops": {
+      "unit": "IOPS",
+      "median": 60198.96,
+      "min": 60196.36,
+      "max": 60199.127,
+      "samples": 3,
+      "spread_pct": 0.0
+    },
+    "disk_4k_write_iops": {
+      "unit": "IOPS",
+      "median": 25810.34,
+      "min": 25809.54,
+      "max": 25810.406,
+      "samples": 3,
+      "spread_pct": 0.0
+    },
+    "disk_4k_read_mib_s": {
+      "unit": "MiB/s",
+      "median": 235.152,
+      "min": 235.142,
+      "max": 235.153,
+      "samples": 3,
+      "spread_pct": 0.0
+    },
+    "disk_4k_write_mib_s": {
+      "unit": "MiB/s",
+      "median": 100.822,
+      "min": 100.819,
+      "max": 100.822,
+      "samples": 3,
+      "spread_pct": 0.0
+    },
+    "disk_1m_write_mib_s": {
+      "unit": "MiB/s",
+      "median": 8039.544,
+      "min": 8038.996,
+      "max": 8039.896,
+      "samples": 3,
+      "spread_pct": 0.01
+    },
+    "disk_1m_read_mib_s": {
+      "unit": "MiB/s",
+      "median": 8037.896,
+      "min": 8036.746,
+      "max": 8038.096,
+      "samples": 3,
+      "spread_pct": 0.02
+    },
+    "ping_cloudflare_ms": {
+      "unit": "ms",
+      "median": 7.506,
+      "min": 7.473,
+      "max": 7.851,
+      "samples": 3,
+      "spread_pct": 5.04
+    },
+    "ping_google_ms": {
+      "unit": "ms",
+      "median": 5.93,
+      "min": 5.925,
+      "max": 5.936,
+      "samples": 3,
+      "spread_pct": 0.19
+    },
+    "ping_cloudflare_loss_pct": {
+      "unit": "%",
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "samples": 3,
+      "spread_pct": null
+    },
+    "ping_google_loss_pct": {
+      "unit": "%",
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "samples": 3,
+      "spread_pct": null
+    },
+    "download_mbps": {
+      "unit": "Mbps",
+      "median": null,
+      "min": null,
+      "max": null,
+      "samples": 0,
+      "spread_pct": null
+    },
+    "upload_mbps": {
+      "unit": "Mbps",
+      "median": 592.373,
+      "min": 477.017,
+      "max": 602.602,
+      "samples": 3,
+      "spread_pct": 21.2
+    },
+    "cpu_steal_pct": {
+      "unit": "%",
+      "median": 0.035,
+      "min": 0.018,
+      "max": 0.046,
+      "samples": 3,
+      "spread_pct": 80.15
+    }
+  }
+}

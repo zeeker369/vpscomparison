@@ -1,0 +1,8 @@
+VPSComparison V2.4 — Black Friday verified prices (2026-12-13)
+Base: V2.3. Publish www/ only; retain database/ and tools/ for maintenance.
+Four Hostinger KVM offers verified from the official USD campaign page on Dec 13.
+Campaign advertised Oct 19–Dec 14, 2026. November 27 quotes are separately attributed to a third-party report, not original snapshots. Compare with Sep 28 records; KVM 2 is $0.20/month lower, other three unchanged. No checkout or taxes verified. No live offer is guaranteed after expiry.
+Vultr/DigitalOcean: no verified seasonal plan rate found; ordinary catalog prices are not promo rates. Coverage is limited to tracked VPS providers, excluding managed WordPress and new providers.
+Original current and historical pricing, affiliate data and existing URLs are unchanged. Seasonal source records are stored separately in database/promotions/. Regenerate with python tools/build_pricing.py. Update seasonal offers with sourced observations; do not overwrite historical observations or infer missing prices.
+Windows preview: double-click PREVIEW_WINDOWS.bat or use python -m http.server 8000 --directory www from the project root.
+Check http://localhost:8000/black-friday/ and /pricing/hostinger/.

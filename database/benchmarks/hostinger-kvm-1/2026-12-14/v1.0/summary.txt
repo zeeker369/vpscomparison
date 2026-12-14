@@ -1,0 +1,29 @@
+VPSComparison Benchmark Engine 1.0
+Hostinger | KVM 1 | Boston 2, US
+Status: partial | 2026-12-14T02:54:38+00:00 | rounds requested: 3
+
+Metric                                   Median          Min          Max    N  Unit
+cpu_single_eps                         1664.450     1653.500     1665.010    3  events/s
+cpu_all_eps                            1663.710     1661.080     1664.630    3  events/s
+memory_write_mib_s                    31433.430    31118.990    31529.670    3  MiB/s
+memory_read_mib_s                     54936.000    53756.850    56443.600    3  MiB/s
+disk_4k_read_iops                     60198.960    60196.360    60199.127    3  IOPS
+disk_4k_write_iops                    25810.340    25809.540    25810.406    3  IOPS
+disk_4k_read_mib_s                      235.152      235.142      235.153    3  MiB/s
+disk_4k_write_mib_s                     100.822      100.819      100.822    3  MiB/s
+disk_1m_write_mib_s                    8039.544     8038.996     8039.896    3  MiB/s
+disk_1m_read_mib_s                     8037.896     8036.746     8038.096    3  MiB/s
+ping_cloudflare_ms                        7.506        7.473        7.851    3  ms
+ping_google_ms                            5.930        5.925        5.936    3  ms
+ping_cloudflare_loss_pct                  0.000        0.000        0.000    3  %
+ping_google_loss_pct                      0.000        0.000        0.000    3  %
+download_mbps                               N/A          N/A          N/A    0  Mbps
+upload_mbps                             592.373      477.017      602.602    3  Mbps
+cpu_steal_pct                             0.035        0.018        0.046    3  %
+
+Failures: 3
+{'round': 1, 'test': 'Download', 'error': 'exit status 22'}
+{'round': 2, 'test': 'Download', 'error': 'exit status 22'}
+{'round': 3, 'test': 'Download', 'error': 'exit status 22'}
+
+Raw details: raw.txt | Structured data: benchmark.json

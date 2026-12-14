@@ -211,7 +211,7 @@
     var lower=index>=3?'<p class="finder-result-note"><strong>Why it ranks lower:</strong> '+lowerRankReason(item,values)+'</p>':'';
     return '<article class="finder-match'+(index===0?' finder-match--best':'')+'">'+
       '<div class="finder-match-rank"><span>#'+(index+1)+'</span><strong>'+label+'</strong><em>'+item.score+'% match</em></div>'+
-      '<div class="finder-match-main"><div class="finder-match-title"><p>'+productTypeLabel(p)+' · '+p.provider+'</p><h3>'+p.product+'</h3></div><div class="finder-match-price"><strong>'+priceLabel(p)+'</strong>'+upfront+renewal+'</div></div>'+
+      '<div class="finder-match-main"><div class="finder-match-title"><p>'+productTypeLabel(p)+' · '+p.provider+'</p><h3>'+p.product+'</h3></div><div class="finder-match-price"><strong>'+priceLabel(p)+'</strong>'+upfront+renewal+(window.VPSPromotions?window.VPSPromotions.finder(p):'')+'</div></div>'+
       '<div class="finder-match-specs">'+specChips(p).map(function(x){return '<span>'+x+'</span>';}).join('')+'</div>'+
       '<ul class="finder-match-reasons">'+why.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>'+
       lower+

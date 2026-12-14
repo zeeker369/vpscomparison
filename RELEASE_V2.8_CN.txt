@@ -1,0 +1,9 @@
+VPSComparison V2.8 — Independent Benchmark Release
+基于 V2.7 完整包。正式 Cloudflare Pages 发布目录 www/，无需 Hugo 或构建命令。
+新增 /benchmarks/、/benchmarks/hostinger/kvm-1/、/benchmarks/methodology/。
+首页、测评列表、Hostinger 价格及测评页、About、页脚、站点地图已建立入口。
+保留原数据库；原始 6 个文件位于 database/benchmarks/hostinger-kvm-1/2026-12-14/，不在 www/ 发布目录内。公开的是两份 JSON 与合并指标（保留版本、来源、样本数及限制）。实际月付金额未提供，未计算性价比跑分。注意：如果 GitHub 仓库公开，database/ 中的原始日志仍会随提交公开；需要私有保留时不要提交 raw.txt 文件（网页不依赖它们）。
+本地启动 PREVIEW_WINDOWS.bat (8004)，或 python -m http.server 8004 --directory www。
+上线：备份旧站；保持仓库根结构，将本包 vpscomparison-main 内文件覆盖到原项目根目录，提交 main 分支。Cloudflare Pages 保持 Framework None、Build command 空、Output www。
+也可只将 www 内容覆盖部署目录；若要维护数据库和生成器则同时保留 database/ 和 tools/。不要把外层 vpscomparison-main 目录再套进仓库。不要删除 Git 仓库的 .git。
+未来再次生成性能页面：python tools/build_benchmarks.py（此版固定首份报告，新增测试需扩展生成器；如运行价格生成器后可再运行本脚本恢复链接）。

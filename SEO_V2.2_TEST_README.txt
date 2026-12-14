@@ -1,0 +1,33 @@
+VPSComparison V2.2 — Value Comparison / Local test build
+Base: VPSComparison-V2.1-SEO-test.zip. No Hugo build needed.
+
+Preview on Windows: extract the entire ZIP, open vpscomparison-main,
+double-click PREVIEW_WINDOWS.bat. In the browser enter http://127.0.0.1:8000/
+Or run from the project directory: python -m http.server 8000 --directory www
+Compare: http://127.0.0.1:8000/pricing/#value-comparison
+
+Changes:
+- /pricing/ compares 15 tracked self-managed/panel-assisted VPS/cloud plans.
+- Exact RAM size, average monthly budget, 12/24/36/48-month period, billing
+  model, and sorting; all rows are present in server-delivered static HTML.
+- Shows start rate, ongoing rate, allocated total, average monthly cost,
+  average cost per GB RAM, prepaid amount/term or flexible billing, source date.
+- Price history moved into default-closed sections on five pricing and five
+  review pages. The existing #price-history anchors are retained on reviews.
+- Home links to the new comparison section. Existing Finder unchanged.
+- Desktop table and mobile card layout; no change to main.css.
+- All 31 pages and all 127 database files preserved. No new URL or redirects.
+- Build generator updated: python tools/build_pricing.py
+
+Data: existing snapshot only. VPS rates dated 2026-12-03. No live prices
+were checked. Prepaid totals are allocated usage costs, not invoice amounts;
+renewals assumed unchanged, excludes taxes and extras. Cost per GB is not a
+performance measurement. Managed WordPress remains outside the VPS table.
+
+Validation: 1,149 internal link/resource references checked, no missing files
+or anchors. All old sponsored links and database bytes preserved. Chromium
+1366px and 390px browser checks used locally inlined assets because HTTP
+navigation is blocked in the test environment. Tested filtering, sorting,
+reset, empty result, calculator, archived history and home Finder rendering.
+No live Cloudflare deployment or Search Console validation. Test locally
+before publishing. For production Cloudflare Pages publish www/ as before.

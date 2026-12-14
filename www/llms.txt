@@ -27,3 +27,16 @@
 - Compare the amount due today, the renewal terms, and how long the instance will exist.
 - Public VPS prices were checked on 3 Dec 2026. Check the provider for current rates and the exact plan region.
 - Some provider links are affiliate links. The site displays those separately from product facts and ranking.
+
+## Pricing and costs
+- [VPS price comparison](https://www.vpscomparison.com/pricing/)
+- [hostinger pricing](https://www.vpscomparison.com/pricing/hostinger/)
+- [digitalocean pricing](https://www.vpscomparison.com/pricing/digitalocean/)
+- [vultr pricing](https://www.vpscomparison.com/pricing/vultr/)
+- [kinsta pricing](https://www.vpscomparison.com/pricing/kinsta/)
+- [wp-engine pricing](https://www.vpscomparison.com/pricing/wp-engine/)
+
+## Independent benchmarks
+- [Benchmark center](https://www.vpscomparison.com/benchmarks/)
+- [Hostinger KVM 1 benchmark](https://www.vpscomparison.com/benchmarks/hostinger/kvm-1/)
+- [Test methodology](https://www.vpscomparison.com/benchmarks/methodology/)

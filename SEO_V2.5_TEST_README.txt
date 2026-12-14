@@ -1,0 +1,7 @@
+V2.5 — seasonal offer integration
+Run PREVIEW_WINDOWS.bat (port 8001) or python -m http.server 8001 --directory www.
+Open http://127.0.0.1:8001/pricing/ to see Black Friday status directly below each recorded Hostinger starting price.
+The four matching offers come from database/promotions/black-friday.json. Catalog records remain untouched.
+After 2026-12-14 local date, labels switch to archived; rates remain recorded estimates until fresh verification.
+Build: python tools/build_pricing.py (includes promotion_ui.py).
+Validation: 32 URLs retained, all database files unchanged, local resource links and affiliate links checked; Chromium inline asset rendering at 1440px and 390px with 4/8GB filters, 36-month costs, Finder and archive dates tested. Actual browser HTTP navigation blocked by environment; local HTTP checked separately. No Cloudflare deployment performed.

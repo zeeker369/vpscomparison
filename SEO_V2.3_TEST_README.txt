@@ -1,0 +1,8 @@
+VPSComparison V2.3 — Price Changes & Black Friday test
+Base: V2.2. Run PREVIEW_WINDOWS.bat from the extracted vpscomparison-main directory.
+Preview /pricing/hostinger/, /reviews/hostinger/, /black-friday/.
+- All five review history tables removed from public review pages, replaced by compact links; #price-history anchors retained.
+- Pricing pages show recorded lows and latest observations, with a compact baseline/change-only archive. Explicit source backfills and partial observations excluded; raw snapshots untouched.
+- New permanent Black Friday & Cyber Monday page, links from home, pricing and footer. The 2026-11-27 to 2026-11-30 event lacks an archived price check. No sale price invented. Compare pre/post-event reference data separately.
+- database/promotions/black-friday.json is intentionally empty. See its README for documented offer fields. Rebuild with python tools/build_pricing.py after adding verified offers. Future-year event sections require generator update.
+- 32 public pages; original 127 database files unchanged; original site CSS and Finder unchanged. No live quote verification or Cloudflare deployment performed.

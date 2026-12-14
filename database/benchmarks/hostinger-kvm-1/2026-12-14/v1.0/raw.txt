@@ -1,0 +1,3591 @@
+Hostinger | KVM 1 | Boston 2, US | 3 round(s) | 2026-12-14T02:54:38+00:00
+Installing missing Ubuntu packages: sysbench, fio
+
+$ apt-get update
+Get:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble InRelease [256 kB]
+Get:3 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1312 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/main amd64 Packages [1401 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/main Translation-en [513 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble/main amd64 Components [464 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [259 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble/main amd64 c-n-f Metadata [30.5 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages [15.0 MB]
+Get:12 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [55.1 kB]
+Get:13 http://security.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [11.9 kB]
+Get:14 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1294 kB]
+Get:15 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [273 kB]
+Get:16 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [76.9 kB]
+Get:17 http://security.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [24.2 kB]
+Get:18 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1979 kB]
+Get:19 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [451 kB]
+Get:20 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Components [212 B]
+Get:21 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 c-n-f Metadata [444 B]
+Get:22 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+Get:23 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+Get:24 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+Get:25 http://archive.ubuntu.com/ubuntu noble/universe Translation-en [5982 kB]
+Get:26 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 c-n-f Metadata [468 B]
+Get:27 http://archive.ubuntu.com/ubuntu noble/universe amd64 Components [3871 kB]
+Get:28 http://archive.ubuntu.com/ubuntu noble/universe amd64 c-n-f Metadata [301 kB]
+Get:29 http://archive.ubuntu.com/ubuntu noble/restricted amd64 Packages [93.9 kB]
+Get:30 http://archive.ubuntu.com/ubuntu noble/restricted Translation-en [18.7 kB]
+Get:31 http://archive.ubuntu.com/ubuntu noble/restricted amd64 c-n-f Metadata [416 B]
+Get:32 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Packages [269 kB]
+Get:33 http://archive.ubuntu.com/ubuntu noble/multiverse Translation-en [118 kB]
+Get:34 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 Components [35.0 kB]
+Get:35 http://archive.ubuntu.com/ubuntu noble/multiverse amd64 c-n-f Metadata [8328 B]
+Get:36 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1549 kB]
+Get:37 http://archive.ubuntu.com/ubuntu noble-updates/main Translation-en [329 kB]
+Get:38 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [189 kB]
+Get:39 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 c-n-f Metadata [17.7 kB]
+Get:40 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1757 kB]
+Get:41 http://archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [363 kB]
+Get:42 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [389 kB]
+Get:43 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 c-n-f Metadata [34.9 kB]
+Get:44 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2082 kB]
+Get:45 http://archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [471 kB]
+Get:46 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Components [212 B]
+Get:47 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 c-n-f Metadata [456 B]
+Get:48 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+Get:49 http://archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [14.9 kB]
+Get:50 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+Get:51 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 c-n-f Metadata [656 B]
+Get:52 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [40.6 kB]
+Get:53 http://archive.ubuntu.com/ubuntu noble-backports/main Translation-en [9172 B]
+Get:54 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [5740 B]
+Get:55 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 c-n-f Metadata [368 B]
+Get:56 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [31.2 kB]
+Get:57 http://archive.ubuntu.com/ubuntu noble-backports/universe Translation-en [18.6 kB]
+Get:58 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [12.6 kB]
+Get:59 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 c-n-f Metadata [1588 B]
+Get:60 http://archive.ubuntu.com/ubuntu noble-backports/restricted amd64 Components [212 B]
+Get:61 http://archive.ubuntu.com/ubuntu noble-backports/restricted amd64 c-n-f Metadata [116 B]
+Get:62 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [748 B]
+Get:63 http://archive.ubuntu.com/ubuntu noble-backports/multiverse Translation-en [340 B]
+Get:64 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Components [212 B]
+Get:65 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 c-n-f Metadata [116 B]
+Fetched 42.0 MB in 5s (7863 kB/s)
+Reading package lists...
+
+
+
+$ apt-get install -y sysbench fio
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libboost-iostreams1.83.0 libboost-thread1.83.0 libdaxctl1 libgfapi0
+  libgfrpc0 libgfxdr0 libglusterfs0 libluajit2-5.1-2 libluajit2-5.1-common
+  libmysqlclient21 libnbd0 libndctl6 libpmem1 libpmemobj1 libpq5 librados2
+  librbd1 librdmacm1t64 mysql-common
+Suggested packages:
+  fio-examples gnuplot
+The following NEW packages will be installed:
+  fio libboost-iostreams1.83.0 libboost-thread1.83.0 libdaxctl1 libgfapi0
+  libgfrpc0 libgfxdr0 libglusterfs0 libluajit2-5.1-2 libluajit2-5.1-common
+  libmysqlclient21 libnbd0 libndctl6 libpmem1 libpmemobj1 libpq5 librados2
+  librbd1 librdmacm1t64 mysql-common sysbench
+0 upgraded, 21 newly installed, 0 to remove and 19 not upgraded.
+Need to get 11.3 MB of archives.
+After this operation, 49.6 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libgfxdr0 amd64 11.1-4ubuntu0.1 [20.1 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libglusterfs0 amd64 11.1-4ubuntu0.1 [266 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libgfrpc0 amd64 11.1-4ubuntu0.1 [40.7 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libgfapi0 amd64 11.1-4ubuntu0.1 [79.6 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble/universe amd64 libnbd0 amd64 1.20.0-1 [94.1 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble/main amd64 libdaxctl1 amd64 77-2ubuntu2 [21.4 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 libndctl6 amd64 77-2ubuntu2 [62.8 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble/main amd64 libpmem1 amd64 1.13.1-1.1ubuntu2 [84.8 kB]
+Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-iostreams1.83.0 amd64 1.83.0-2.1ubuntu3.3 [260 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libboost-thread1.83.0 amd64 1.83.0-2.1ubuntu3.3 [276 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 librdmacm1t64 amd64 50.0-2ubuntu0.2 [70.7 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 librados2 amd64 19.2.3-0ubuntu0.24.04.3 [4041 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble/main amd64 libpmemobj1 amd64 1.13.1-1.1ubuntu2 [116 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 librbd1 amd64 19.2.3-0ubuntu0.24.04.3 [3413 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 fio amd64 3.36-1ubuntu0.1 [590 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble/universe amd64 libluajit2-5.1-common all 2.1-20230410-1build1 [48.6 kB]
+Get:17 http://archive.ubuntu.com/ubuntu noble/universe amd64 libluajit2-5.1-2 amd64 2.1-20230410-1build1 [277 kB]
+Get:18 http://archive.ubuntu.com/ubuntu noble/main amd64 mysql-common all 5.8+1.1.0build1 [6746 B]
+Get:19 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libmysqlclient21 amd64 8.0.46-0ubuntu0.24.04.6 [1256 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libpq5 amd64 16.16-0ubuntu0.24.04.1 [155 kB]
+Get:21 http://archive.ubuntu.com/ubuntu noble/universe amd64 sysbench amd64 1.0.20+ds-6build2 [114 kB]
+Fetched 11.3 MB in 1s (8127 kB/s)
+Selecting previously unselected package libgfxdr0:amd64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 33327 files and directories currently installed.)
+Preparing to unpack .../00-libgfxdr0_11.1-4ubuntu0.1_amd64.deb ...
+Unpacking libgfxdr0:amd64 (11.1-4ubuntu0.1) ...
+Selecting previously unselected package libglusterfs0:amd64.
+Preparing to unpack .../01-libglusterfs0_11.1-4ubuntu0.1_amd64.deb ...
+Unpacking libglusterfs0:amd64 (11.1-4ubuntu0.1) ...
+Selecting previously unselected package libgfrpc0:amd64.
+Preparing to unpack .../02-libgfrpc0_11.1-4ubuntu0.1_amd64.deb ...
+Unpacking libgfrpc0:amd64 (11.1-4ubuntu0.1) ...
+Selecting previously unselected package libgfapi0:amd64.
+Preparing to unpack .../03-libgfapi0_11.1-4ubuntu0.1_amd64.deb ...
+Unpacking libgfapi0:amd64 (11.1-4ubuntu0.1) ...
+Selecting previously unselected package libnbd0.
+Preparing to unpack .../04-libnbd0_1.20.0-1_amd64.deb ...
+Unpacking libnbd0 (1.20.0-1) ...
+Selecting previously unselected package libdaxctl1:amd64.
+Preparing to unpack .../05-libdaxctl1_77-2ubuntu2_amd64.deb ...
+Unpacking libdaxctl1:amd64 (77-2ubuntu2) ...
+Selecting previously unselected package libndctl6:amd64.
+Preparing to unpack .../06-libndctl6_77-2ubuntu2_amd64.deb ...
+Unpacking libndctl6:amd64 (77-2ubuntu2) ...
+Selecting previously unselected package libpmem1:amd64.
+Preparing to unpack .../07-libpmem1_1.13.1-1.1ubuntu2_amd64.deb ...
+Unpacking libpmem1:amd64 (1.13.1-1.1ubuntu2) ...
+Selecting previously unselected package libboost-iostreams1.83.0:amd64.
+Preparing to unpack .../08-libboost-iostreams1.83.0_1.83.0-2.1ubuntu3.3_amd64.deb ...
+Unpacking libboost-iostreams1.83.0:amd64 (1.83.0-2.1ubuntu3.3) ...
+Selecting previously unselected package libboost-thread1.83.0:amd64.
+Preparing to unpack .../09-libboost-thread1.83.0_1.83.0-2.1ubuntu3.3_amd64.deb ...
+Unpacking libboost-thread1.83.0:amd64 (1.83.0-2.1ubuntu3.3) ...
+Selecting previously unselected package librdmacm1t64:amd64.
+Preparing to unpack .../10-librdmacm1t64_50.0-2ubuntu0.2_amd64.deb ...
+Unpacking librdmacm1t64:amd64 (50.0-2ubuntu0.2) ...
+Selecting previously unselected package librados2.
+Preparing to unpack .../11-librados2_19.2.3-0ubuntu0.24.04.3_amd64.deb ...
+Unpacking librados2 (19.2.3-0ubuntu0.24.04.3) ...
+Selecting previously unselected package libpmemobj1:amd64.
+Preparing to unpack .../12-libpmemobj1_1.13.1-1.1ubuntu2_amd64.deb ...
+Unpacking libpmemobj1:amd64 (1.13.1-1.1ubuntu2) ...
+Selecting previously unselected package librbd1.
+Preparing to unpack .../13-librbd1_19.2.3-0ubuntu0.24.04.3_amd64.deb ...
+Unpacking librbd1 (19.2.3-0ubuntu0.24.04.3) ...
+Selecting previously unselected package fio.
+Preparing to unpack .../14-fio_3.36-1ubuntu0.1_amd64.deb ...
+Unpacking fio (3.36-1ubuntu0.1) ...
+Selecting previously unselected package libluajit2-5.1-common.
+Preparing to unpack .../15-libluajit2-5.1-common_2.1-20230410-1build1_all.deb ...
+Unpacking libluajit2-5.1-common (2.1-20230410-1build1) ...
+Selecting previously unselected package libluajit2-5.1-2:amd64.
+Preparing to unpack .../16-libluajit2-5.1-2_2.1-20230410-1build1_amd64.deb ...
+Unpacking libluajit2-5.1-2:amd64 (2.1-20230410-1build1) ...
+Selecting previously unselected package mysql-common.
+Preparing to unpack .../17-mysql-common_5.8+1.1.0build1_all.deb ...
+Unpacking mysql-common (5.8+1.1.0build1) ...
+Selecting previously unselected package libmysqlclient21:amd64.
+Preparing to unpack .../18-libmysqlclient21_8.0.46-0ubuntu0.24.04.6_amd64.deb ...
+Unpacking libmysqlclient21:amd64 (8.0.46-0ubuntu0.24.04.6) ...
+Selecting previously unselected package libpq5:amd64.
+Preparing to unpack .../19-libpq5_16.16-0ubuntu0.24.04.1_amd64.deb ...
+Unpacking libpq5:amd64 (16.16-0ubuntu0.24.04.1) ...
+Selecting previously unselected package sysbench.
+Preparing to unpack .../20-sysbench_1.0.20+ds-6build2_amd64.deb ...
+Unpacking sysbench (1.0.20+ds-6build2) ...
+Setting up mysql-common (5.8+1.1.0build1) ...
+update-alternatives: using /etc/mysql/my.cnf.fallback to provide /etc/mysql/my.cnf (my.cnf) in auto mode
+Setting up libmysqlclient21:amd64 (8.0.46-0ubuntu0.24.04.6) ...
+Setting up libpq5:amd64 (16.16-0ubuntu0.24.04.1) ...
+Setting up libboost-thread1.83.0:amd64 (1.83.0-2.1ubuntu3.3) ...
+Setting up libnbd0 (1.20.0-1) ...
+Setting up libluajit2-5.1-common (2.1-20230410-1build1) ...
+Setting up libglusterfs0:amd64 (11.1-4ubuntu0.1) ...
+Setting up libboost-iostreams1.83.0:amd64 (1.83.0-2.1ubuntu3.3) ...
+Setting up libdaxctl1:amd64 (77-2ubuntu2) ...
+Setting up libndctl6:amd64 (77-2ubuntu2) ...
+Setting up librdmacm1t64:amd64 (50.0-2ubuntu0.2) ...
+Setting up libpmem1:amd64 (1.13.1-1.1ubuntu2) ...
+Setting up libluajit2-5.1-2:amd64 (2.1-20230410-1build1) ...
+Setting up libgfxdr0:amd64 (11.1-4ubuntu0.1) ...
+Setting up librados2 (19.2.3-0ubuntu0.24.04.3) ...
+Setting up sysbench (1.0.20+ds-6build2) ...
+Setting up libpmemobj1:amd64 (1.13.1-1.1ubuntu2) ...
+Setting up librbd1 (19.2.3-0ubuntu0.24.04.3) ...
+Setting up libgfrpc0:amd64 (11.1-4ubuntu0.1) ...
+Setting up libgfapi0:amd64 (11.1-4ubuntu0.1) ...
+Setting up fio (3.36-1ubuntu0.1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.13) ...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+
+
+$ sysbench --version
+sysbench 1.0.20
+
+
+
+$ fio --version
+fio-3.36
+
+
+
+$ curl --version
+curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+Release-Date: 2023-12-06, security patched: 8.5.0-2ubuntu10.16
+Protocols: dict file ftp ftps gopher gophers http https imap imaps ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp
+Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd
+
+
+
+$ lscpu -J
+{
+   "lscpu": [
+      {
+         "field": "Architecture:",
+         "data": "x86_64"
+      },{
+         "field": "CPU op-mode(s):",
+         "data": "32-bit, 64-bit"
+      },{
+         "field": "Address sizes:",
+         "data": "52 bits physical, 57 bits virtual"
+      },{
+         "field": "Byte Order:",
+         "data": "Little Endian"
+      },{
+         "field": "CPU(s):",
+         "data": "1"
+      },{
+         "field": "On-line CPU(s) list:",
+         "data": "0"
+      },{
+         "field": "Vendor ID:",
+         "data": "AuthenticAMD"
+      },{
+         "field": "BIOS Vendor ID:",
+         "data": "QEMU"
+      },{
+         "field": "Model name:",
+         "data": "AMD EPYC 9354P 32-Core Processor"
+      },{
+         "field": "BIOS Model name:",
+         "data": "pc-i440fx-11.1  CPU @ 2.0GHz"
+      },{
+         "field": "BIOS CPU family:",
+         "data": "1"
+      },{
+         "field": "CPU family:",
+         "data": "25"
+      },{
+         "field": "Model:",
+         "data": "17"
+      },{
+         "field": "Thread(s) per core:",
+         "data": "1"
+      },{
+         "field": "Core(s) per socket:",
+         "data": "1"
+      },{
+         "field": "Socket(s):",
+         "data": "1"
+      },{
+         "field": "Stepping:",
+         "data": "1"
+      },{
+         "field": "BogoMIPS:",
+         "data": "6499.94"
+      },{
+         "field": "Flags:",
+         "data": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw perfctr_core ssbd perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves user_shstk avx512_bf16 clzero xsaveerptr wbnoinvd arat avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid overflow_recov succor fsrm flush_l1d"
+      },{
+         "field": "Hypervisor vendor:",
+         "data": "KVM"
+      },{
+         "field": "Virtualization type:",
+         "data": "full"
+      },{
+         "field": "L1d cache:",
+         "data": "64 KiB (1 instance)"
+      },{
+         "field": "L1i cache:",
+         "data": "64 KiB (1 instance)"
+      },{
+         "field": "L2 cache:",
+         "data": "512 KiB (1 instance)"
+      },{
+         "field": "L3 cache:",
+         "data": "16 MiB (1 instance)"
+      },{
+         "field": "NUMA node(s):",
+         "data": "1"
+      },{
+         "field": "NUMA node0 CPU(s):",
+         "data": "0"
+      },{
+         "field": "Vulnerability Gather data sampling:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Indirect target selection:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Itlb multihit:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability L1tf:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Mds:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Meltdown:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Mmio stale data:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Reg file data sampling:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Retbleed:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Spec rstack overflow:",
+         "data": "Mitigation; Safe RET"
+      },{
+         "field": "Vulnerability Spec store bypass:",
+         "data": "Mitigation; Speculative Store Bypass disabled via prctl"
+      },{
+         "field": "Vulnerability Spectre v1:",
+         "data": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization"
+      },{
+         "field": "Vulnerability Spectre v2:",
+         "data": "Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected"
+      },{
+         "field": "Vulnerability Srbds:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Tsa:",
+         "data": "Mitigation; Clear CPU buffers"
+      },{
+         "field": "Vulnerability Tsx async abort:",
+         "data": "Not affected"
+      },{
+         "field": "Vulnerability Vmscape:",
+         "data": "Not affected"
+      }
+   ]
+}
+
+
+{"cpu_model": "AMD EPYC 9354P 32-Core Processor", "available_vcpu": 1, "reported_vcpu": "1", "virtualization": "KVM", "memory_total_kib": 4009172.0, "kernel": "6.8.0-155-generic", "architecture": "x86_64", "os": "Ubuntu 24.04.5 LTS", "filesystem_total_bytes": 50884108288, "filesystem_free_bytes": 49627238400}
+=== ROUND 1/3 ===
+  [1] CPU single ...
+
+$ sysbench cpu --cpu-max-prime=20000 --threads=1 --time=15 run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1653.50
+
+General statistics:
+    total time:                          15.0003s
+    total number of events:              24804
+
+Latency (ms):
+         min:                                    0.58
+         avg:                                    0.60
+         max:                                    5.52
+         95th percentile:                        0.62
+         sum:                                14989.32
+
+Threads fairness:
+    events (avg/stddev):           24804.0000/0.00
+    execution time (avg/stddev):   14.9893/0.00
+
+
+
+      cpu_single_eps=1653.500
+  [1] CPU all ...
+
+$ sysbench cpu --cpu-max-prime=20000 --threads=1 --time=15 run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1661.08
+
+General statistics:
+    total time:                          15.0004s
+    total number of events:              24918
+
+Latency (ms):
+         min:                                    0.58
+         avg:                                    0.60
+         max:                                    1.12
+         95th percentile:                        0.62
+         sum:                                14987.85
+
+Threads fairness:
+    events (avg/stddev):           24918.0000/0.00
+    execution time (avg/stddev):   14.9878/0.00
+
+
+
+      cpu_all_eps=1661.080
+  [1] Memory write ...
+
+$ sysbench memory --memory-block-size=1M --memory-total-size=20G --threads=1 --memory-oper=write --memory-access-mode=seq run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 1024KiB
+  total size: 20480MiB
+  operation: write
+  scope: global
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 20480 (31118.99 per second)
+
+20480.00 MiB transferred (31118.99 MiB/sec)
+
+
+General statistics:
+    total time:                          0.6574s
+    total number of events:              20480
+
+Latency (ms):
+         min:                                    0.03
+         avg:                                    0.03
+         max:                                    0.52
+         95th percentile:                        0.04
+         sum:                                  653.44
+
+Threads fairness:
+    events (avg/stddev):           20480.0000/0.00
+    execution time (avg/stddev):   0.6534/0.00
+
+
+
+      memory_write_mib_s=31118.990
+  [1] Memory read ...
+
+$ sysbench memory --memory-block-size=1M --memory-total-size=20G --threads=1 --memory-oper=read --memory-access-mode=seq run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 1024KiB
+  total size: 20480MiB
+  operation: read
+  scope: global
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 20480 (56443.60 per second)
+
+20480.00 MiB transferred (56443.60 MiB/sec)
+
+
+General statistics:
+    total time:                          0.3622s
+    total number of events:              20480
+
+Latency (ms):
+         min:                                    0.02
+         avg:                                    0.02
+         max:                                    0.10
+         95th percentile:                        0.02
+         sum:                                  358.91
+
+Threads fairness:
+    events (avg/stddev):           20480.0000/0.00
+    execution time (avg/stddev):   0.3589/0.00
+
+
+
+      memory_read_mib_s=56443.600
+  [1] Disk sequential write ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=1m --rw=write --iodepth=16 --ioengine=libaio --direct=1 --runtime=20 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797216945,
+  "timestamp_ms" : 1797216945791,
+  "time" : "Mon Dec 14 02:55:45 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797216925765,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 21,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "1m",
+        "rw" : "write",
+        "iodepth" : "16",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "20",
+        "numjobs" : "1",
+        "randrepeat" : "1"
+      },
+      "read" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "write" : {
+        "io_bytes" : 168606826496,
+        "io_kbytes" : 164655104,
+        "bw_bytes" : 8429498374,
+        "bw" : 8231932,
+        "iops" : 8038.996100,
+        "runtime" : 20002,
+        "total_ios" : 160796,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 26740,
+          "max" : 1581093,
+          "mean" : 47986.492400,
+          "stddev" : 11929.753861,
+          "N" : 160796
+        },
+        "clat_ns" : {
+          "min" : 317816,
+          "max" : 8466084,
+          "mean" : 1941588.822390,
+          "stddev" : 146312.633337,
+          "N" : 160796,
+          "percentile" : {
+            "1.000000" : 1302528,
+            "5.000000" : 1875968,
+            "10.000000" : 1908736,
+            "20.000000" : 1925120,
+            "30.000000" : 1941504,
+            "40.000000" : 1941504,
+            "50.000000" : 1957888,
+            "60.000000" : 1957888,
+            "70.000000" : 1957888,
+            "80.000000" : 1974272,
+            "90.000000" : 1990656,
+            "95.000000" : 2007040,
+            "99.000000" : 2113536,
+            "99.500000" : 2277376,
+            "99.900000" : 3162112,
+            "99.950000" : 3719168,
+            "99.990000" : 5079040
+          }
+        },
+        "lat_ns" : {
+          "min" : 402616,
+          "max" : 8507803,
+          "mean" : 1989575.314790,
+          "stddev" : 144812.529248,
+          "N" : 160796
+        },
+        "bw_min" : 8157184,
+        "bw_max" : 9832448,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 8238526.358974,
+        "bw_dev" : 262032.796926,
+        "bw_samples" : 39,
+        "iops_min" : 7966,
+        "iops_max" : 9602,
+        "iops_mean" : 8045.435897,
+        "iops_stddev" : 255.891403,
+        "iops_samples" : 39
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 20001,
+      "usr_cpu" : 12.954352,
+      "sys_cpu" : 28.833558,
+      "ctx" : 158372,
+      "majf" : 0,
+      "minf" : 12,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 99.990671,
+        "32" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999378,
+        "8" : 0.000000,
+        "16" : 0.100000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.039802,
+        "750" : 0.197144,
+        "1000" : 0.263688
+      },
+      "latency_ms" : {
+        "2" : 92.960024,
+        "4" : 6.500162,
+        "10" : 0.039180,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 16,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 0,
+      "write_ios" : 169743,
+      "read_sectors" : 0,
+      "write_sectors" : 327313608,
+      "read_merges" : 0,
+      "write_merges" : 0,
+      "read_ticks" : 0,
+      "write_ticks" : 329376,
+      "in_queue" : 329375,
+      "util" : 58.787606
+    }
+  ]
+}
+
+
+      disk_1m_write_mib_s=8038.996
+  [1] Disk sequential read ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=1m --rw=read --iodepth=16 --ioengine=libaio --direct=1 --runtime=20 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797216966,
+  "timestamp_ms" : 1797216966021,
+  "time" : "Mon Dec 14 02:56:06 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797216945996,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 21,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "1m",
+        "rw" : "read",
+        "iodepth" : "16",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "20",
+        "numjobs" : "1",
+        "randrepeat" : "1"
+      },
+      "read" : {
+        "io_bytes" : 168587952128,
+        "io_kbytes" : 164636672,
+        "bw_bytes" : 8428554750,
+        "bw" : 8231010,
+        "iops" : 8038.096190,
+        "runtime" : 20002,
+        "total_ios" : 160778,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 28049,
+          "max" : 1507665,
+          "mean" : 42046.653398,
+          "stddev" : 11283.537510,
+          "N" : 160778
+        },
+        "clat_ns" : {
+          "min" : 384465,
+          "max" : 8746073,
+          "mean" : 1947602.795016,
+          "stddev" : 172742.579689,
+          "N" : 160778,
+          "percentile" : {
+            "1.000000" : 1171456,
+            "5.000000" : 1810432,
+            "10.000000" : 1859584,
+            "20.000000" : 1892352,
+            "30.000000" : 1925120,
+            "40.000000" : 1941504,
+            "50.000000" : 1957888,
+            "60.000000" : 1974272,
+            "70.000000" : 1990656,
+            "80.000000" : 2007040,
+            "90.000000" : 2056192,
+            "95.000000" : 2088960,
+            "99.000000" : 2211840,
+            "99.500000" : 2310144,
+            "99.900000" : 3457024,
+            "99.950000" : 3981312,
+            "99.990000" : 5406720
+          }
+        },
+        "lat_ns" : {
+          "min" : 417446,
+          "max" : 8796182,
+          "mean" : 1989649.448413,
+          "stddev" : 171822.450190,
+          "N" : 160778
+        },
+        "bw_min" : 8183808,
+        "bw_max" : 9752576,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 8238106.256410,
+        "bw_dev" : 248927.848431,
+        "bw_samples" : 39,
+        "iops_min" : 7992,
+        "iops_max" : 9524,
+        "iops_mean" : 8045.025641,
+        "iops_stddev" : 243.093602,
+        "iops_samples" : 39
+      },
+      "write" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 20001,
+      "usr_cpu" : 2.209890,
+      "sys_cpu" : 43.952802,
+      "ctx" : 126646,
+      "majf" : 0,
+      "minf" : 4109,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 99.990670,
+        "32" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999378,
+        "8" : 0.000000,
+        "16" : 0.100000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.031721,
+        "750" : 0.397442,
+        "1000" : 0.389979
+      },
+      "latency_ms" : {
+        "2" : 73.564791,
+        "4" : 25.566309,
+        "10" : 0.049758,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 16,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 169851,
+      "write_ios" : 79,
+      "read_sectors" : 327440384,
+      "write_sectors" : 1160,
+      "read_merges" : 0,
+      "write_merges" : 66,
+      "read_ticks" : 329136,
+      "write_ticks" : 24,
+      "in_queue" : 329159,
+      "util" : 65.323388
+    }
+  ]
+}
+
+
+      disk_1m_read_mib_s=8038.096
+  [1] Disk random mixed ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=4k --rw=randrw --iodepth=32 --ioengine=libaio --direct=1 --runtime=30 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1 --rwmixread=70
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797216996,
+  "timestamp_ms" : 1797216996237,
+  "time" : "Mon Dec 14 02:56:36 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797216966220,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 31,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "4k",
+        "rw" : "randrw",
+        "iodepth" : "32",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "30",
+        "numjobs" : "1",
+        "randrepeat" : "1",
+        "rwmixread" : "70"
+      },
+      "read" : {
+        "io_bytes" : 7397515264,
+        "io_kbytes" : 7224136,
+        "bw_bytes" : 246575622,
+        "bw" : 240796,
+        "iops" : 60199.126696,
+        "runtime" : 30001,
+        "total_ios" : 1806034,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 4289,
+          "max" : 1400798,
+          "mean" : 7334.496233,
+          "stddev" : 4899.761630,
+          "N" : 1806034
+        },
+        "clat_ns" : {
+          "min" : 50279,
+          "max" : 3265781,
+          "mean" : 468152.792934,
+          "stddev" : 74425.310122,
+          "N" : 1806034,
+          "percentile" : {
+            "1.000000" : 226304,
+            "5.000000" : 321536,
+            "10.000000" : 370688,
+            "20.000000" : 428032,
+            "30.000000" : 452608,
+            "40.000000" : 468992,
+            "50.000000" : 481280,
+            "60.000000" : 493568,
+            "70.000000" : 505856,
+            "80.000000" : 518144,
+            "90.000000" : 536576,
+            "95.000000" : 552960,
+            "99.000000" : 602112,
+            "99.500000" : 626688,
+            "99.900000" : 749568,
+            "99.950000" : 872448,
+            "99.990000" : 1662976
+          }
+        },
+        "lat_ns" : {
+          "min" : 67029,
+          "max" : 3270351,
+          "mean" : 475487.289167,
+          "stddev" : 74001.540149,
+          "N" : 1806034
+        },
+        "bw_min" : 235201,
+        "bw_max" : 270123,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 241073.423729,
+        "bw_dev" : 4538.691416,
+        "bw_samples" : 59,
+        "iops_min" : 58800,
+        "iops_max" : 67530,
+        "iops_mean" : 60268.338983,
+        "iops_stddev" : 1134.595669,
+        "iops_samples" : 59
+      },
+      "write" : {
+        "io_bytes" : 3171688448,
+        "io_kbytes" : 3097352,
+        "bw_bytes" : 105719424,
+        "bw" : 103241,
+        "iops" : 25810.406320,
+        "runtime" : 30001,
+        "total_ios" : 774338,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 4530,
+          "max" : 1372799,
+          "mean" : 7827.233353,
+          "stddev" : 5242.971232,
+          "N" : 774338
+        },
+        "clat_ns" : {
+          "min" : 17010,
+          "max" : 2280314,
+          "mean" : 121354.404249,
+          "stddev" : 107083.974589,
+          "N" : 774338,
+          "percentile" : {
+            "1.000000" : 38144,
+            "5.000000" : 45824,
+            "10.000000" : 51456,
+            "20.000000" : 59136,
+            "30.000000" : 66048,
+            "40.000000" : 73216,
+            "50.000000" : 80384,
+            "60.000000" : 91648,
+            "70.000000" : 108032,
+            "80.000000" : 144384,
+            "90.000000" : 280576,
+            "95.000000" : 354304,
+            "99.000000" : 518144,
+            "99.500000" : 626688,
+            "99.900000" : 839680,
+            "99.950000" : 913408,
+            "99.990000" : 1089536
+          }
+        },
+        "lat_ns" : {
+          "min" : 32800,
+          "max" : 2285924,
+          "mean" : 129181.637601,
+          "stddev" : 107988.402971,
+          "N" : 774338
+        },
+        "bw_min" : 100463,
+        "bw_max" : 115672,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 103389.813559,
+        "bw_dev" : 2065.606728,
+        "bw_samples" : 59,
+        "iops_min" : 25115,
+        "iops_max" : 28918,
+        "iops_mean" : 25847.406780,
+        "iops_stddev" : 516.403749,
+        "iops_samples" : 59
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 30000,
+      "usr_cpu" : 13.640000,
+      "sys_cpu" : 64.916667,
+      "ctx" : 712741,
+      "majf" : 0,
+      "minf" : 14,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 0.100000,
+        "32" : 99.998799,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999961,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.100000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.010000,
+        "50" : 2.535061,
+        "100" : 17.218176,
+        "250" : 7.414357,
+        "500" : 48.124379,
+        "750" : 24.573705,
+        "1000" : 0.106729
+      },
+      "latency_ms" : {
+        "2" : 0.026237,
+        "4" : 0.010000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 32,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 1799551,
+      "write_ios" : 771697,
+      "read_sectors" : 14396408,
+      "write_sectors" : 6173704,
+      "read_merges" : 0,
+      "write_merges" : 14,
+      "read_ticks" : 748829,
+      "write_ticks" : 32446,
+      "in_queue" : 781274,
+      "util" : 78.695638
+    }
+  ]
+}
+
+
+      disk_4k_read_mib_s=235.153, disk_4k_read_iops=60199.127, disk_4k_write_mib_s=100.822, disk_4k_write_iops=25810.406
+  [1] Ping Cloudflare ...
+
+$ ping -n -c 10 -W 2 -q 1.1.1.1
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+
+--- 1.1.1.1 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9015ms
+rtt min/avg/max/mdev = 7.388/7.506/7.944/0.151 ms
+
+
+      ping_cloudflare_ms=7.506, ping_cloudflare_loss_pct=0.000
+  [1] Ping Google ...
+
+$ ping -n -c 10 -W 2 -q 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9017ms
+rtt min/avg/max/mdev = 5.875/5.925/5.974/0.029 ms
+
+
+      ping_google_ms=5.925, ping_google_loss_pct=0.000
+  [1] Download ...
+
+$ curl -f -sS --connect-timeout 15 --max-time 120 -o /dev/null -w '%{http_code} %{size_download} %{speed_download}' -H 'Cache-Control: no-cache' 'https://speed.cloudflare.com/__down?bytes=100000000'
+403 0 0
+curl: (22) The requested URL returned error: 403
+
+      FAILED: exit status 22
+  [1] Upload ...
+
+$ curl -f -sS --connect-timeout 15 --max-time 120 -o /dev/null -w '%{http_code} %{size_upload} %{speed_upload}' -H 'Cache-Control: no-cache' -H 'Content-Type: application/octet-stream' --data-binary @/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/upload.bin https://speed.cloudflare.com/__up
+200 20000000 75325311
+
+      upload_mbps=602.602
+=== ROUND 2/3 ===
+  [2] CPU single ...
+
+$ sysbench cpu --cpu-max-prime=20000 --threads=1 --time=15 run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1664.45
+
+General statistics:
+    total time:                          15.0006s
+    total number of events:              24969
+
+Latency (ms):
+         min:                                    0.58
+         avg:                                    0.60
+         max:                                    5.21
+         95th percentile:                        0.61
+         sum:                                14989.93
+
+Threads fairness:
+    events (avg/stddev):           24969.0000/0.00
+    execution time (avg/stddev):   14.9899/0.00
+
+
+
+      cpu_single_eps=1664.450
+  [2] CPU all ...
+
+$ sysbench cpu --cpu-max-prime=20000 --threads=1 --time=15 run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1664.63
+
+General statistics:
+    total time:                          15.0003s
+    total number of events:              24971
+
+Latency (ms):
+         min:                                    0.58
+         avg:                                    0.60
+         max:                                    1.63
+         95th percentile:                        0.62
+         sum:                                14989.46
+
+Threads fairness:
+    events (avg/stddev):           24971.0000/0.00
+    execution time (avg/stddev):   14.9895/0.00
+
+
+
+      cpu_all_eps=1664.630
+  [2] Memory write ...
+
+$ sysbench memory --memory-block-size=1M --memory-total-size=20G --threads=1 --memory-oper=write --memory-access-mode=seq run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 1024KiB
+  total size: 20480MiB
+  operation: write
+  scope: global
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 20480 (31529.67 per second)
+
+20480.00 MiB transferred (31529.67 MiB/sec)
+
+
+General statistics:
+    total time:                          0.6489s
+    total number of events:              20480
+
+Latency (ms):
+         min:                                    0.03
+         avg:                                    0.03
+         max:                                    0.10
+         95th percentile:                        0.04
+         sum:                                  645.13
+
+Threads fairness:
+    events (avg/stddev):           20480.0000/0.00
+    execution time (avg/stddev):   0.6451/0.00
+
+
+
+      memory_write_mib_s=31529.670
+  [2] Memory read ...
+
+$ sysbench memory --memory-block-size=1M --memory-total-size=20G --threads=1 --memory-oper=read --memory-access-mode=seq run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 1024KiB
+  total size: 20480MiB
+  operation: read
+  scope: global
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 20480 (53756.85 per second)
+
+20480.00 MiB transferred (53756.85 MiB/sec)
+
+
+General statistics:
+    total time:                          0.3803s
+    total number of events:              20480
+
+Latency (ms):
+         min:                                    0.02
+         avg:                                    0.02
+         max:                                    0.49
+         95th percentile:                        0.02
+         sum:                                  376.70
+
+Threads fairness:
+    events (avg/stddev):           20480.0000/0.00
+    execution time (avg/stddev):   0.3767/0.00
+
+
+
+      memory_read_mib_s=53756.850
+  [2] Disk sequential write ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=1m --rw=write --iodepth=16 --ioengine=libaio --direct=1 --runtime=20 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797217075,
+  "timestamp_ms" : 1797217075941,
+  "time" : "Mon Dec 14 02:57:55 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797217055921,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 21,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "1m",
+        "rw" : "write",
+        "iodepth" : "16",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "20",
+        "numjobs" : "1",
+        "randrepeat" : "1"
+      },
+      "read" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "write" : {
+        "io_bytes" : 168626749440,
+        "io_kbytes" : 164674560,
+        "bw_bytes" : 8430072961,
+        "bw" : 8232493,
+        "iops" : 8039.544068,
+        "runtime" : 20003,
+        "total_ios" : 160815,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 26340,
+          "max" : 1045556,
+          "mean" : 51044.259273,
+          "stddev" : 13242.567952,
+          "N" : 160815
+        },
+        "clat_ns" : {
+          "min" : 361128,
+          "max" : 6738799,
+          "mean" : 1938342.284694,
+          "stddev" : 143776.015382,
+          "N" : 160815,
+          "percentile" : {
+            "1.000000" : 1220608,
+            "5.000000" : 1875968,
+            "10.000000" : 1908736,
+            "20.000000" : 1925120,
+            "30.000000" : 1941504,
+            "40.000000" : 1941504,
+            "50.000000" : 1957888,
+            "60.000000" : 1957888,
+            "70.000000" : 1957888,
+            "80.000000" : 1974272,
+            "90.000000" : 1990656,
+            "95.000000" : 2007040,
+            "99.000000" : 2088960,
+            "99.500000" : 2179072,
+            "99.900000" : 3063808,
+            "99.950000" : 3653632,
+            "99.990000" : 5013504
+          }
+        },
+        "lat_ns" : {
+          "min" : 419019,
+          "max" : 6817359,
+          "mean" : 1989386.543967,
+          "stddev" : 141966.046496,
+          "N" : 160815
+        },
+        "bw_min" : 8194048,
+        "bw_max" : 9840640,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 8239891.692308,
+        "bw_dev" : 263076.914876,
+        "bw_samples" : 39,
+        "iops_min" : 8002,
+        "iops_max" : 9610,
+        "iops_mean" : 8046.769231,
+        "iops_stddev" : 256.911050,
+        "iops_samples" : 39
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 20002,
+      "usr_cpu" : 10.883912,
+      "sys_cpu" : 33.186681,
+      "ctx" : 158818,
+      "majf" : 0,
+      "minf" : 14,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 99.990673,
+        "32" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999378,
+        "8" : 0.000000,
+        "16" : 0.100000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.052856,
+        "750" : 0.305942,
+        "1000" : 0.364394
+      },
+      "latency_ms" : {
+        "2" : 92.919815,
+        "4" : 6.325902,
+        "10" : 0.031092,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 16,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 0,
+      "write_ios" : 209723,
+      "read_sectors" : 0,
+      "write_sectors" : 327358520,
+      "read_merges" : 0,
+      "write_merges" : 4,
+      "read_ticks" : 0,
+      "write_ticks" : 405159,
+      "in_queue" : 405159,
+      "util" : 56.326326
+    }
+  ]
+}
+
+
+      disk_1m_write_mib_s=8039.544
+  [2] Disk sequential read ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=1m --rw=read --iodepth=16 --ioengine=libaio --direct=1 --runtime=20 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797217096,
+  "timestamp_ms" : 1797217096166,
+  "time" : "Mon Dec 14 02:58:16 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797217076140,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 21,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "1m",
+        "rw" : "read",
+        "iodepth" : "16",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "20",
+        "numjobs" : "1",
+        "randrepeat" : "1"
+      },
+      "read" : {
+        "io_bytes" : 168583757824,
+        "io_kbytes" : 164632576,
+        "bw_bytes" : 8428345056,
+        "bw" : 8230805,
+        "iops" : 8037.896210,
+        "runtime" : 20002,
+        "total_ios" : 160774,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 28071,
+          "max" : 629397,
+          "mean" : 45033.656586,
+          "stddev" : 12140.105977,
+          "N" : 160774
+        },
+        "clat_ns" : {
+          "min" : 342418,
+          "max" : 20080283,
+          "mean" : 1944661.250575,
+          "stddev" : 209230.216789,
+          "N" : 160774,
+          "percentile" : {
+            "1.000000" : 1036288,
+            "5.000000" : 1794048,
+            "10.000000" : 1843200,
+            "20.000000" : 1892352,
+            "30.000000" : 1908736,
+            "40.000000" : 1941504,
+            "50.000000" : 1957888,
+            "60.000000" : 1974272,
+            "70.000000" : 1990656,
+            "80.000000" : 2007040,
+            "90.000000" : 2056192,
+            "95.000000" : 2088960,
+            "99.000000" : 2244608,
+            "99.500000" : 2539520,
+            "99.900000" : 3948544,
+            "99.950000" : 4685824,
+            "99.990000" : 6782976
+          }
+        },
+        "lat_ns" : {
+          "min" : 402327,
+          "max" : 20124332,
+          "mean" : 1989694.907162,
+          "stddev" : 208432.239071,
+          "N" : 160774
+        },
+        "bw_min" : 8194048,
+        "bw_max" : 9746432,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 8237896.205128,
+        "bw_dev" : 247922.763847,
+        "bw_samples" : 39,
+        "iops_min" : 8002,
+        "iops_max" : 9518,
+        "iops_mean" : 8044.820513,
+        "iops_stddev" : 242.112074,
+        "iops_samples" : 39
+      },
+      "write" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 20001,
+      "usr_cpu" : 1.749913,
+      "sys_cpu" : 46.657667,
+      "ctx" : 120465,
+      "majf" : 0,
+      "minf" : 4108,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 99.990670,
+        "32" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999378,
+        "8" : 0.000000,
+        "16" : 0.100000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.018660,
+        "750" : 0.272432,
+        "1000" : 0.651847
+      },
+      "latency_ms" : {
+        "2" : 73.572841,
+        "4" : 25.389055,
+        "10" : 0.093921,
+        "20" : 0.010000,
+        "50" : 0.010000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 16,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 199726,
+      "write_ios" : 3,
+      "read_sectors" : 327460864,
+      "write_sectors" : 56,
+      "read_merges" : 0,
+      "write_merges" : 4,
+      "read_ticks" : 381367,
+      "write_ticks" : 1,
+      "in_queue" : 381367,
+      "util" : 65.787366
+    }
+  ]
+}
+
+
+      disk_1m_read_mib_s=8037.896
+  [2] Disk random mixed ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=4k --rw=randrw --iodepth=32 --ioengine=libaio --direct=1 --runtime=30 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1 --rwmixread=70
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797217126,
+  "timestamp_ms" : 1797217126388,
+  "time" : "Mon Dec 14 02:58:46 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797217096364,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 31,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "4k",
+        "rw" : "randrw",
+        "iodepth" : "32",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "30",
+        "numjobs" : "1",
+        "randrepeat" : "1",
+        "rwmixread" : "70"
+      },
+      "read" : {
+        "io_bytes" : 7397494784,
+        "io_kbytes" : 7224116,
+        "bw_bytes" : 246574940,
+        "bw" : 240795,
+        "iops" : 60198.960035,
+        "runtime" : 30001,
+        "total_ios" : 1806029,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 4260,
+          "max" : 502318,
+          "mean" : 7299.551473,
+          "stddev" : 4403.995036,
+          "N" : 1806029
+        },
+        "clat_ns" : {
+          "min" : 63369,
+          "max" : 2608234,
+          "mean" : 465432.776063,
+          "stddev" : 77224.294941,
+          "N" : 1806029,
+          "percentile" : {
+            "1.000000" : 205824,
+            "5.000000" : 309248,
+            "10.000000" : 358400,
+            "20.000000" : 423936,
+            "30.000000" : 452608,
+            "40.000000" : 468992,
+            "50.000000" : 481280,
+            "60.000000" : 493568,
+            "70.000000" : 505856,
+            "80.000000" : 518144,
+            "90.000000" : 536576,
+            "95.000000" : 552960,
+            "99.000000" : 593920,
+            "99.500000" : 618496,
+            "99.900000" : 757760,
+            "99.950000" : 856064,
+            "99.990000" : 1302528
+          }
+        },
+        "lat_ns" : {
+          "min" : 71170,
+          "max" : 2617103,
+          "mean" : 472732.327536,
+          "stddev" : 76818.901486,
+          "N" : 1806029
+        },
+        "bw_min" : 236904,
+        "bw_max" : 273984,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 241071.050847,
+        "bw_dev" : 4775.215573,
+        "bw_samples" : 59,
+        "iops_min" : 59226,
+        "iops_max" : 68496,
+        "iops_mean" : 60267.762712,
+        "iops_stddev" : 1193.803893,
+        "iops_samples" : 59
+      },
+      "write" : {
+        "io_bytes" : 3171680256,
+        "io_kbytes" : 3097344,
+        "bw_bytes" : 105719151,
+        "bw" : 103241,
+        "iops" : 25810.339655,
+        "runtime" : 30001,
+        "total_ios" : 774336,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 4480,
+          "max" : 608858,
+          "mean" : 7774.643170,
+          "stddev" : 4601.216089,
+          "N" : 774336
+        },
+        "clat_ns" : {
+          "min" : 21321,
+          "max" : 2106524,
+          "mean" : 127759.926318,
+          "stddev" : 119047.094354,
+          "N" : 774336,
+          "percentile" : {
+            "1.000000" : 37632,
+            "5.000000" : 45312,
+            "10.000000" : 50432,
+            "20.000000" : 58112,
+            "30.000000" : 64768,
+            "40.000000" : 71168,
+            "50.000000" : 79360,
+            "60.000000" : 89600,
+            "70.000000" : 108032,
+            "80.000000" : 160768,
+            "90.000000" : 305152,
+            "95.000000" : 387072,
+            "99.000000" : 561152,
+            "99.500000" : 667648,
+            "99.900000" : 888832,
+            "99.950000" : 962560,
+            "99.990000" : 1122304
+          }
+        },
+        "lat_ns" : {
+          "min" : 33439,
+          "max" : 2114215,
+          "mean" : 135534.569488,
+          "stddev" : 119980.731055,
+          "N" : 774336
+        },
+        "bw_min" : 100704,
+        "bw_max" : 117224,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 103390.237288,
+        "bw_dev" : 2155.368761,
+        "bw_samples" : 59,
+        "iops_min" : 25176,
+        "iops_max" : 29306,
+        "iops_mean" : 25847.559322,
+        "iops_stddev" : 538.842190,
+        "iops_samples" : 59
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 30000,
+      "usr_cpu" : 14.020000,
+      "sys_cpu" : 64.420000,
+      "ctx" : 724884,
+      "majf" : 0,
+      "minf" : 14,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 0.100000,
+        "32" : 99.998799,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999961,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.100000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 2.833979,
+        "100" : 17.123740,
+        "250" : 6.579379,
+        "500" : 48.662728,
+        "750" : 24.638569,
+        "1000" : 0.137384
+      },
+      "latency_ms" : {
+        "2" : 0.020734,
+        "4" : 0.010000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 32,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 1799518,
+      "write_ios" : 771674,
+      "read_sectors" : 14396144,
+      "write_sectors" : 6173456,
+      "read_merges" : 0,
+      "write_merges" : 5,
+      "read_ticks" : 732845,
+      "write_ticks" : 32026,
+      "in_queue" : 764871,
+      "util" : 77.430660
+    }
+  ]
+}
+
+
+      disk_4k_read_mib_s=235.152, disk_4k_read_iops=60198.960, disk_4k_write_mib_s=100.822, disk_4k_write_iops=25810.340
+  [2] Ping Cloudflare ...
+
+$ ping -n -c 10 -W 2 -q 1.1.1.1
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+
+--- 1.1.1.1 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 7.377/7.473/7.706/0.096 ms
+
+
+      ping_cloudflare_ms=7.473, ping_cloudflare_loss_pct=0.000
+  [2] Ping Google ...
+
+$ ping -n -c 10 -W 2 -q 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9015ms
+rtt min/avg/max/mdev = 5.836/5.930/5.998/0.047 ms
+
+
+      ping_google_ms=5.930, ping_google_loss_pct=0.000
+  [2] Download ...
+
+$ curl -f -sS --connect-timeout 15 --max-time 120 -o /dev/null -w '%{http_code} %{size_download} %{speed_download}' -H 'Cache-Control: no-cache' 'https://speed.cloudflare.com/__down?bytes=100000000'
+403 0 0
+curl: (22) The requested URL returned error: 403
+
+      FAILED: exit status 22
+  [2] Upload ...
+
+$ curl -f -sS --connect-timeout 15 --max-time 120 -o /dev/null -w '%{http_code} %{size_upload} %{speed_upload}' -H 'Cache-Control: no-cache' -H 'Content-Type: application/octet-stream' --data-binary @/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/upload.bin https://speed.cloudflare.com/__up
+200 20000000 74046649
+
+      upload_mbps=592.373
+=== ROUND 3/3 ===
+  [3] CPU single ...
+
+$ sysbench cpu --cpu-max-prime=20000 --threads=1 --time=15 run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1665.01
+
+General statistics:
+    total time:                          15.0005s
+    total number of events:              24977
+
+Latency (ms):
+         min:                                    0.59
+         avg:                                    0.60
+         max:                                    1.62
+         95th percentile:                        0.61
+         sum:                                14990.50
+
+Threads fairness:
+    events (avg/stddev):           24977.0000/0.00
+    execution time (avg/stddev):   14.9905/0.00
+
+
+
+      cpu_single_eps=1665.010
+  [3] CPU all ...
+
+$ sysbench cpu --cpu-max-prime=20000 --threads=1 --time=15 run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 20000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1663.71
+
+General statistics:
+    total time:                          15.0002s
+    total number of events:              24957
+
+Latency (ms):
+         min:                                    0.58
+         avg:                                    0.60
+         max:                                    1.71
+         95th percentile:                        0.61
+         sum:                                14989.04
+
+Threads fairness:
+    events (avg/stddev):           24957.0000/0.00
+    execution time (avg/stddev):   14.9890/0.00
+
+
+
+      cpu_all_eps=1663.710
+  [3] Memory write ...
+
+$ sysbench memory --memory-block-size=1M --memory-total-size=20G --threads=1 --memory-oper=write --memory-access-mode=seq run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 1024KiB
+  total size: 20480MiB
+  operation: write
+  scope: global
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 20480 (31433.43 per second)
+
+20480.00 MiB transferred (31433.43 MiB/sec)
+
+
+General statistics:
+    total time:                          0.6509s
+    total number of events:              20480
+
+Latency (ms):
+         min:                                    0.03
+         avg:                                    0.03
+         max:                                    0.10
+         95th percentile:                        0.04
+         sum:                                  647.30
+
+Threads fairness:
+    events (avg/stddev):           20480.0000/0.00
+    execution time (avg/stddev):   0.6473/0.00
+
+
+
+      memory_write_mib_s=31433.430
+  [3] Memory read ...
+
+$ sysbench memory --memory-block-size=1M --memory-total-size=20G --threads=1 --memory-oper=read --memory-access-mode=seq run
+sysbench 1.0.20 (using system LuaJIT 2.1.0-beta3)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Running memory speed test with the following options:
+  block size: 1024KiB
+  total size: 20480MiB
+  operation: read
+  scope: global
+
+Initializing worker threads...
+
+Threads started!
+
+Total operations: 20480 (54936.00 per second)
+
+20480.00 MiB transferred (54936.00 MiB/sec)
+
+
+General statistics:
+    total time:                          0.3722s
+    total number of events:              20480
+
+Latency (ms):
+         min:                                    0.02
+         avg:                                    0.02
+         max:                                    0.08
+         95th percentile:                        0.02
+         sum:                                  368.81
+
+Threads fairness:
+    events (avg/stddev):           20480.0000/0.00
+    execution time (avg/stddev):   0.3688/0.00
+
+
+
+      memory_read_mib_s=54936.000
+  [3] Disk sequential write ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=1m --rw=write --iodepth=16 --ioengine=libaio --direct=1 --runtime=20 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797217206,
+  "timestamp_ms" : 1797217206092,
+  "time" : "Mon Dec 14 03:00:06 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797217186064,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 21,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "1m",
+        "rw" : "write",
+        "iodepth" : "16",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "20",
+        "numjobs" : "1",
+        "randrepeat" : "1"
+      },
+      "read" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "write" : {
+        "io_bytes" : 168625700864,
+        "io_kbytes" : 164673536,
+        "bw_bytes" : 8430441999,
+        "bw" : 8232853,
+        "iops" : 8039.896010,
+        "runtime" : 20002,
+        "total_ios" : 160814,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 28360,
+          "max" : 917870,
+          "mean" : 53021.797586,
+          "stddev" : 14869.487779,
+          "N" : 160814
+        },
+        "clat_ns" : {
+          "min" : 351820,
+          "max" : 10988974,
+          "mean" : 1936213.668431,
+          "stddev" : 174043.107572,
+          "N" : 160814,
+          "percentile" : {
+            "1.000000" : 1155072,
+            "5.000000" : 1826816,
+            "10.000000" : 1875968,
+            "20.000000" : 1908736,
+            "30.000000" : 1925120,
+            "40.000000" : 1941504,
+            "50.000000" : 1941504,
+            "60.000000" : 1957888,
+            "70.000000" : 1957888,
+            "80.000000" : 1974272,
+            "90.000000" : 1990656,
+            "95.000000" : 2023424,
+            "99.000000" : 2277376,
+            "99.500000" : 2539520,
+            "99.900000" : 3457024,
+            "99.950000" : 3850240,
+            "99.990000" : 5537792
+          }
+        },
+        "lat_ns" : {
+          "min" : 383229,
+          "max" : 11023894,
+          "mean" : 1989235.466017,
+          "stddev" : 172453.033842,
+          "N" : 160814
+        },
+        "bw_min" : 8196096,
+        "bw_max" : 9840640,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 8240574.358974,
+        "bw_dev" : 262972.563716,
+        "bw_samples" : 39,
+        "iops_min" : 8004,
+        "iops_max" : 9610,
+        "iops_mean" : 8047.435897,
+        "iops_stddev" : 256.809144,
+        "iops_samples" : 39
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 20001,
+      "usr_cpu" : 11.444428,
+      "sys_cpu" : 34.083296,
+      "ctx" : 156802,
+      "majf" : 0,
+      "minf" : 15,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 99.990672,
+        "32" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999378,
+        "8" : 0.000000,
+        "16" : 0.100000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.064671,
+        "750" : 0.321489,
+        "1000" : 0.381808
+      },
+      "latency_ms" : {
+        "2" : 90.658773,
+        "4" : 8.529730,
+        "10" : 0.042907,
+        "20" : 0.010000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 16,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 0,
+      "write_ios" : 189804,
+      "read_sectors" : 0,
+      "write_sectors" : 327367080,
+      "read_merges" : 0,
+      "write_merges" : 6,
+      "read_ticks" : 0,
+      "write_ticks" : 365728,
+      "in_queue" : 365728,
+      "util" : 74.281710
+    }
+  ]
+}
+
+
+      disk_1m_write_mib_s=8039.896
+  [3] Disk sequential read ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=1m --rw=read --iodepth=16 --ioengine=libaio --direct=1 --runtime=20 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797217226,
+  "timestamp_ms" : 1797217226322,
+  "time" : "Mon Dec 14 03:00:26 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797217206296,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 21,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "1m",
+        "rw" : "read",
+        "iodepth" : "16",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "20",
+        "numjobs" : "1",
+        "randrepeat" : "1"
+      },
+      "read" : {
+        "io_bytes" : 168559640576,
+        "io_kbytes" : 164609024,
+        "bw_bytes" : 8427139314,
+        "bw" : 8229628,
+        "iops" : 8036.746325,
+        "runtime" : 20002,
+        "total_ios" : 160751,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 27429,
+          "max" : 2131650,
+          "mean" : 48110.261131,
+          "stddev" : 14911.902269,
+          "N" : 160751
+        },
+        "clat_ns" : {
+          "min" : 429040,
+          "max" : 16501762,
+          "mean" : 1941634.146736,
+          "stddev" : 366040.615460,
+          "N" : 160751,
+          "percentile" : {
+            "1.000000" : 872448,
+            "5.000000" : 1515520,
+            "10.000000" : 1712128,
+            "20.000000" : 1826816,
+            "30.000000" : 1875968,
+            "40.000000" : 1908736,
+            "50.000000" : 1941504,
+            "60.000000" : 1974272,
+            "70.000000" : 2007040,
+            "80.000000" : 2056192,
+            "90.000000" : 2146304,
+            "95.000000" : 2277376,
+            "99.000000" : 3227648,
+            "99.500000" : 3784704,
+            "99.900000" : 5341184,
+            "99.950000" : 6455296,
+            "99.990000" : 9240576
+          }
+        },
+        "lat_ns" : {
+          "min" : 468750,
+          "max" : 16533961,
+          "mean" : 1989744.407867,
+          "stddev" : 365819.990753,
+          "N" : 160751
+        },
+        "bw_min" : 8120320,
+        "bw_max" : 9695232,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 8237633.641026,
+        "bw_dev" : 240459.303933,
+        "bw_samples" : 39,
+        "iops_min" : 7930,
+        "iops_max" : 9468,
+        "iops_mean" : 8044.564103,
+        "iops_stddev" : 234.823539,
+        "iops_samples" : 39
+      },
+      "write" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 20001,
+      "usr_cpu" : 2.274886,
+      "sys_cpu" : 48.722564,
+      "ctx" : 105299,
+      "majf" : 0,
+      "minf" : 4108,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 99.990669,
+        "32" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999378,
+        "8" : 0.000000,
+        "16" : 0.100000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.012442,
+        "750" : 0.441055,
+        "1000" : 1.237939
+      },
+      "latency_ms" : {
+        "2" : 68.037524,
+        "4" : 29.885351,
+        "10" : 0.378847,
+        "20" : 0.010000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 16,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 199337,
+      "write_ios" : 0,
+      "read_sectors" : 327399424,
+      "write_sectors" : 0,
+      "read_merges" : 0,
+      "write_merges" : 0,
+      "read_ticks" : 373535,
+      "write_ticks" : 0,
+      "in_queue" : 373534,
+      "util" : 64.700876
+    }
+  ]
+}
+
+
+      disk_1m_read_mib_s=8036.746
+  [3] Disk random mixed ...
+
+$ fio --name=benchmark --filename=/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data --size=1G --bs=4k --rw=randrw --iodepth=32 --ioengine=libaio --direct=1 --runtime=30 --time_based --group_reporting --output-format=json --numjobs=1 --randrepeat=1 --rwmixread=70
+{
+  "fio version" : "fio-3.36",
+  "timestamp" : 1797217256,
+  "timestamp_ms" : 1797217256544,
+  "time" : "Mon Dec 14 03:00:56 2026",
+  "jobs" : [
+    {
+      "jobname" : "benchmark",
+      "groupid" : 0,
+      "job_start" : 1797217226521,
+      "error" : 0,
+      "eta" : 0,
+      "elapsed" : 31,
+      "job options" : {
+        "name" : "benchmark",
+        "filename" : "/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/fio-data",
+        "size" : "1G",
+        "bs" : "4k",
+        "rw" : "randrw",
+        "iodepth" : "32",
+        "ioengine" : "libaio",
+        "direct" : "1",
+        "runtime" : "30",
+        "numjobs" : "1",
+        "randrepeat" : "1",
+        "rwmixread" : "70"
+      },
+      "read" : {
+        "io_bytes" : 7397175296,
+        "io_kbytes" : 7223804,
+        "bw_bytes" : 246564291,
+        "bw" : 240785,
+        "iops" : 60196.360121,
+        "runtime" : 30001,
+        "total_ios" : 1805951,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 4270,
+          "max" : 1318951,
+          "mean" : 7334.329734,
+          "stddev" : 4696.830677,
+          "N" : 1805951
+        },
+        "clat_ns" : {
+          "min" : 73371,
+          "max" : 4110272,
+          "mean" : 467094.026472,
+          "stddev" : 74666.730096,
+          "N" : 1805951,
+          "percentile" : {
+            "1.000000" : 218112,
+            "5.000000" : 317440,
+            "10.000000" : 366592,
+            "20.000000" : 423936,
+            "30.000000" : 452608,
+            "40.000000" : 468992,
+            "50.000000" : 481280,
+            "60.000000" : 493568,
+            "70.000000" : 505856,
+            "80.000000" : 518144,
+            "90.000000" : 536576,
+            "95.000000" : 552960,
+            "99.000000" : 602112,
+            "99.500000" : 626688,
+            "99.900000" : 749568,
+            "99.950000" : 847872,
+            "99.990000" : 1155072
+          }
+        },
+        "lat_ns" : {
+          "min" : 83510,
+          "max" : 4114982,
+          "mean" : 474428.356206,
+          "stddev" : 74236.929297,
+          "N" : 1805951
+        },
+        "bw_min" : 232784,
+        "bw_max" : 263385,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 241068.084746,
+        "bw_dev" : 4467.699139,
+        "bw_samples" : 59,
+        "iops_min" : 58196,
+        "iops_max" : 65846,
+        "iops_mean" : 60267.016949,
+        "iops_stddev" : 1116.903254,
+        "iops_samples" : 59
+      },
+      "write" : {
+        "io_bytes" : 3171581952,
+        "io_kbytes" : 3097248,
+        "bw_bytes" : 105715874,
+        "bw" : 103238,
+        "iops" : 25809.539682,
+        "runtime" : 30001,
+        "total_ios" : 774312,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 4380,
+          "max" : 502310,
+          "mean" : 7806.607288,
+          "stddev" : 4594.426386,
+          "N" : 774312
+        },
+        "clat_ns" : {
+          "min" : 16770,
+          "max" : 2106341,
+          "mean" : 123846.279371,
+          "stddev" : 111813.585549,
+          "N" : 774312,
+          "percentile" : {
+            "1.000000" : 38144,
+            "5.000000" : 45824,
+            "10.000000" : 50944,
+            "20.000000" : 58624,
+            "30.000000" : 65280,
+            "40.000000" : 72192,
+            "50.000000" : 80384,
+            "60.000000" : 91648,
+            "70.000000" : 109056,
+            "80.000000" : 148480,
+            "90.000000" : 288768,
+            "95.000000" : 362496,
+            "99.000000" : 544768,
+            "99.500000" : 651264,
+            "99.900000" : 872448,
+            "99.950000" : 962560,
+            "99.990000" : 1122304
+          }
+        },
+        "lat_ns" : {
+          "min" : 33511,
+          "max" : 2112601,
+          "mean" : 131652.886658,
+          "stddev" : 112684.541297,
+          "N" : 774312
+        },
+        "bw_min" : 99984,
+        "bw_max" : 112686,
+        "bw_agg" : 100.000000,
+        "bw_mean" : 103389.118644,
+        "bw_dev" : 1978.663125,
+        "bw_samples" : 59,
+        "iops_min" : 24996,
+        "iops_max" : 28171,
+        "iops_mean" : 25847.271186,
+        "iops_stddev" : 494.625279,
+        "iops_samples" : 59
+      },
+      "trim" : {
+        "io_bytes" : 0,
+        "io_kbytes" : 0,
+        "bw_bytes" : 0,
+        "bw" : 0,
+        "iops" : 0.000000,
+        "runtime" : 0,
+        "total_ios" : 0,
+        "short_ios" : 0,
+        "drop_ios" : 0,
+        "slat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "clat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        },
+        "bw_min" : 0,
+        "bw_max" : 0,
+        "bw_agg" : 0.000000,
+        "bw_mean" : 0.000000,
+        "bw_dev" : 0.000000,
+        "bw_samples" : 0,
+        "iops_min" : 0,
+        "iops_max" : 0,
+        "iops_mean" : 0.000000,
+        "iops_stddev" : 0.000000,
+        "iops_samples" : 0
+      },
+      "sync" : {
+        "total_ios" : 0,
+        "lat_ns" : {
+          "min" : 0,
+          "max" : 0,
+          "mean" : 0.000000,
+          "stddev" : 0.000000,
+          "N" : 0
+        }
+      },
+      "job_runtime" : 30000,
+      "usr_cpu" : 14.170000,
+      "sys_cpu" : 64.496667,
+      "ctx" : 714964,
+      "majf" : 0,
+      "minf" : 15,
+      "iodepth_level" : {
+        "1" : 0.100000,
+        "2" : 0.100000,
+        "4" : 0.100000,
+        "8" : 0.100000,
+        "16" : 0.100000,
+        "32" : 99.998799,
+        ">=64" : 0.000000
+      },
+      "iodepth_submit" : {
+        "0" : 0.000000,
+        "4" : 100.000000,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.000000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "iodepth_complete" : {
+        "0" : 0.000000,
+        "4" : 99.999961,
+        "8" : 0.000000,
+        "16" : 0.000000,
+        "32" : 0.100000,
+        "64" : 0.000000,
+        ">=64" : 0.000000
+      },
+      "latency_ns" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000
+      },
+      "latency_us" : {
+        "2" : 0.000000,
+        "4" : 0.000000,
+        "10" : 0.000000,
+        "20" : 0.010000,
+        "50" : 2.623337,
+        "100" : 17.072562,
+        "250" : 7.271236,
+        "500" : 48.162532,
+        "750" : 24.724728,
+        "1000" : 0.122894
+      },
+      "latency_ms" : {
+        "2" : 0.022168,
+        "4" : 0.010000,
+        "10" : 0.010000,
+        "20" : 0.000000,
+        "50" : 0.000000,
+        "100" : 0.000000,
+        "250" : 0.000000,
+        "500" : 0.000000,
+        "750" : 0.000000,
+        "1000" : 0.000000,
+        "2000" : 0.000000,
+        ">=2000" : 0.000000
+      },
+      "latency_depth" : 32,
+      "latency_target" : 0,
+      "latency_percentile" : 100.000000,
+      "latency_window" : 0
+    }
+  ],
+  "disk_util" : [
+    {
+      "name" : "sda",
+      "read_ios" : 1799456,
+      "write_ios" : 771692,
+      "read_sectors" : 14395648,
+      "write_sectors" : 6173688,
+      "read_merges" : 0,
+      "write_merges" : 3,
+      "read_ticks" : 744583,
+      "write_ticks" : 32578,
+      "in_queue" : 777162,
+      "util" : 79.105474
+    }
+  ]
+}
+
+
+      disk_4k_read_mib_s=235.142, disk_4k_read_iops=60196.360, disk_4k_write_mib_s=100.819, disk_4k_write_iops=25809.540
+  [3] Ping Cloudflare ...
+
+$ ping -n -c 10 -W 2 -q 1.1.1.1
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+
+--- 1.1.1.1 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 7.424/7.851/10.468/0.895 ms
+
+
+      ping_cloudflare_ms=7.851, ping_cloudflare_loss_pct=0.000
+  [3] Ping Google ...
+
+$ ping -n -c 10 -W 2 -q 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9015ms
+rtt min/avg/max/mdev = 5.862/5.936/5.975/0.034 ms
+
+
+      ping_google_ms=5.936, ping_google_loss_pct=0.000
+  [3] Download ...
+
+$ curl -f -sS --connect-timeout 15 --max-time 120 -o /dev/null -w '%{http_code} %{size_download} %{speed_download}' -H 'Cache-Control: no-cache' 'https://speed.cloudflare.com/__down?bytes=100000000'
+403 0 0
+curl: (22) The requested URL returned error: 403
+
+      FAILED: exit status 22
+  [3] Upload ...
+
+$ curl -f -sS --connect-timeout 15 --max-time 120 -o /dev/null -w '%{http_code} %{size_upload} %{speed_upload}' -H 'Cache-Control: no-cache' -H 'Content-Type: application/octet-stream' --data-binary @/root/benchmarks/Hostinger_20261214_025438_642103Z/.bench-06g9l6mv/upload.bin https://speed.cloudflare.com/__up
+200 20000000 59627092
+
+      upload_mbps=477.017

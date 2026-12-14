@@ -1,0 +1,16 @@
+[
+  {
+    "provider": "Vultr",
+    "checked_at": "2026-12-13",
+    "status": "no_verified_public_seasonal_plan_price_found",
+    "scope": "Tracked VPS plans only; credits and account-specific offers excluded",
+    "source_url": "https://vpsscouter.com/black-friday-vps-deals"
+  },
+  {
+    "provider": "DigitalOcean",
+    "checked_at": "2026-12-13",
+    "status": "no_verified_public_seasonal_plan_price_found",
+    "scope": "Tracked VPS plans only; credits and account-specific offers excluded",
+    "source_url": "https://vpsscouter.com/black-friday-vps-deals"
+  }
+]

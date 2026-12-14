@@ -1,0 +1,17 @@
+VPSComparison V2.6 — Expanded Catalog & Offers (local test)
+
+Run PREVIEW_WINDOWS.bat, or from the project root:
+python -m http.server 8002 --bind 127.0.0.1 --directory www
+
+Open http://127.0.0.1:8002/pricing/ and select a provider, RAM, and usage period.
+RackNerd specials: choose 12 months to see the annual invoice. Beyond 12 months the cost is unrecorded because renewal has not been verified. The five sold-out Black Friday records appear only in the archive.
+
+New pages: /pricing/racknerd/, /pricing/contabo/, /pricing/hetzner/, /promotions/.
+Sources and records: database/catalog-extension/catalog.json.
+New-provider affiliate links are intentionally unset. Set affiliate_status to active and affiliate_url to your approved HTTPS tracking URL in the matching provider record (or add an active product-specific record in database/affiliate/affiliate-links.json). Rebuild using python tools/build_pricing.py. This generates static HTML and calls tools/extend_catalog.py. The latter can also be run separately. No network access is performed by either builder; update records and evidence manually before building.
+
+Existing Finder scoring/availability data is unchanged, so added providers appear in the price comparison, not the workload rankings. Existing 130 database files, 32 page URLs and main.css are preserved. Additional catalog is a separately versioned extension; original database manifest/finder data describes only the original dataset.
+
+Pricing sources checked 2026-12-13: RackNerd official special and Black Friday carts, Contabo official USD monthly contract schedule and product specs, Hetzner Germany CPX22 published June price adjustment corroborated by Dec 12 third-party listing (checkout not verified), official DigitalOcean signup-credit docs and Vultr documentation linking to conditional $250 trial. Credits are never applied to recurring monthly cost. VAT/IP/region/checkout caveats are shown. No affiliate approval or independent performance test is implied.
+
+Validation: 1,280 internal references (including anchors) passed; 23 dynamic comparison rows; browser filter, first-year and unknown renewal calculator tests passed using local-resource inline rendering, including 390px viewport. Browser HTTP navigation blocked by environment, not deployed; test on your computer before release. No new price records for other existing providers were inferred.
