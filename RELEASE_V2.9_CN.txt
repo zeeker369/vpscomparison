@@ -1,0 +1,7 @@
+VPSComparison V2.9 — Purchase Evidence
+在 V2.8 基础上新增 Hostinger KVM 1 首月实付记录：EUR 8.35，CNY 60.95，2026-12-14。页面展示每欧元 CPU 性能 199.34 events/s/EUR，标称每 GB RAM 首月 EUR 2.09。未推算续费、税费或美元费用。
+脱敏付款凭证默认折叠；原始未脱敏图片不在包内。付款记录不是商家税务发票。
+保留39个原有页面和全部原始测试文件；不改变价格、联盟链接、Finder、全站CSS或JS。仅更新性能中心专用样式和生成器。V2.8说明文件为历史版本记录。
+覆盖方式与 V2.8 相同：Cloudflare Pages 输出 www，构建命令留空。完整包内 vpscomparison-main 的内容覆盖原仓库根目录；不删除 .git。若仓库公开，原始测试日志可选择不提交，网页不依赖 raw.txt。
+本地启动 python -m http.server 8004 --directory www；访问 /benchmarks/hostinger/kvm-1/#purchase-evidence 。
+未来重建：python tools/build_benchmarks.py；数据源为 database/benchmarks/hostinger-kvm-1/2026-12-14/purchase.json 及脱敏凭证。原始测试 JSON 不改写。

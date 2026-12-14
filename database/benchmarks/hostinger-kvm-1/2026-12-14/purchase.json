@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "provider": "Hostinger",
+  "plan": "KVM 1",
+  "purchase_date": "2026-12-14",
+  "billing_period_months": 1,
+  "first_term_paid": {
+    "amount": 8.35,
+    "currency": "EUR"
+  },
+  "settled_amount": {
+    "amount": 60.95,
+    "currency": "CNY"
+  },
+  "receipt_eur_to_cny": 7.29919,
+  "payment_status": "successful",
+  "renewal_price": null,
+  "evidence_type": "User-provided payment confirmation screenshot (not a vendor tax invoice)",
+  "evidence_file": "purchase-receipt-redacted.png",
+  "note": "First-term payment only. No USD conversion; future renewal amount and tax breakdown not shown."
+}

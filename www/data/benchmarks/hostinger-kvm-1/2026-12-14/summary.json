@@ -201,6 +201,40 @@
     "One purchased VPS in one region, two short sessions on one date.",
     "Sequential disk throughput is a short virtual-storage observation; host caching is not excluded.",
     "No uptime, WordPress workload, Geekbench or cross-provider ranking.",
-    "Actual paid monthly price not provided."
-  ]
+    "First-term payment was EUR 8.35 (CNY 60.95 settled); renewal amount and tax breakdown not provided. USD cost is not calculated."
+  ],
+  "purchase": {
+    "schema_version": 1,
+    "provider": "Hostinger",
+    "plan": "KVM 1",
+    "purchase_date": "2026-12-14",
+    "billing_period_months": 1,
+    "first_term_paid": {
+      "amount": 8.35,
+      "currency": "EUR"
+    },
+    "settled_amount": {
+      "amount": 60.95,
+      "currency": "CNY"
+    },
+    "receipt_eur_to_cny": 7.29919,
+    "payment_status": "successful",
+    "renewal_price": null,
+    "evidence_type": "User-provided payment confirmation screenshot (not a vendor tax invoice)",
+    "evidence_file": "purchase-receipt-redacted.png",
+    "note": "First-term payment only. No USD conversion; future renewal amount and tax breakdown not shown."
+  },
+  "value_metrics": {
+    "cpu_single_events_per_second_per_eur_first_term": {
+      "value": 199.34,
+      "source_engine": "1.0",
+      "currency": "EUR",
+      "denominator": "actual first month payment",
+      "not_renewal": true
+    },
+    "eur_per_nominal_gb_ram_first_term": {
+      "value": 2.09,
+      "nominal_ram_gb": 4
+    }
+  }
 }
