@@ -1,4 +1,4 @@
-/* VPSComparison V1.6.1: catalogue-backed pricing tools */
+/* VPSComparison V1.6.2: catalogue-backed pricing tools */
 (function pricingV16(test) {
 "use strict";
 const N={hostinger:"Hostinger",digitalocean:"DigitalOcean",vultr:"Vultr",hetzner:"Hetzner",contabo:"Contabo",racknerd:"RackNerd"};
@@ -161,6 +161,6 @@ fetch("/data/catalogue/index.json",{cache:"no-cache"}).then(res=>{if(!res.ok)thr
  query.addEventListener("input",()=>{page=0;renderTable()});
  regions();renderCompare();renderTable();status.textContent=`${all.length} catalogue quotes · observed ${data.observed_at||"date not recorded"} (UTC). Not live checkout quotes.`;
  root.append(ui);renderTray();window.addEventListener("resize",renderTray);
- for(const [node,title] of [[document.getElementById("value-comparison"),"Original tracked-plan price comparison"],[document.getElementById("pricing-calculator")?.closest("section"),"Original single-plan cost calculator"]])if(node&&node!==root){const d=E("details",undefined,"container section-block p16-legacy");d.append(E("summary",title));node.before(d);d.append(node);}
+ for(const node of [document.getElementById("value-comparison"),document.getElementById("pricing-calculator")?.closest("section")])if(node&&node!==root)node.remove();
 }).catch(()=>{status.textContent="Full catalogue temporarily unavailable. The original price comparison and calculator below remain usable.";});
 })();
