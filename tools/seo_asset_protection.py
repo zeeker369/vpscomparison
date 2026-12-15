@@ -71,7 +71,6 @@ for rel,tag,title,body in [
  ('reviews/vultr/index.html','VULTR','Independent testing status','<p>Vultr has not yet been independently benchmarked by VPSComparison Lab. Our <a href="/benchmarks/">test archive</a> starts with a single Hostinger KVM 1 instance. Compare Vultr on documented plan and billing facts, not assumed benchmark scores. See <a href="/pricing/vultr/">Vultr pricing</a>.</p>'),
  ('vs/vultr-vs-digitalocean/index.html','VS','Measured comparison status','<p>We have not yet conducted a matched Vultr vs DigitalOcean performance test. This comparison is based on editorial product and billing facts. See the <a href="/benchmarks/methodology/">independent test method</a> and <a href="/benchmarks/">published measurements</a> for the scope of current evidence.</p>'),
  ('use-cases/wordpress-hosting/index.html','WP','Hardware evidence and application limits','<p>See our <a href="/benchmarks/hostinger/kvm-1/">independent Hostinger KVM 1 hardware test</a> for CPU, disk and network measurements. No WordPress request throughput or concurrent-user capacity has been tested. A dedicated WordPress benchmark will need a fixed site, database, cache and repeatable load.</p>'),
- ('guides/best-cheap-vps-2026/index.html','CHEAP','Independent evidence for a purchased plan','<p>Our <a href="/benchmarks/hostinger/kvm-1/">Hostinger KVM 1 benchmark</a> records three samples per displayed metric and a first-month purchase of €8.35. That actual one-month payment must not be compared directly with a 24-month promotional monthly equivalent. Vultr and DigitalOcean are not independently tested yet.</p>'),
  ('guides/best-singapore-vps-2026/index.html','SG','Regional evidence','<p>See the <a href="/datacenters/">global data center guide</a> for measured coverage and regional selection criteria. No independent Singapore benchmark has been published yet.</p>'),
  ('guides/best-japan-vps-2026/index.html','JP','Regional evidence','<p>See the <a href="/datacenters/">global data center guide</a> for measured coverage and regional selection criteria. No independent Japan benchmark has been published yet.</p>')]:
  marked(WWW/rel,tag,card(title,body))
@@ -98,7 +97,7 @@ redirects='# V3.0 English static site: relevant, exact-path redirects only.\n# A
 write(WWW/'_redirects',redirects); write(ROOT/'static/_redirects',redirects)
 # Ensure dates reflect actual edits; preserve all old canonical URLs.
 ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns); q=lambda n:f'{{{ns}}}{n}'; tree=ET.parse(WWW/'sitemap.xml'); root=tree.getroot(); entries={n.find(q('loc')).text:n for n in root}
-changed=['/','/guides/','/use-cases/','/datacenters/','/guides/best-hong-kong-vps-2026/','/openclaw/','/reviews/digitalocean/','/reviews/vultr/','/vs/vultr-vs-digitalocean/','/use-cases/wordpress-hosting/','/guides/best-cheap-vps-2026/','/guides/best-singapore-vps-2026/','/guides/best-japan-vps-2026/',DETAIL]
+changed=['/','/guides/','/use-cases/','/datacenters/','/guides/best-hong-kong-vps-2026/','/openclaw/','/reviews/digitalocean/','/reviews/vultr/','/vs/vultr-vs-digitalocean/','/use-cases/wordpress-hosting/','/best/cheap-vps/','/guides/best-singapore-vps-2026/','/guides/best-japan-vps-2026/',DETAIL]
 for u in changed:
  p=WWW/u.strip('/')/'index.html'
  text=read(p)
