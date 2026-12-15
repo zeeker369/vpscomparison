@@ -6,6 +6,7 @@ Wants=network-online.target
 Type=oneshot
 User=root
 UMask=0077
+EnvironmentFile=/root/.config/vpscomparison/benchmark-publisher.env
 ExecStart=/usr/bin/python3 /opt/vpscomparison/publish_benchmark_history.py --publish
 NoNewPrivileges=true
 PrivateTmp=true
