@@ -221,4 +221,10 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url><loc>https://www.vpscomparison.com/catalogue/</loc><lastmod>2026-12-15</lastmod></url>
+  <url>
+    <loc>https://www.vpscomparison.com/best/vps-hosting/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>

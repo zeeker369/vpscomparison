@@ -2,6 +2,8 @@
 > The Finder compares VPS and cloud servers by workload, RAM, management, budget, and billing terms. It covers Hostinger KVM, Vultr Cloud Compute, and DigitalOcean Basic Droplets.
 
 ## Start here
+- [Best VPS hosting](https://www.vpscomparison.com/best/vps-hosting/): Compare selected VPS plans using published catalogue prices.
+- [Best WordPress hosting](https://www.vpscomparison.com/best/wordpress-hosting/): Compare managed hosting and renewal costs.
 - [VPS Finder](https://www.vpscomparison.com/#vps-finder): Compare plans for a website, app, game, or short-lived server.
 - [4 GB VPS cost example](https://www.vpscomparison.com/#vps-cost-example): Compare the upfront prepaid term, renewal rate, and monthly caps using a dated price snapshot.
 - [Cheap VPS guide](https://www.vpscomparison.com/guides/best-cheap-vps-2026/)
