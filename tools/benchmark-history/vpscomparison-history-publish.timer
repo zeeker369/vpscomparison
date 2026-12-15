@@ -1,0 +1,7 @@
+[Unit]
+Description=Publish sanitized VPSComparison performance history once daily
+[Timer]
+OnCalendar=*-*-* 15:20:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target
