@@ -1,0 +1,12 @@
+[Unit]
+Description=Publish sanitized VPSComparison performance history
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=oneshot
+User=root
+UMask=0077
+ExecStart=/usr/bin/python3 /opt/vpscomparison/publish_benchmark_history.py --publish
+NoNewPrivileges=true
+PrivateTmp=true
+TimeoutStartSec=90
