@@ -10,8 +10,8 @@
 /guides/wordpress-for-china-2026/ /use-cases/wordpress-hosting/ 301
 /provider /reviews/ 301
 /provider/ /reviews/ 301
-/guides/best-cloud-server-for-website /guides/best-cheap-vps-2026/ 301
-/guides/best-cloud-server-for-website/ /guides/best-cheap-vps-2026/ 301
+/guides/best-cloud-server-for-website /best/cheap-vps/ 301
+/guides/best-cloud-server-for-website/ /best/cheap-vps/ 301
 /datacenters/singapore /guides/best-singapore-vps-2026/ 301
 /datacenters/singapore/ /guides/best-singapore-vps-2026/ 301
 /datacenters/tokyo /guides/best-japan-vps-2026/ 301
@@ -39,3 +39,8 @@
 /use-cases/top-wordpress-hosting-providers-2026 /best/wordpress-hosting/ 301
 /use-cases/top-wordpress-hosting-providers-2026/ /best/wordpress-hosting/ 301
 /use-cases/top-wordpress-hosting-providers-2026/index.html /best/wordpress-hosting/ 301
+
+# Permanent budget VPS buying guide
+/guides/best-cheap-vps-2026 /best/cheap-vps/ 301
+/guides/best-cheap-vps-2026/ /best/cheap-vps/ 301
+/guides/best-cheap-vps-2026/index.html /best/cheap-vps/ 301
