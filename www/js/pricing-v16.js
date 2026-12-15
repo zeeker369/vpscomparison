@@ -1,4 +1,4 @@
-/* VPSComparison V1.6: catalogue-backed pricing tools */
+/* VPSComparison V1.6.1: catalogue-backed pricing tools */
 (function pricingV16(test) {
 "use strict";
 const N={hostinger:"Hostinger",digitalocean:"DigitalOcean",vultr:"Vultr",hetzner:"Hetzner",contabo:"Contabo",racknerd:"RackNerd"};
@@ -59,6 +59,16 @@ const css=E("style");css.textContent=`
 #pricing-v16 table{width:100%;border-collapse:collapse;font-size:13px}#pricing-v16 th,#pricing-v16 td{text-align:left;vertical-align:top;padding:10px 7px;border-bottom:1px solid #dbe3ee;overflow-wrap:anywhere}#pricing-v16 th{background:#f1f5f9}
 .p16-legacy>summary{cursor:pointer;color:#1d4ed8;font-weight:600;padding:10px;min-height:44px}
 @media(max-width:760px){#pricing-v16 .p16-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#pricing-v16 .p16-pair{grid-template-columns:minmax(0,1fr)}#pricing-v16 .p16-card{padding:12px}#pricing-v16 table,#pricing-v16 tbody{display:block}#pricing-v16 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#pricing-v16 tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid #dbe3ee;border-radius:9px;margin:0 0 10px;overflow:hidden}#pricing-v16 td{display:block;min-width:0;padding:9px}#pricing-v16 td:before{content:attr(data-label);display:block;color:#53647c;font-size:11px;margin-bottom:4px}#pricing-v16 td:first-child,#pricing-v16 td:last-child{grid-column:1/-1}#pricing-v16 td:first-child{background:#f1f5f9}}
+#pricing-v16 .p16-pick{display:block;margin-top:6px;min-height:36px;padding:5px 10px;white-space:nowrap}
+#pricing-v16 .p16-pick[aria-pressed="true"]{background:#e8efff;border-color:#2563eb;color:#1743a6}
+#pricing-v16 .p16-tray{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(900px,calc(100% - 24px));box-sizing:border-box;background:#fff;border:1px solid #b9c9e1;box-shadow:0 6px 30px #172b4d30;border-radius:12px;padding:12px;z-index:1000;display:grid;gap:8px}
+#pricing-v16 .p16-tray-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#pricing-v16 .p16-slot{min-width:0;padding:8px;border:1px solid #dbe3ee;border-radius:8px;font-size:12px;overflow-wrap:anywhere}
+#pricing-v16 .p16-slot-head,#pricing-v16 .p16-tray-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#pricing-v16 .p16-primary{background:#2563eb;color:white;border-color:#2563eb;flex:1}
+#pricing-v16 .p16-slot .p16-btn{min-height:32px;padding:2px 9px}
+#pricing-v16 .p16-tray-note{font-size:12px;color:#53647c;margin:0}
+@media(max-width:760px){#pricing-v16 .p16-tray{bottom:max(8px,env(safe-area-inset-bottom));padding:9px}#pricing-v16 .p16-pick{min-height:44px}#pricing-v16 .p16-slot .p16-btn{min-height:44px}}
 @media(max-width:360px){#pricing-v16 .p16-grid{grid-template-columns:minmax(0,1fr)}}`;
 document.head.append(css);
 const status=E("p","Loading catalogue quotes…","p16-small");status.setAttribute("role","status");root.append(status);
@@ -114,16 +124,34 @@ fetch("/data/catalogue/index.json",{cache:"no-cache"}).then(res=>{if(!res.ok)thr
  for(const h of headers){const th=E("th",h);th.scope="col";hr.append(th);}head.append(hr);add(table,head,body);
  let page=0;const nav=E("div",undefined,"p16-nav"),pg=E("span"),prev=btn("Previous",()=>{page--;renderTable()}),next=btn("Next",()=>{page++;renderTable()});
  add(nav,prev,pg,next);add(rank,count,table,nav,E("p","Unknown renewals are excluded from budget matches when duration exceeds the known term. Free rates are not guaranteed zero-cost service. Taxes, IP, setup and other unverified fees are excluded.","p16-small"));
+ const picked=[];
+ const tray=E("aside",undefined,"p16-tray");tray.hidden=true;tray.setAttribute("aria-label","Selected plans for comparison");
+ const trayTitle=E("strong"),slots=E("div",undefined,"p16-tray-items"),trayNote=E("p","","p16-tray-note");trayNote.setAttribute("role","status");
+ const actions=E("div",undefined,"p16-tray-actions");
+ const clear=btn("Clear",()=>{picked.length=0;renderTable();});
+ const compareBtn=btn("Compare 2 plans",()=>{if(picked.length!==2)return;const [a,b]=picked;A.sync(a.r.id,0,a.t.id);B.sync(b.r.id,0,b.t.id);renderCompare();picked.length=0;renderTable();comparison.scrollIntoView({block:"start",behavior:"smooth"});});compareBtn.classList.add("p16-primary");
+ add(actions,clear,compareBtn);add(tray,trayTitle,slots,trayNote,actions);ui.append(tray);
+ function pickKey(r,t){return JSON.stringify([r.id,t.id]);}
+ function removePick(key){const i=picked.findIndex(x=>pickKey(x.r,x.t)===key);if(i>=0)picked.splice(i,1);}
+ function togglePick(r,t){const key=pickKey(r,t);if(picked.some(x=>pickKey(x.r,x.t)===key))removePick(key);else if(picked.length<2)picked.push({r,t});renderTable();}
+ function renderTray(){
+ const ids=new Set(eligible().map(r=>r.id));
+ for(let i=picked.length-1;i>=0;i--)if(!ids.has(picked[i].r.id))picked.splice(i,1);
+ tray.hidden=picked.length===0;trayTitle.textContent=picked.length+" of 2 plans selected";slots.replaceChildren();
+ for(let i=0;i<2;i++){const q=picked[i],slot=E("div",undefined,"p16-slot");if(q){const h=E("div",undefined,"p16-slot-head"),remove=btn("×",()=>{removePick(pickKey(q.r,q.t));renderTable()});remove.setAttribute("aria-label","Remove "+name(q.r)+" "+q.t.title);add(h,E("strong",name(q.r)),remove);add(slot,h,E("div",fmt(q.t.rate,q.r.currency)+" / mo"),E("div",q.t.title));}else slot.append(E("div","Select another plan from the table"));slots.append(slot);}
+ compareBtn.disabled=picked.length!==2;trayNote.textContent=picked.length===2?"Ready to compare. Remove a plan to choose another.":"Choose one more plan to compare costs.";
+ root.style.paddingBottom=picked.length?Math.ceil(tray.getBoundingClientRect().height+24)+"px":"";
+ }
  function regions(){fill(region,[["","All regions"],...uniq(eligible().filter(r=>!provider.value||r.provider===provider.value).flatMap(r=>r.location?[r.location]:r.regions||[])).map(v=>[v,v]),["unspecified","Region not specified"]],region.value);}
  function renderTable(){
- const m=months(),q=query.value.trim().toLowerCase(),rv=region.value;
+ renderTray();const m=months(),q=query.value.trim().toLowerCase(),rv=region.value;
  const rows=eligible().filter(r=>(!q||name(r).toLowerCase().includes(q))&&(!provider.value||r.provider===provider.value)&&r.ram_mb/1024>=Number(ram.value)&&r.vcpu>=Number(cpu.value)&&(!rv||(rv==="unspecified"?!r.location&&!(r.regions||[]).length:r.location===rv||r.regions?.includes(rv)))).map(r=>{const ts=terms(r),t=billing.value==="default"?ts[0]:ts.find(v=>v.id===billing.value);return t?{r,t,c:calc(r,t,m)}:null}).filter(x=>x&&(!budget.value||x.c.average!==null&&x.c.average<=Number(budget.value)));
  const key=x=>sort.value==="capacity"?-x.r.ram_mb:sort.value==="name"?0:x.c[sort.value]??Infinity;
  rows.sort((a,b)=>key(a)-key(b)||name(a.r).localeCompare(name(b.r),undefined,{numeric:true}));
  const max=Math.max(0,Math.ceil(rows.length/20)-1);page=Math.max(0,Math.min(page,max));body.replaceChildren();count.textContent=`${rows.length} matching quotes · ${m}-month usage · ${currency.value}`;
  for(const {r,t,c} of rows.slice(page*20,page*20+20)){
  const tr=E("tr"),vals=[name(r),`${r.vcpu} / ${r.ram_mb/1024} GB`,fmt(t.rate,r.currency),fmt(c.total,r.currency),fmt(c.average,r.currency),fmt(c.ram,r.currency),t.title+" · "+avail(r)];
- vals.forEach((v,i)=>{const td=E("td",v);td.dataset.label=headers[i];if(i===0)td.append(E("br"),E("small",`${r.disk_gb} GB disk`,"p16-small"));if(i===6)td.append(E("br"),btn("Compare as A",()=>{A.sync(r.id,0,t.id);renderCompare();comparison.scrollIntoView({block:"start"});}),E("br"),btn("Compare as B",()=>{B.sync(r.id,0,t.id);renderCompare();comparison.scrollIntoView({block:"start"});}));tr.append(td);});body.append(tr);
+ vals.forEach((v,i)=>{const td=E("td",v);td.dataset.label=headers[i];if(i===0)td.append(E("br"),E("small",`${r.disk_gb} GB disk`,"p16-small"));if(i===6){const active=picked.some(x=>pickKey(x.r,x.t)===pickKey(r,t));const b=btn(active?"✓ Selected":"+ Compare",()=>togglePick(r,t));b.classList.add("p16-pick");b.setAttribute("aria-pressed",String(active));b.setAttribute("aria-label",(active?"Remove ":"Add to comparison: ")+name(r)+" "+t.title);b.disabled=!active&&picked.length>=2;td.append(b);}tr.append(td);});body.append(tr);
  }
  pg.textContent=rows.length?`${page+1} / ${max+1}`:"No matching quotes";prev.disabled=page===0;next.disabled=page===max;
  }
@@ -132,7 +160,7 @@ fetch("/data/catalogue/index.json",{cache:"no-cache"}).then(res=>{if(!res.ok)thr
  for(const s of [provider,region,ram,cpu,budget,billing,sort])s.addEventListener("change",()=>{if(s===provider)regions();page=0;renderTable()});
  query.addEventListener("input",()=>{page=0;renderTable()});
  regions();renderCompare();renderTable();status.textContent=`${all.length} catalogue quotes · observed ${data.observed_at||"date not recorded"} (UTC). Not live checkout quotes.`;
- root.append(ui);
+ root.append(ui);renderTray();window.addEventListener("resize",renderTray);
  for(const [node,title] of [[document.getElementById("value-comparison"),"Original tracked-plan price comparison"],[document.getElementById("pricing-calculator")?.closest("section"),"Original single-plan cost calculator"]])if(node&&node!==root){const d=E("details",undefined,"container section-block p16-legacy");d.append(E("summary",title));node.before(d);d.append(node);}
 }).catch(()=>{status.textContent="Full catalogue temporarily unavailable. The original price comparison and calculator below remain usable.";});
 })();
