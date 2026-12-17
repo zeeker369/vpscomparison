@@ -70,6 +70,19 @@
           set(el,format(k,x.v));
           set(el.parentElement.querySelector('[data-daily-date]'),dated(x));
         });
+        // Recommendation cards share a caption outside the individual metric rows.
+        var inline=card.querySelector('.lab-inline-metrics');
+        if(inline){
+          var items=Array.from(inline.querySelectorAll('[data-daily-metric]')).map(function(el){
+            return {key:el.dataset.dailyMetric,observation:data[profile][el.dataset.dailyMetric]};
+          });
+          var caption=inline.querySelector('.lab-inline-caption [data-daily-date]');
+          if(items.length&&items.every(function(item){return !!item.observation;})){
+            var dates=items.map(function(item){return dated(item.observation);});
+            var labels={cpu_single_eps:'CPU single',cpu_all_eps:'CPU all',download_mbps:'Download'};
+            set(caption,dates.every(function(date){return date===dates[0];})?dates[0]:items.map(function(item,i){return (labels[item.key]||item.key)+': '+dates[i];}).join(' · '));
+          }
+        }
         var disk=data[profile].disk_4k_read_iops;
         if(disk){set(card.querySelector('[data-disk-metric]'),format('disk_4k_read_iops',disk.v));set(card.querySelector('[data-disk-date]'),dated(disk));}
       });
