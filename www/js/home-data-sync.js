@@ -26,7 +26,17 @@
     var day=el.querySelector('[data-live-date]').textContent.slice(0,10);
     return {v:v,day:day,source:'baseline'};
   }
-  function dated(x){return x.day+' UTC'+(x.source==='baseline'?' · initial':'');}
+  function cardReference(profile,k,x){
+    var card=document.querySelector('[data-home-benchmark="'+profile+'"]');
+    if(!card)return x;
+    var el=k==='disk_4k_read_iops'?card.querySelector('[data-disk-metric]'):card.querySelector('[data-daily-metric="'+k+'"]');
+    if(!el)return x;
+    var date=k==='disk_4k_read_iops'?card.querySelector('[data-disk-date]'):el.parentElement.querySelector('[data-daily-date]');
+    var day=date&&date.textContent.slice(0,10);
+    var v=Number(el.textContent.replace(/,/g,''));
+    return datePattern.test(day||'')&&day>x.day&&Number.isFinite(v)&&v>=0?{v:v,day:day,source:'recorded'}:x;
+  }
+  function dated(x){return x.day+' UTC'+(x.source==='baseline'?' · initial':x.source==='recorded'?' · recorded':'');}
   function set(el,value){if(el)el.textContent=value;}
   document.querySelectorAll('[data-home-price]').forEach(function(card){
     var p=plan(card.dataset.homePrice);
@@ -44,7 +54,7 @@
       document.querySelectorAll('[data-live-profile="'+profile+'"]').forEach(function(el){
         var k=el.dataset.liveMetric;
         if(!keys.includes(k))return;
-        var x=baseline(el,k);var r=latest(histories[i],k);
+        var x=cardReference(profile,k,baseline(el,k));var r=latest(histories[i],k);
         if(r&&r.finished_utc.slice(0,10)>=x.day){
           x={v:r.metrics[k].median,day:r.finished_utc.slice(0,10),source:r.scope};
           fresh++;
@@ -90,6 +100,6 @@
       set(row.querySelector('[data-value-ratio]'),format('cpu_all_eps',x.v/price));
       set(row.querySelector('[data-value-cpu-date]'),dated(x));
     });
-    set(document.querySelector('[data-live-benchmark-status]'),'Latest available measurements · '+fresh+'/'+total+' metrics from history · remaining values are dated initial references');
+    set(document.querySelector('[data-live-benchmark-status]'),'Latest available measurements · '+fresh+'/'+total+' metrics from history · remaining values are dated static references');
   }).catch(function(){ /* Preserve dated static references on unexpected failure. */ });
 }());
