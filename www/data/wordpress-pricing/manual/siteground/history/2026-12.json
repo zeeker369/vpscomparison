@@ -1,0 +1,61 @@
+{
+  "currency": "USD",
+  "days": {
+    "2026-12-17": [
+      {
+        "currency": "USD",
+        "first_payment": "95.88",
+        "intro_monthly": "7.99",
+        "observed_date": "2026-12-17",
+        "product_id": "siteground-gogeek",
+        "provider": "siteground",
+        "regular_monthly": null,
+        "regular_term_total": null,
+        "renewal_monthly": "44.99",
+        "renewal_term_months": null,
+        "scope": "Manually checked advertised first-term total; tax, checkout and future renewal not guaranteed.",
+        "source_url": "https://www.siteground.com/wordpress-hosting.htm",
+        "status": "manual_verified",
+        "term_months": 12,
+        "verification": "manual"
+      },
+      {
+        "currency": "USD",
+        "first_payment": "59.88",
+        "intro_monthly": "4.99",
+        "observed_date": "2026-12-17",
+        "product_id": "siteground-growbig",
+        "provider": "siteground",
+        "regular_monthly": null,
+        "regular_term_total": null,
+        "renewal_monthly": "29.99",
+        "renewal_term_months": null,
+        "scope": "Manually checked advertised first-term total; tax, checkout and future renewal not guaranteed.",
+        "source_url": "https://www.siteground.com/wordpress-hosting.htm",
+        "status": "manual_verified",
+        "term_months": 12,
+        "verification": "manual"
+      },
+      {
+        "currency": "USD",
+        "first_payment": "35.88",
+        "intro_monthly": "2.99",
+        "observed_date": "2026-12-17",
+        "product_id": "siteground-startup",
+        "provider": "siteground",
+        "regular_monthly": null,
+        "regular_term_total": null,
+        "renewal_monthly": "17.99",
+        "renewal_term_months": null,
+        "scope": "Manually checked advertised first-term total; tax, checkout and future renewal not guaranteed.",
+        "source_url": "https://www.siteground.com/wordpress-hosting.htm",
+        "status": "manual_verified",
+        "term_months": 12,
+        "verification": "manual"
+      }
+    ]
+  },
+  "month": "2026-12",
+  "provider": "siteground",
+  "version": 1
+}
