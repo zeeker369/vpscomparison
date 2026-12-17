@@ -31,7 +31,7 @@
     if(!card)return x;
     var el=k==='disk_4k_read_iops'?card.querySelector('[data-disk-metric]'):card.querySelector('[data-daily-metric="'+k+'"]');
     if(!el)return x;
-    var date=k==='disk_4k_read_iops'?card.querySelector('[data-disk-date]'):el.parentElement.querySelector('[data-daily-date]');
+    var date=k==='disk_4k_read_iops'?card.querySelector('[data-disk-date]'):el.parentElement.querySelector('[data-daily-date]')||card.querySelector('.lab-inline-caption [data-daily-date]');
     var day=date&&date.textContent.slice(0,10);
     var v=Number(el.textContent.replace(/,/g,''));
     return datePattern.test(day||'')&&day>x.day&&Number.isFinite(v)&&v>=0?{v:v,day:day,source:'recorded'}:x;
@@ -70,6 +70,15 @@
           set(el,format(k,x.v));
           set(el.parentElement.querySelector('[data-daily-date]'),dated(x));
         });
+        var sharedDate=card.querySelector('.lab-inline-caption [data-daily-date]');
+        if(sharedDate){
+          var readings=Array.from(card.querySelectorAll('[data-daily-metric]')).map(function(el){return data[profile][el.dataset.dailyMetric];});
+          if(readings.length&&readings.every(Boolean)){
+            var dates=Array.from(new Set(readings.map(dated)));
+            if(dates.length===1)set(sharedDate,dates[0]);
+            else set(sharedDate,'Mixed dates: '+dates.join(' / '));
+          }
+        }
         var disk=data[profile].disk_4k_read_iops;
         if(disk){set(card.querySelector('[data-disk-metric]'),format('disk_4k_read_iops',disk.v));set(card.querySelector('[data-disk-date]'),dated(disk));}
       });
