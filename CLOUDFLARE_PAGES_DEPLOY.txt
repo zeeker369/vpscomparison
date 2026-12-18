@@ -21,3 +21,5 @@ Cloudflare Pages 部署设置（vpscomparison.com）
 注意：
 - 不要提交 public/
 - 不要把 Framework 选成 Hugo
+
+统计：生产 HTML 使用 GTM-PX5P6XWM。价格和性能生成器保留此标签；修改 catalogue 发布模板时也需保留。GTM 中仍需配置并发布 GA4 Google tag（G-...），才能收到 GA4 数据。
