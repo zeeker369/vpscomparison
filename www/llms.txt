@@ -1,55 +1,77 @@
-# VPS Comparison
-> The Finder compares VPS and cloud servers by workload, RAM, management, budget, and billing terms. It covers Hostinger KVM, Vultr Cloud Compute, and DigitalOcean Basic Droplets.
+# VPSComparison
 
-## Start here
-- [Best VPS hosting](https://www.vpscomparison.com/best/vps-hosting/): Compare selected VPS plans using published catalogue prices.
-- [Best WordPress hosting](https://www.vpscomparison.com/best/wordpress-hosting/): Compare managed hosting and renewal costs.
-- [VPS Finder](https://www.vpscomparison.com/#vps-finder): Compare plans for a website, app, game, or short-lived server.
-- [4 GB VPS cost example](https://www.vpscomparison.com/#vps-cost-example): Compare the upfront prepaid term, renewal rate, and monthly caps using a dated price snapshot.
+> Independent hosting comparison and research website built around documented pricing, real-world VPS performance tests, and historical observations. Also branded VPS Comparison.
+
+Price records come from official provider APIs, official pages or reviewed manual quotations. Selected sources are checked on automated schedules; other sources are checked manually. Use each record's observation date, currency, billing term, source and verification status. Advertised or monthly-equivalent prices are not necessarily actual checkout totals. Unverified fields remain unknown; a failed check does not imply a newly verified price.
+
+VPSComparison Lab reports measurements from specific independently deployed VPS instances. Use the measurement scope, plan, region, engine version and date; different vCPU counts and locations limit direct comparisons. Short tests are not proof of uptime, application capacity or provider-wide performance. Finder editorial scores are distinct from benchmark results. Some outbound links are affiliate links; affiliate participation is separate from product facts and Finder ranking criteria.
+
+## About and research methodology
+
+- [About VPSComparison](https://www.vpscomparison.com/about/): Mission, price verification, editorial independence, affiliate disclosure and research limitations.
+- [Benchmark methodology](https://www.vpscomparison.com/benchmarks/methodology/): Test versions, parameters, sample handling and measurement limitations.
+- [How to read VPS pricing](https://www.vpscomparison.com/blog/how-to-read-vps-pricing/): Billing terms, renewal rates and actual costs.
+
+## VPS pricing and catalogue
+
+- [Provider catalogue](https://www.vpscomparison.com/catalogue/): Dated offers, configurations and source links; coverage and verification vary.
+- [VPS price comparison](https://www.vpscomparison.com/pricing/): Compare recorded prices and billing terms.
+- [VPS Finder](https://www.vpscomparison.com/#vps-finder): Editorial matching by workload, budget, configuration and management.
+- [Hostinger pricing](https://www.vpscomparison.com/pricing/hostinger/)
+- [DigitalOcean pricing](https://www.vpscomparison.com/pricing/digitalocean/)
+- [Vultr pricing](https://www.vpscomparison.com/pricing/vultr/)
+- [Contabo pricing](https://www.vpscomparison.com/pricing/contabo/)
+- [Hetzner pricing](https://www.vpscomparison.com/pricing/hetzner/)
+- [RackNerd pricing](https://www.vpscomparison.com/pricing/racknerd/)
+- [Offers and credits](https://www.vpscomparison.com/promotions/): Check eligibility, expiry and provider terms.
+
+## Managed WordPress hosting
+
+- [WordPress hosting comparison](https://www.vpscomparison.com/best/wordpress-hosting/): Introductory and renewal pricing, billing terms and reviewed quotations from multiple providers.
+- [Kinsta pricing](https://www.vpscomparison.com/pricing/kinsta/)
+- [WP Engine pricing](https://www.vpscomparison.com/pricing/wp-engine/)
+
+## Independent VPS benchmarks
+
+- [Benchmark centre](https://www.vpscomparison.com/benchmarks/): Independently deployed instance reports and performance histories.
+- [Hostinger KVM 1](https://www.vpscomparison.com/benchmarks/hostinger/kvm-1/): Measured instance in Boston 2.
+- [Vultr High Performance 4 GB](https://www.vpscomparison.com/benchmarks/vultr/high-performance-4gb/): Measured instance in New York.
+- [DigitalOcean Basic 4 GB](https://www.vpscomparison.com/benchmarks/digitalocean/basic-4gb/): Measured instance in New York NYC3.
+- [Three-instance 4 GB measured comparison](https://www.vpscomparison.com/#vps-4gb-comparison): Latest eligible measurements by metric and dated initial references; not a provider-wide ranking.
+- [Hostinger vs Vultr measurements](https://www.vpscomparison.com/vs/hostinger-vs-vultr/#measured-performance): Dated measured comparison.
+- [Hostinger vs DigitalOcean measurements](https://www.vpscomparison.com/vs/hostinger-vs-digitalocean/#measured-performance): Dated measured comparison.
+- [Vultr vs DigitalOcean measurements](https://www.vpscomparison.com/vs/vultr-vs-digitalocean/#measured-performance): Dated measured comparison.
+
+## Public price and performance data
+
+- [Catalogue data](https://www.vpscomparison.com/data/catalogue/index.json): JSON catalogue snapshot with source and observation fields.
+- [VPS price history](https://www.vpscomparison.com/data/price-history.json): JSON dated price observations; missing checks are not interpolated.
+- [Hostinger WordPress prices](https://www.vpscomparison.com/data/wordpress-pricing/current.json): JSON current recorded quotes.
+- [Kinsta WordPress prices](https://www.vpscomparison.com/data/wordpress-pricing/kinsta/current.json): JSON current recorded quotes.
+- [SiteGround WordPress prices](https://www.vpscomparison.com/data/wordpress-pricing/manual/siteground/current.json): JSON reviewed manual quotes.
+- [WP Engine WordPress prices](https://www.vpscomparison.com/data/wordpress-pricing/manual/wpengine/current.json): JSON reviewed manual quotes.
+- [Hostinger performance history](https://www.vpscomparison.com/data/benchmarks/hostinger-kvm-1/history.json): JSON dated runs, scopes and metric statistics.
+- [Vultr performance history](https://www.vpscomparison.com/data/benchmarks/vultr-high-performance-4gb/history.json): JSON dated runs, scopes and metric statistics.
+- [DigitalOcean performance history](https://www.vpscomparison.com/data/benchmarks/digitalocean-basic-4gb/history.json): JSON dated runs, scopes and metric statistics.
+
+## Buying guides and comparisons
+
+- [Best VPS hosting](https://www.vpscomparison.com/best/vps-hosting/)
 - [Cheap VPS guide](https://www.vpscomparison.com/best/cheap-vps/)
-- [VPS for websites and CMS](https://www.vpscomparison.com/use-cases/)
-- [How to read VPS pricing](https://www.vpscomparison.com/blog/how-to-read-vps-pricing/)
-- [How we check and rank plans](https://www.vpscomparison.com/about/)
+- [4 GB VPS cost example](https://www.vpscomparison.com/#vps-cost-example): Dated illustrative billing example, not a checkout quote.
+- [Provider comparisons](https://www.vpscomparison.com/vs/)
+- [Hostinger review](https://www.vpscomparison.com/reviews/hostinger/)
+- [Vultr review](https://www.vpscomparison.com/reviews/vultr/)
+- [DigitalOcean review](https://www.vpscomparison.com/reviews/digitalocean/)
+- [Website and CMS VPS](https://www.vpscomparison.com/use-cases/)
+- [WordPress on a VPS](https://www.vpscomparison.com/use-cases/wordpress-hosting/)
 
-## Deployment regions
+## Optional
+
+- [Global VPS data center guide](https://www.vpscomparison.com/datacenters/): Regional selection and measured coverage.
 - [US VPS](https://www.vpscomparison.com/guides/best-us-vps-2026/)
 - [Europe VPS](https://www.vpscomparison.com/guides/best-europe-vps-2026/)
 - [Singapore VPS](https://www.vpscomparison.com/guides/best-singapore-vps-2026/)
 - [Japan VPS](https://www.vpscomparison.com/guides/best-japan-vps-2026/)
-
-## Reviews and comparisons
-- [Hostinger VPS](https://www.vpscomparison.com/reviews/hostinger/)
-- [Vultr Cloud Compute](https://www.vpscomparison.com/reviews/vultr/)
-- [DigitalOcean Droplets](https://www.vpscomparison.com/reviews/digitalocean/)
-- [Vultr vs DigitalOcean](https://www.vpscomparison.com/vs/vultr-vs-digitalocean/)
-- [WordPress on a VPS](https://www.vpscomparison.com/use-cases/wordpress-hosting/)
-
-## Methodology
-- Match the RAM class first. CPU, storage, and included services can still differ.
-- Compare the amount due today, the renewal terms, and how long the instance will exist.
-- Public VPS prices were checked on 3 Dec 2026. Check the provider for current rates and the exact plan region.
-- Some provider links are affiliate links. The site displays those separately from product facts and ranking.
-
-## Pricing and costs
-- [VPS price comparison](https://www.vpscomparison.com/pricing/)
-- [hostinger pricing](https://www.vpscomparison.com/pricing/hostinger/)
-- [digitalocean pricing](https://www.vpscomparison.com/pricing/digitalocean/)
-- [vultr pricing](https://www.vpscomparison.com/pricing/vultr/)
-- [kinsta pricing](https://www.vpscomparison.com/pricing/kinsta/)
-- [wp-engine pricing](https://www.vpscomparison.com/pricing/wp-engine/)
-
-## Independent benchmarks
-- [Benchmark center](https://www.vpscomparison.com/benchmarks/)
-- [Hostinger KVM 1 benchmark](https://www.vpscomparison.com/benchmarks/hostinger/kvm-1/)
-- [Vultr High Performance 4GB benchmark](https://www.vpscomparison.com/benchmarks/vultr/high-performance-4gb/): three complete rounds; JSON and CSV.
-- [Hostinger vs Vultr measured comparison](https://www.vpscomparison.com/vs/hostinger-vs-vultr/#measured-performance): initial same-RAM samples, not a provider-wide ranking.
-- [DigitalOcean Basic Regular 4GB benchmark](https://www.vpscomparison.com/benchmarks/digitalocean/basic-4gb/): three complete rounds; JSON and CSV.
-- [Three-provider 4 GB measured comparison](https://www.vpscomparison.com/#vps-4gb-comparison)
-- [Hostinger vs DigitalOcean measured comparison](https://www.vpscomparison.com/vs/hostinger-vs-digitalocean/#measured-performance)
-- [Vultr vs DigitalOcean measured comparison](https://www.vpscomparison.com/vs/vultr-vs-digitalocean/#measured-performance)
-- [Test methodology](https://www.vpscomparison.com/benchmarks/methodology/)
-
-## Regional and application research
-- [Global VPS data center guide](https://www.vpscomparison.com/datacenters/): measured coverage and regional selection.
-- [Hong Kong VPS checklist](https://www.vpscomparison.com/guides/best-hong-kong-vps-2026/): editorial, no local performance test yet.
-- [OpenClaw deployment checklist](https://www.vpscomparison.com/openclaw/): editorial, no application test yet.
+- [Hong Kong VPS checklist](https://www.vpscomparison.com/guides/best-hong-kong-vps-2026/): Editorial regional research; not a local performance test.
+- [OpenClaw deployment checklist](https://www.vpscomparison.com/openclaw/): Editorial deployment research; not an application benchmark.
