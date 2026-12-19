@@ -75,3 +75,6 @@ VPSComparison Lab reports measurements from specific independently deployed VPS 
 - [Japan VPS](https://www.vpscomparison.com/guides/best-japan-vps-2026/)
 - [Hong Kong VPS checklist](https://www.vpscomparison.com/guides/best-hong-kong-vps-2026/): Editorial regional research; not a local performance test.
 - [OpenClaw deployment checklist](https://www.vpscomparison.com/openclaw/): Editorial deployment research; not an application benchmark.
+- [Alibaba Cloud Review 2026: ECS Pricing, APAC Regions and China Connectivity](https://www.vpscomparison.com/reviews/alibaba-cloud-review-2026/): Documentation-based research; no independent benchmark for this subject.
+- [CN2 GIA vs AS9929 vs AS4837: China-Optimized VPS Network Guide](https://www.vpscomparison.com/guides/cn2-gia-vs-as9929-vs-as4837/): Documentation-based research; no independent benchmark for this subject.
+- [Best Infrastructure for OpenClaw 2026: Vultr vs Hetzner vs Hostinger](https://www.vpscomparison.com/openclaw/best-infrastructure-for-openclaw-2026/): Documentation-based research; no independent benchmark for this subject.

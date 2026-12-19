@@ -44,3 +44,6 @@ https://www.vpscomparison.com/benchmarks/vultr/high-performance-4gb/
 https://www.vpscomparison.com/benchmarks/digitalocean/basic-4gb/
 https://www.vpscomparison.com/catalogue/
 https://www.vpscomparison.com/best/vps-hosting/
+https://www.vpscomparison.com/reviews/alibaba-cloud-review-2026/
+https://www.vpscomparison.com/guides/cn2-gia-vs-as9929-vs-as4837/
+https://www.vpscomparison.com/openclaw/best-infrastructure-for-openclaw-2026/
