@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "scope": "Free cloud compute offers. Not recurring paid VPS catalogue rows, prices or independent benchmarks.",
+  "review_policy": {
+    "method": "Manual review of official sources; check exact account eligibility, availability and billing on signup.",
+    "target_review_interval_days": 30
+  },
+  "sources": {
+    "oracle_resources": {
+      "label": "Oracle — Always Free resources",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm"
+    },
+    "oracle_trial": {
+      "label": "Oracle — Free Tier documentation",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm"
+    },
+    "oracle_faq": {
+      "label": "Oracle — Free Tier FAQ",
+      "url": "https://www.oracle.com/cloud/free/faq/"
+    },
+    "aws_free": {
+      "label": "AWS — Free Tier",
+      "url": "https://aws.amazon.com/free/"
+    },
+    "aws_ec2": {
+      "label": "AWS — EC2 Free Tier usage",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-free-tier-usage.html"
+    },
+    "aws_faq": {
+      "label": "AWS — Free Tier FAQ",
+      "url": "https://aws.amazon.com/free/free-tier-faqs/"
+    },
+    "aws_billing": {
+      "label": "AWS — Choosing an account plan",
+      "url": "https://docs.aws.amazon.com/us_en/awsaccountbilling/latest/aboutv2/free-tier-plans.html"
+    },
+    "google_free": {
+      "label": "Google Cloud — Free program",
+      "url": "https://docs.cloud.google.com/free/docs/free-cloud-features"
+    },
+    "google_ip": {
+      "label": "Google Cloud — Network pricing",
+      "url": "https://cloud.google.com/vpc/network-pricing"
+    }
+  },
+  "offers": [
+    {
+      "id": "oracle-a1",
+      "provider": "Oracle Cloud",
+      "product": "Ampere A1 Flex",
+      "kind": "ongoing_quota",
+      "duration": "No preset expiry within program limits",
+      "benefit": "2 OCPUs / 12 GB total",
+      "configuration": "Arm; 1,500 OCPU-hours and 9,000 GB-hours each month across the tenancy",
+      "region": "Home region; shape capacity varies",
+      "payment": "Most signups require a card and phone",
+      "risk": "Idle instances may be reclaimed. Arm software compatibility, inventory and shared disk quota matter.",
+      "fit": "Arm-based development and self-hosting experiments",
+      "sources": [
+        "oracle_resources",
+        "oracle_trial",
+        "oracle_faq"
+      ],
+      "guide": "/guides/oracle-cloud-free-tier/",
+      "reviewed_at": "2026-12-22",
+      "verification": "official_documentation",
+      "provisioning_verified": false,
+      "benchmark_verified": false
+    },
+    {
+      "id": "oracle-amd",
+      "provider": "Oracle Cloud",
+      "product": "E2.1.Micro",
+      "kind": "ongoing_quota",
+      "duration": "No preset expiry within program limits",
+      "benefit": "Up to two 1 GB VMs",
+      "configuration": "AMD x86; 1/8 OCPU per VM with ability to use extra CPU resources; shared storage quota",
+      "region": "Home region; availability domain restrictions",
+      "payment": "Most signups require a card and phone",
+      "risk": "Small CPU and memory allocation; idle reclamation and capacity constraints.",
+      "fit": "Small Linux learning environments and simple services",
+      "sources": [
+        "oracle_resources",
+        "oracle_trial"
+      ],
+      "guide": "/guides/oracle-cloud-free-tier/",
+      "reviewed_at": "2026-12-22",
+      "verification": "official_documentation",
+      "provisioning_verified": false,
+      "benchmark_verified": false
+    },
+    {
+      "id": "google-e2-micro",
+      "provider": "Google Cloud",
+      "product": "Compute Engine e2-micro",
+      "kind": "ongoing_quota",
+      "duration": "No preset expiry; usage limits reset monthly",
+      "benefit": "1 eligible VM-month",
+      "configuration": "Non-preemptible e2-micro; 30 GB-month standard persistent disk; 1 GB eligible outbound transfer per month (North America to eligible destinations; excludes China and Australia)",
+      "region": "Oregon, Iowa or South Carolina (US)",
+      "payment": "Active Cloud Billing account required",
+      "risk": "External IPv4 is effectively separately metered beyond one free hour/month; eligible egress and disk limits are restrictive.",
+      "fit": "Small Linux development or learning where an external IPv4 is not essential",
+      "sources": [
+        "google_free",
+        "google_ip"
+      ],
+      "reviewed_at": "2026-12-22",
+      "verification": "official_documentation",
+      "provisioning_verified": false,
+      "benchmark_verified": false
+    },
+    {
+      "id": "aws-free-plan",
+      "provider": "Amazon Web Services",
+      "product": "EC2 on Free account plan",
+      "kind": "expiring_credit",
+      "duration": "Up to 6 months or credit exhaustion",
+      "benefit": "$100 at signup; up to $100 additional",
+      "configuration": "Eligible EC2 instance families and disks; usage consumes available credits; not fixed free CPU or RAM",
+      "region": "Check EC2 shape and region availability",
+      "payment": "Most new customers need no payment method; identity verification can require one",
+      "risk": "Account closes at expiry or exhaustion unless upgraded. Paid usage outside entitlements is billable.",
+      "fit": "Learning AWS and short-lived EC2 proof-of-concepts",
+      "sources": [
+        "aws_free",
+        "aws_ec2",
+        "aws_faq",
+        "aws_billing"
+      ],
+      "guide": "/guides/aws-free-tier/",
+      "credit_currency": "USD",
+      "signup_credit": 100,
+      "max_credit": 200,
+      "reviewed_at": "2026-12-22",
+      "verification": "official_documentation",
+      "provisioning_verified": false,
+      "benchmark_verified": false
+    },
+    {
+      "id": "oracle-trial",
+      "provider": "Oracle Cloud",
+      "product": "Free Trial credits",
+      "kind": "expiring_credit",
+      "duration": "Up to 30 days or credit exhaustion",
+      "benefit": "$300 trial credit",
+      "configuration": "Eligible OCI resources; do not count trial-only compute as ongoing free capacity",
+      "region": "Eligible OCI services; check home region for ongoing quota",
+      "payment": "Most signups require a card and phone",
+      "risk": "Trial-only services may be reclaimed after expiry; exceeding the A1 free quota can put instances at risk.",
+      "fit": "Temporary OCI evaluation",
+      "sources": [
+        "oracle_trial",
+        "oracle_faq"
+      ],
+      "guide": "/guides/oracle-cloud-free-tier/",
+      "credit_currency": "USD",
+      "max_credit": 300,
+      "reviewed_at": "2026-12-22",
+      "verification": "official_documentation",
+      "provisioning_verified": false,
+      "benchmark_verified": false
+    },
+    {
+      "id": "google-trial",
+      "provider": "Google Cloud",
+      "product": "Welcome credit",
+      "kind": "expiring_credit",
+      "duration": "Up to 90 days or credit exhaustion",
+      "benefit": "$300 welcome credit",
+      "configuration": "Eligible Google Cloud services; product restrictions apply",
+      "region": "Check eligible product and region",
+      "payment": "Billing account and valid payment method required for trial",
+      "risk": "Resources stop when the trial ends if not upgraded; paid billing can incur overage.",
+      "fit": "Temporary Compute Engine and cloud service evaluation",
+      "sources": [
+        "google_free"
+      ],
+      "credit_currency": "USD",
+      "max_credit": 300,
+      "reviewed_at": "2026-12-22",
+      "verification": "official_documentation",
+      "provisioning_verified": false,
+      "benchmark_verified": false
+    }
+  ]
+}
