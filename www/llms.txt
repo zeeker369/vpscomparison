@@ -58,6 +58,10 @@ VPSComparison Lab reports measurements from specific independently deployed VPS 
 
 - [Best VPS hosting](https://www.vpscomparison.com/best/vps-hosting/)
 - [Cheap VPS guide](https://www.vpscomparison.com/best/cheap-vps/)
+- [Free VPS and cloud servers](https://www.vpscomparison.com/best/free-vps/): Ongoing free quotas versus expiring credits, reviewed against official terms; not independently deployment-tested.
+- [AWS Free Tier](https://www.vpscomparison.com/guides/aws-free-tier/): Eligible EC2 usage, credit limits and expiry.
+- [Oracle Cloud Free Tier](https://www.vpscomparison.com/guides/oracle-cloud-free-tier/): Ongoing Arm and AMD quotas, capacity constraints and trial credits.
+- [Free compute data](https://www.vpscomparison.com/data/free-vps/offers.json): Dated official-documentation observations, separate from paid prices and lab scores.
 - [4 GB VPS cost example](https://www.vpscomparison.com/#vps-cost-example): Dated illustrative billing example, not a checkout quote.
 - [Provider comparisons](https://www.vpscomparison.com/vs/)
 - [Hostinger review](https://www.vpscomparison.com/reviews/hostinger/)
