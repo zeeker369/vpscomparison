@@ -1232,3 +1232,19 @@ h1,h2,h3,p,li,a,span,strong,small{
     grid-template-columns:1fr;
   }
 }
+
+/* Content links: keep navigation and intentional card/button styles unchanged. */
+main a[href]:not([class]):not(:where(nav a, .nav a, .breadcrumb a, .toc a, .quick-links a, .hero-actions a, .error-panel-links a)) {
+  color: var(--brand-2);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+main a[href]:not([class]):not(:where(nav a, .nav a, .breadcrumb a, .toc a, .quick-links a, .hero-actions a, .error-panel-links a)):hover {
+  color: var(--brand);
+  text-decoration-thickness: 2px;
+}
+a[href]:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
